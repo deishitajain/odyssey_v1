@@ -1,0 +1,321 @@
+{
+  "law": {
+    "name": "Law",
+    "summary": "Explore legal practice, in-house advice and research into law and policy.",
+    "study": "Legal reasoning, writing, contracts, constitutional law and procedure.",
+    "entry": "Explore law degrees and supervised work. Where practice is regulated, check the rules for your jurisdiction. For India, use the Bar Council of India’s current guidance.",
+    "roles": [
+      "litigation-associate",
+      "corporate-counsel",
+      "legal-researcher",
+      "compliance-analyst"
+    ],
+    "refs": [
+      "lawIndia",
+      "law"
+    ]
+  },
+  "engineering": {
+    "name": "Engineering",
+    "summary": "See how civil, mechanical, electrical and software engineers solve different kinds of problems.",
+    "study": "Mathematics and applied science, then subjects that depend on the branch, such as structures, circuits, machines or programming.",
+    "entry": "Compare engineering programmes by branch and by the projects and labs you would do. Check which roles ask for a specific degree or professional authorisation.",
+    "roles": [
+      "civil-engineer",
+      "mechanical-engineer",
+      "power-engineer",
+      "software-engineer",
+      "materials-research-engineer",
+      "energy-research-engineer",
+      "site-engineer",
+      "mining-engineer"
+    ],
+    "refs": [
+      "civil",
+      "mechanical",
+      "energy",
+      "software"
+    ]
+  },
+  "hotel": {
+    "name": "Hotel Management",
+    "summary": "Explore front office, guest experience, hotel operations and property leadership.",
+    "study": "Front office, housekeeping, food and beverage service, hotel accounting and service operations.",
+    "entry": "In India, NCHMCT’s hospitality and hotel administration programme is one route to explore. Compare programmes on practical training and placements in the part of hospitality you enjoy.",
+    "roles": [
+      "front-desk-associate",
+      "front-office-manager",
+      "hotel-general-manager",
+      "operations-manager"
+    ],
+    "refs": [
+      "hotelStudy",
+      "hotels"
+    ]
+  },
+  "culinary": {
+    "name": "Culinary Arts",
+    "summary": "Explore professional kitchens and the craft, coordination and business behind food service.",
+    "study": "Cooking techniques, food safety, menus, cost control and kitchen organisation.",
+    "entry": "Compare culinary programmes, craft courses and kitchen training. Look at the kind of service and kitchen you want to work in.",
+    "roles": [
+      "commis-chef",
+      "sous-chef",
+      "executive-chef"
+    ],
+    "refs": [
+      "food",
+      "hotelStudy"
+    ]
+  },
+  "humanities": {
+    "name": "Humanities",
+    "summary": "Explore writing, culture, history and research, and see how those strengths can lead to different work.",
+    "study": "Literature, history, philosophy or languages, with source evaluation, writing and interpretation.",
+    "entry": "Choose subjects you enjoy investigating. Try building a writing, editorial or research sample alongside your degree.",
+    "roles": [
+      "archivist",
+      "technical-writer",
+      "legal-researcher",
+      "user-researcher",
+      "producer"
+    ],
+    "refs": [
+      "archives",
+      "writing",
+      "userResearch"
+    ]
+  },
+  "consulting": {
+    "name": "Consulting",
+    "summary": "Explore work that helps clients investigate a problem, choose a direction and implement changes.",
+    "study": "Business fundamentals, statistics, communication and whatever domain you want to advise on.",
+    "entry": "Look at the client problems and analyst roles a firm actually hires for. Consulting can also be entered through specialist work and industry experience.",
+    "roles": [
+      "consulting-analyst",
+      "management-consultant",
+      "consulting-manager"
+    ],
+    "refs": [
+      "consulting"
+    ]
+  },
+  "psychology": {
+    "name": "Psychology",
+    "summary": "Explore how the study of behaviour connects to healthcare, workplaces and research.",
+    "study": "Psychological theory, research methods, statistics, ethics and the branch you choose.",
+    "entry": "An undergraduate degree is one starting point. Clinical practice and other regulated roles can have separate recognised training and registration requirements. Check the local regulator for the role you want.",
+    "roles": [
+      "clinical-psychologist",
+      "organisational-psychologist",
+      "behavioural-researcher",
+      "user-researcher"
+    ],
+    "refs": [
+      "psychology",
+      "psychologyIndia",
+      "userResearch"
+    ]
+  },
+  "finance": {
+    "name": "Finance",
+    "summary": "Explore how individuals and organisations fund decisions, invest, and manage financial risk.",
+    "study": "Financial statements, corporate finance, financial markets, statistics and risk.",
+    "entry": "Compare finance and accounting courses and practise explaining a cash forecast or risk scenario. Check the skills asked for in the roles that interest you.",
+    "roles": [
+      "financial-analyst",
+      "risk-analyst",
+      "treasury-analyst",
+      "loan-officer",
+      "financial-controller",
+      "actuary",
+      "insurance-underwriter"
+    ],
+    "refs": [
+      "finance",
+      "financialManagement",
+      "treasury"
+    ]
+  },
+  "business": {
+    "name": "Business & Management",
+    "summary": "See how organisations choose priorities, find customers and deliver services.",
+    "study": "Operations, marketing, accounting, organisational behaviour and business strategy.",
+    "entry": "Explore business or management programmes such as a BBA where available. Try a problem in sales, operations or product to find the kind of work you enjoy.",
+    "roles": [
+      "operations-analyst",
+      "marketing-manager",
+      "account-executive",
+      "product-manager",
+      "hr-specialist",
+      "management-consultant",
+      "property-manager",
+      "logistics-manager"
+    ],
+    "refs": [
+      "executives",
+      "sales",
+      "marketingLeadership",
+      "consulting"
+    ]
+  },
+  "commerce": {
+    "name": "Commerce & Accounting",
+    "summary": "Explore how organisations record transactions, check their finances and meet reporting obligations.",
+    "study": "Financial accounting, business law, taxation, economics and audit basics.",
+    "entry": "A B.Com. is one route to explore in India. Chartered Accountancy has a separate professional study and training route. Check each programme’s current requirements.",
+    "roles": [
+      "accounting-associate",
+      "chartered-accountant",
+      "audit-associate",
+      "financial-controller"
+    ],
+    "refs": [
+      "commerceStudy",
+      "caScheme",
+      "accounting"
+    ]
+  },
+  "economics": {
+    "name": "Economics",
+    "summary": "Study how people and organisations make decisions when resources and incentives change.",
+    "study": "Microeconomics, macroeconomics, econometrics and statistics.",
+    "entry": "Read an economic study and reproduce one chart or calculation. Look at analyst roles and check what postgraduate training specialist economist roles may ask for.",
+    "roles": [
+      "economist",
+      "policy-analyst",
+      "financial-analyst",
+      "market-research-analyst"
+    ],
+    "refs": [
+      "economics",
+      "marketing"
+    ]
+  },
+  "mathematics": {
+    "name": "Mathematics & Statistics",
+    "summary": "See how mathematical reasoning and the study of uncertainty support decisions and research.",
+    "study": "Linear algebra, calculus, probability, statistics and mathematical modelling.",
+    "entry": "Use a dataset to test a hypothesis or implement a model and explain when it breaks down.",
+    "roles": [
+      "statistician",
+      "data-scientist",
+      "risk-analyst",
+      "energy-research-engineer",
+      "actuarial-analyst"
+    ],
+    "refs": [
+      "statistics",
+      "data",
+      "risk"
+    ]
+  },
+  "computing": {
+    "name": "Computer Science & IT",
+    "summary": "Explore how software, data systems, networks and computing services are built and maintained.",
+    "study": "Programming, data structures, operating systems, databases, networks and security basics.",
+    "entry": "Build a small application or analysis and practise explaining how it works and how you diagnosed a problem.",
+    "roles": [
+      "software-engineer",
+      "machine-learning-engineer",
+      "data-scientist",
+      "security-analyst",
+      "telecom-network-engineer"
+    ],
+    "refs": [
+      "software",
+      "data",
+      "security"
+    ]
+  },
+  "health": {
+    "name": "Health Sciences",
+    "summary": "Explore patient care, health research and the systems that coordinate services.",
+    "study": "Study depends on the route. Typical areas include anatomy, health research methods, communication and evidence-based practice.",
+    "entry": "Compare clinical, research and service-delivery work. Check recognised training and registration rules for any regulated role.",
+    "roles": [
+      "registered-nurse",
+      "clinical-researcher",
+      "clinical-psychologist",
+      "nurse-manager",
+      "specialist-physician",
+      "resident-doctor"
+    ],
+    "refs": [
+      "nursing",
+      "medicalResearch",
+      "psychologyIndia"
+    ]
+  },
+  "science": {
+    "name": "Natural & Environmental Sciences",
+    "summary": "Explore how scientists study the physical world, living systems and the environment.",
+    "study": "Choose a foundation in physics, chemistry, biology or environmental science. Build skills in experiment design and interpreting measurements.",
+    "entry": "Compare the labs, fieldwork and research projects offered by science programmes. Practise explaining the limits of a real experiment.",
+    "roles": [
+      "environmental-scientist",
+      "soil-scientist",
+      "materials-research-engineer",
+      "energy-research-engineer",
+      "treatment-plant-operator"
+    ],
+    "refs": [
+      "environment",
+      "agri",
+      "materialsResearch",
+      "energyResearch"
+    ]
+  },
+  "social": {
+    "name": "Social Sciences & Public Policy",
+    "summary": "Explore how people, institutions and communities behave and how policy affects them.",
+    "study": "Social research methods, statistics, politics, economics and source evaluation.",
+    "entry": "Compare two policy options and identify who would be affected, what data you have and what remains uncertain.",
+    "roles": [
+      "policy-analyst",
+      "economist",
+      "behavioural-researcher",
+      "user-researcher",
+      "public-programme-officer"
+    ],
+    "refs": [
+      "policy",
+      "economics",
+      "userResearch"
+    ]
+  },
+  "education": {
+    "name": "Education & Teaching",
+    "summary": "Explore teaching, learning design and how schools coordinate their work.",
+    "study": "Subject knowledge, teaching methods, curriculum design and assessment.",
+    "entry": "Try planning a lesson and checking what learners understood. Check teacher training and credential requirements in the system where you want to teach.",
+    "roles": [
+      "school-teacher",
+      "subject-lead",
+      "school-principal"
+    ],
+    "refs": [
+      "teacher",
+      "schoolLeadership"
+    ]
+  },
+  "design": {
+    "name": "Design & Creative Arts",
+    "summary": "Explore how people design services, communicate ideas and build creative experiences.",
+    "study": "Visual communication, design research, prototyping, accessibility and critique.",
+    "entry": "Build a small portfolio showing a problem, what you tried, what feedback you got and how the result changed.",
+    "roles": [
+      "interaction-designer",
+      "design-lead",
+      "technical-writer",
+      "user-researcher",
+      "producer",
+      "film-editor"
+    ],
+    "refs": [
+      "design",
+      "writing",
+      "userResearch"
+    ]
+  }
+}

@@ -1,0 +1,657 @@
+{
+  "paths": {
+    "product": {
+      "name": "Product management career framework",
+      "note": "An example of how responsibility can grow across five levels. Titles and progression vary by organisation.",
+      "steps": [
+        [
+          "Associate Product Manager",
+          "Own parts of a product with guidance.",
+          "associate-pm"
+        ],
+        [
+          "Product Manager",
+          "Take responsibility for product outcomes and priorities.",
+          "product-manager"
+        ],
+        [
+          "Senior Product Manager",
+          "Take on more complex product work and coach colleagues.",
+          "senior-pm"
+        ],
+        [
+          "Lead Product Manager",
+          "Guide several products or a broader product area.",
+          "lead-pm"
+        ],
+        [
+          "Head of Product",
+          "Set direction and develop product capability across teams.",
+          "head-of-product"
+        ]
+      ]
+    },
+    "engineering": {
+      "name": "A route into technology leadership",
+      "note": "Illustrative sequence. Titles, reporting lines, and time at each level vary by employer.",
+      "steps": [
+        [
+          "Software Engineer",
+          "Build and maintain software.",
+          "software-engineer"
+        ],
+        [
+          "Senior Engineer or Tech Lead",
+          "Guide technical decisions and mentor colleagues."
+        ],
+        [
+          "Engineering Manager",
+          "Support engineers and take responsibility for team delivery.",
+          "engineering-manager"
+        ],
+        [
+          "Director or VP of Engineering",
+          "Coordinate several teams through their leaders.",
+          "director-engineering"
+        ],
+        [
+          "Chief Technology Officer",
+          "Set technology direction at organisational or business-unit level.",
+          "cto"
+        ]
+      ]
+    }
+  },
+  "orgBranches": {
+    "product": [
+      "head-of-product",
+      "lead-pm",
+      "senior-pm",
+      "product-manager",
+      "associate-pm"
+    ],
+    "engineering": [
+      "cto",
+      "director-engineering",
+      "engineering-manager",
+      "software-engineer"
+    ],
+    "finance": [
+      "cfo",
+      "finance-manager",
+      "financial-analyst"
+    ],
+    "risk": [
+      "head-of-risk",
+      "risk-manager",
+      "risk-analyst"
+    ],
+    "data": [
+      "head-of-analytics",
+      "analytics-lead",
+      "data-scientist"
+    ],
+    "operations": [
+      "coo",
+      "operations-manager",
+      "operations-analyst"
+    ],
+    "airport": [
+      "coo",
+      "operations-manager",
+      "airport-operations"
+    ],
+    "science": [
+      "research-director",
+      "research-manager",
+      "soil-scientist"
+    ],
+    "support": [
+      "head-of-support",
+      "support-manager",
+      "support-adviser"
+    ],
+    "sales": [
+      "sales-director",
+      "sales-manager",
+      "account-executive",
+      "sales-coordinator"
+    ],
+    "marketing": [
+      "marketing-director",
+      "marketing-manager",
+      "campaign-specialist"
+    ],
+    "hr": [
+      "head-hr",
+      "hr-manager",
+      "hr-specialist",
+      "hr-coordinator"
+    ],
+    "accounting": [
+      "cfo",
+      "financial-controller",
+      "chartered-accountant",
+      "accounting-associate"
+    ],
+    "clinical": [
+      "director-nursing",
+      "nurse-manager",
+      "registered-nurse"
+    ],
+    "lending": [
+      "head-lending",
+      "lending-manager",
+      "loan-officer"
+    ],
+    "production": [
+      "production-director",
+      "production-manager",
+      "production-supervisor"
+    ],
+    "store": [
+      "retail-area-manager",
+      "store-manager",
+      "retail-associate"
+    ],
+    "power": [
+      "power-engineering-lead",
+      "senior-power-engineer",
+      "power-engineer"
+    ],
+    "treasury": [
+      "group-treasurer",
+      "treasury-manager",
+      "treasury-analyst"
+    ],
+    "audit": [
+      "audit-engagement-partner",
+      "audit-manager",
+      "audit-associate"
+    ],
+    "energyResearch": [
+      "energy-research-director",
+      "energy-research-lead",
+      "energy-research-engineer"
+    ],
+    "compliance": [
+      "compliance-manager",
+      "compliance-analyst"
+    ],
+    "security": [
+      "security-manager",
+      "security-analyst"
+    ],
+    "procurement": [
+      "procurement-manager",
+      "supply-chain-analyst"
+    ],
+    "quality": [
+      "quality-manager",
+      "quality-analyst"
+    ],
+    "design": [
+      "design-lead",
+      "interaction-designer"
+    ],
+    "userResearch": [
+      "user-research-lead",
+      "user-researcher"
+    ],
+    "internalAudit": [
+      "head-internal-audit",
+      "audit-manager",
+      "audit-associate"
+    ],
+    "operationalRisk": [
+      "operational-risk-manager",
+      "operational-risk-analyst"
+    ],
+    "clinicalResearch": [
+      "clinical-research-lead",
+      "clinical-researcher"
+    ],
+    "industrialResearch": [
+      "industrial-research-lead",
+      "materials-research-engineer"
+    ],
+    "hotel": [
+      "hotel-general-manager",
+      "front-office-manager",
+      "front-desk-associate"
+    ],
+    "kitchen": [
+      "executive-chef",
+      "sous-chef",
+      "commis-chef"
+    ],
+    "advisory": [
+      "consulting-manager",
+      "management-consultant",
+      "consulting-analyst"
+    ],
+    "teaching": [
+      "school-principal",
+      "subject-lead",
+      "school-teacher"
+    ],
+    "construction": [
+      "construction-director",
+      "construction-manager",
+      "site-engineer"
+    ],
+    "property": [
+      "property-portfolio-manager",
+      "property-manager",
+      "property-coordinator"
+    ],
+    "logistics": [
+      "logistics-director",
+      "logistics-manager",
+      "logistics-coordinator"
+    ],
+    "public": [
+      "public-programme-director",
+      "public-programme-manager",
+      "public-programme-officer"
+    ],
+    "media": [
+      "executive-producer",
+      "producer",
+      "production-coordinator"
+    ],
+    "mining": [
+      "mine-manager",
+      "mine-planning-engineer",
+      "mining-engineer"
+    ],
+    "water": [
+      "treatment-plant-manager",
+      "treatment-shift-supervisor",
+      "treatment-plant-operator"
+    ],
+    "actuarial": [
+      "chief-actuary",
+      "actuary",
+      "actuarial-analyst"
+    ],
+    "repair": [
+      "service-centre-manager",
+      "lead-service-technician",
+      "service-technician"
+    ],
+    "flight": [
+      "chief-pilot",
+      "airline-captain",
+      "first-officer"
+    ],
+    "medicine": [
+      "medical-director",
+      "specialist-physician",
+      "resident-doctor"
+    ],
+    "farm": [
+      "farm-manager",
+      "farm-supervisor",
+      "farm-worker"
+    ],
+    "housekeeping": [
+      "executive-housekeeper",
+      "housekeeping-supervisor",
+      "room-attendant"
+    ],
+    "underwriting": [
+      "head-of-underwriting",
+      "underwriting-manager",
+      "insurance-underwriter"
+    ],
+    "claims": [
+      "head-of-claims",
+      "claims-manager",
+      "claims-adjuster"
+    ],
+    "cabin": [
+      "cabin-crew-lead",
+      "flight-attendant"
+    ],
+    "network": [
+      "telecom-network-lead",
+      "telecom-network-engineer",
+      "telecom-technician"
+    ]
+  },
+  "branchTitle": {
+    "airport": "Airport Operations",
+    "accounting": "Accounting & Reporting",
+    "energyResearch": "Energy Research & Development"
+  },
+  "sources": {
+    "product": [
+      "UK Government Digital and Data · Product manager",
+      "https://understand-digital-data-roles-skills.service.gov.uk/role/product-manager/"
+    ],
+    "techLead": [
+      "US Bureau of Labor Statistics · Computer and information systems managers",
+      "https://www.bls.gov/ooh/management/computer-and-information-systems-managers.htm"
+    ],
+    "software": [
+      "US Bureau of Labor Statistics · Software developers",
+      "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm"
+    ],
+    "finance": [
+      "US Bureau of Labor Statistics · Financial analysts",
+      "https://www.bls.gov/ooh/business-and-financial/financial-analysts.htm"
+    ],
+    "aviation": [
+      "US Bureau of Labor Statistics · Jobs in aviation",
+      "https://www.bls.gov/careeroutlook/2026/article/aviation.htm"
+    ],
+    "agri": [
+      "US Bureau of Labor Statistics · Agricultural and food scientists",
+      "https://www.bls.gov/ooh/life-physical-and-social-science/agricultural-and-food-scientists.htm"
+    ],
+    "data": [
+      "US Bureau of Labor Statistics · Data scientists",
+      "https://www.bls.gov/ooh/math/data-scientists.htm"
+    ],
+    "risk": [
+      "O*NET · Financial risk specialists",
+      "https://www.onetonline.org/link/summary/13-2054.00"
+    ],
+    "financialManagement": [
+      "US Bureau of Labor Statistics · Financial managers",
+      "https://www.bls.gov/ooh/management/financial-managers.htm"
+    ],
+    "executives": [
+      "US Bureau of Labor Statistics · Top executives",
+      "https://www.bls.gov/ooh/management/top-executives.htm"
+    ],
+    "scienceManagement": [
+      "US Bureau of Labor Statistics · Natural sciences managers",
+      "https://www.bls.gov/ooh/management/natural-sciences-managers.htm"
+    ],
+    "managementAnalysis": [
+      "US Bureau of Labor Statistics · Management analysts",
+      "https://www.bls.gov/ooh/business-and-financial/management-analysts.htm"
+    ],
+    "support": [
+      "US Bureau of Labor Statistics · Customer service representatives",
+      "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+    ],
+    "hr": [
+      "US Bureau of Labor Statistics · Human resources specialists",
+      "https://www.bls.gov/ooh/business-and-financial/human-resources-specialists.htm"
+    ],
+    "marketing": [
+      "US Bureau of Labor Statistics · Market research analysts",
+      "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm"
+    ],
+    "sales": [
+      "US Bureau of Labor Statistics · Sales managers",
+      "https://www.bls.gov/ooh/management/sales-managers.htm"
+    ],
+    "design": [
+      "UK Government Digital and Data · Interaction designer",
+      "https://understand-digital-data-roles-skills.service.gov.uk/role/interaction-designer/"
+    ],
+    "userResearch": [
+      "UK Government Digital and Data · User researcher",
+      "https://understand-digital-data-roles-skills.service.gov.uk/role/user-researcher/"
+    ],
+    "marketingLeadership": [
+      "US Bureau of Labor Statistics · Advertising, promotions, and marketing managers",
+      "https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm"
+    ],
+    "hrManagement": [
+      "BLS · Human resources managers",
+      "https://www.bls.gov/ooh/management/human-resources-managers.htm"
+    ],
+    "accounting": [
+      "BLS · Accountants and auditors",
+      "https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm"
+    ],
+    "caScheme": [
+      "ICAI · Scheme of education and training",
+      "https://www.icai.org/post/scheme-of-education-and-training"
+    ],
+    "caSyllabus": [
+      "ICAI · Chartered accountancy syllabus",
+      "https://www.icai.org/post/syllabus-nset"
+    ],
+    "caIntermediate": [
+      "ICAI · Intermediate course subjects",
+      "https://www.icai.org/post/intermediate-nset"
+    ],
+    "health": [
+      "BLS · Medical and health services managers",
+      "https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm"
+    ],
+    "nursing": [
+      "BLS · Registered nurses",
+      "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+    ],
+    "banking": [
+      "BLS · Loan officers",
+      "https://www.bls.gov/ooh/business-and-financial/loan-officers.htm"
+    ],
+    "manufacturing": [
+      "BLS · Industrial production managers",
+      "https://www.bls.gov/ooh/management/industrial-production-managers.htm"
+    ],
+    "retail": [
+      "BLS · Retail sales workers",
+      "https://www.bls.gov/ooh/sales/retail-sales-workers.htm"
+    ],
+    "energy": [
+      "BLS · Electrical and electronics engineers",
+      "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm"
+    ],
+    "treasury": [
+      "OCC · Liquidity and funding in banks",
+      "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/liquidity/pub-ch-liquidity.pdf"
+    ],
+    "auditPractice": [
+      "ICAI · Managing an audit practice and reviewing engagements",
+      "https://pdicai.org/docs/publications/Professional%20Opportunities%20for%20members%20An%20Appraisal.pdf#page=238"
+    ],
+    "energyResearch": [
+      "US Department of Energy · National laboratories and energy research",
+      "https://www.energy.gov/cmei/systems/national-laboratory-research-and-funding"
+    ],
+    "gridResearch": [
+      "US Department of Energy · Grid Modernization Laboratory Consortium",
+      "https://gmlc.doe.gov/national-laboratories"
+    ],
+    "security": [
+      "BLS · Information security analysts",
+      "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+    ],
+    "compliance": [
+      "BLS · Compliance officers",
+      "https://www.bls.gov/ooh/business-and-financial/compliance-officers.htm"
+    ],
+    "procurement": [
+      "BLS · Purchasing managers, buyers, and purchasing agents",
+      "https://www.bls.gov/ooh/business-and-financial/purchasing-managers-buyers-and-purchasing-agents.htm"
+    ],
+    "quality": [
+      "BLS · Quality control inspectors",
+      "https://www.bls.gov/ooh/production/quality-control-inspectors.htm"
+    ],
+    "medicalResearch": [
+      "BLS · Medical scientists",
+      "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm"
+    ],
+    "materialsResearch": [
+      "BLS · Materials engineers",
+      "https://www.bls.gov/ooh/architecture-and-engineering/materials-engineers.htm"
+    ],
+    "law": [
+      "BLS · Lawyers",
+      "https://www.bls.gov/ooh/legal/lawyers.htm"
+    ],
+    "lawIndia": [
+      "Bar Council of India · All India Bar Examination",
+      "https://www.barcouncilofindia.org/info/aibe-info"
+    ],
+    "civil": [
+      "BLS · Civil engineers",
+      "https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm"
+    ],
+    "mechanical": [
+      "BLS · Mechanical engineers",
+      "https://www.bls.gov/ooh/architecture-and-engineering/mechanical-engineers.htm"
+    ],
+    "hotels": [
+      "BLS · Lodging managers",
+      "https://www.bls.gov/ooh/management/lodging-managers.htm"
+    ],
+    "hotelStudy": [
+      "NCHMCT · Hospitality and Hotel Administration",
+      "https://nchm.gov.in/admission/bsc-hospitality-and-hotel-administration-generic"
+    ],
+    "food": [
+      "BLS · Chefs and head cooks",
+      "https://www.bls.gov/ooh/food-preparation-and-serving/chefs-and-head-cooks.htm"
+    ],
+    "writing": [
+      "BLS · Technical writers",
+      "https://www.bls.gov/ooh/media-and-communication/technical-writers.htm"
+    ],
+    "archives": [
+      "BLS · Archivists, curators, and museum workers",
+      "https://www.bls.gov/ooh/education-training-and-library/curators-museum-technicians-and-conservators.htm"
+    ],
+    "consulting": [
+      "BLS · Management analysts",
+      "https://www.bls.gov/ooh/business-and-financial/management-analysts.htm"
+    ],
+    "psychology": [
+      "BLS · Psychologists",
+      "https://www.bls.gov/ooh/life-physical-and-social-science/psychologists.htm"
+    ],
+    "psychologyIndia": [
+      "Rehabilitation Council of India · Clinical psychology programmes",
+      "https://rehabcouncil.nic.in/regular-mode/"
+    ],
+    "commerceStudy": [
+      "University of Delhi · Commerce programme structure",
+      "https://academicaffairs.du.ac.in/syllabi/department-of-commerce/"
+    ],
+    "economics": [
+      "BLS · Economists",
+      "https://www.bls.gov/ooh/life-physical-and-social-science/economists.htm"
+    ],
+    "statistics": [
+      "BLS · Mathematicians and statisticians",
+      "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm"
+    ],
+    "environment": [
+      "BLS · Environmental scientists and specialists",
+      "https://www.bls.gov/ooh/life-physical-and-social-science/environmental-scientists-and-specialists.htm"
+    ],
+    "policy": [
+      "BLS · Political scientists",
+      "https://www.bls.gov/ooh/life-physical-and-social-science/political-scientists.htm"
+    ],
+    "teacher": [
+      "BLS · High school teachers",
+      "https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm"
+    ],
+    "schoolLeadership": [
+      "BLS · Elementary, middle and high school principals",
+      "https://www.bls.gov/ooh/management/elementary-middle-and-high-school-principals.htm"
+    ],
+    "nic": [
+      "MoSPI · India’s National Industrial Classification 2025",
+      "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1763457214315_c3e5d4f3-8e25-4775-85e3-ad42d571652f_NIC_2025_Final.pdf"
+    ],
+    "naics": [
+      "BLS · North American Industry Classification System overview",
+      "https://www.bls.gov/ces/naics/"
+    ],
+    "construction": [
+      "BLS · Construction managers",
+      "https://www.bls.gov/ooh/management/construction-managers.htm"
+    ],
+    "property": [
+      "BLS · Property, real estate, and community association managers",
+      "https://www.bls.gov/ooh/management/property-real-estate-and-community-association-managers.htm"
+    ],
+    "logistics": [
+      "BLS · Logisticians",
+      "https://www.bls.gov/ooh/business-and-financial/logisticians.htm"
+    ],
+    "community": [
+      "BLS · Social and community service managers",
+      "https://www.bls.gov/ooh/management/social-and-community-service-managers.htm"
+    ],
+    "media": [
+      "BLS · Producers and directors",
+      "https://www.bls.gov/ooh/entertainment-and-sports/producers-and-directors.htm"
+    ],
+    "mediaEditing": [
+      "BLS · Film and video editors and camera operators",
+      "https://www.bls.gov/ooh/media-and-communication/film-and-video-editors-and-camera-operators.htm"
+    ],
+    "mining": [
+      "BLS · Mining and geological engineers",
+      "https://www.bls.gov/ooh/architecture-and-engineering/mining-and-geological-engineers.htm"
+    ],
+    "water": [
+      "BLS · Water and wastewater treatment plant and system operators",
+      "https://www.bls.gov/ooh/production/water-and-wastewater-treatment-plant-and-system-operators.htm"
+    ],
+    "actuaries": [
+      "BLS · Actuaries",
+      "https://www.bls.gov/ooh/math/actuaries.htm"
+    ],
+    "insuranceClaims": [
+      "BLS · Claims adjusters, appraisers, examiners and investigators",
+      "https://www.bls.gov/ooh/business-and-financial/claims-adjusters-appraisers-examiners-and-investigators.htm"
+    ],
+    "repairs": [
+      "BLS · Automotive service technicians and mechanics",
+      "https://www.bls.gov/ooh/installation-maintenance-and-repair/automotive-service-technicians-and-mechanics.htm"
+    ],
+    "pilots": [
+      "BLS · Airline and commercial pilots",
+      "https://www.bls.gov/ooh/transportation-and-material-moving/airline-and-commercial-pilots.htm"
+    ],
+    "doctors": [
+      "BLS · Physicians and surgeons",
+      "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm"
+    ],
+    "farming": [
+      "BLS · Farmers, ranchers, and other agricultural managers",
+      "https://www.bls.gov/ooh/management/farmers-ranchers-and-other-agricultural-managers.htm"
+    ],
+    "underwriters": [
+      "BLS · Insurance underwriters",
+      "https://www.bls.gov/ooh/business-and-financial/insurance-underwriters.htm"
+    ],
+    "cabin": [
+      "BLS · Flight attendants",
+      "https://www.bls.gov/ooh/transportation-and-material-moving/flight-attendants.htm"
+    ],
+    "telecom": [
+      "BLS · Telecommunications technicians",
+      "https://www.bls.gov/ooh/installation-maintenance-and-repair/telecommunications-equipment-installers-and-repairers-except-line-installers.htm"
+    ],
+    "network": [
+      "BLS · Network and computer systems administrators",
+      "https://www.bls.gov/ooh/computer-and-information-technology/network-and-computer-systems-administrators.htm"
+    ]
+  },
+  "searchAliases": {
+    "chartered-accountant": "CA accountancy",
+    "business": "BBA management",
+    "commerce": "BCom B.Com accounting accountancy",
+    "computing": "CS IT computing software informatics",
+    "mathematics": "math maths stats",
+    "hr": "HR human resources",
+    "science": "R&D research and development",
+    "machine-learning-engineer": "ML AI artificial intelligence",
+    "clinical-psychologist": "mental health"
+  }
+}

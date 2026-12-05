@@ -1,0 +1,1772 @@
+{
+  "aviation": {
+    "name": "Aviation",
+    "color": "#537a90",
+    "summary": "Airlines, airports, and the people who keep flights moving.",
+    "scenario": "An airline wants to make rebooking easier after flight cancellations.",
+    "teams": {
+      "product": "Decides which passenger problems to tackle first.",
+      "engineering": "Connects the booking system to up-to-date seat availability.",
+      "operations": "Works through how gates, crews, and passenger handling are affected.",
+      "finance": "Reviews the costs of rebooking decisions.",
+      "flight": "Checks crew and flight readiness and coordinates changes with dispatch."
+    },
+    "scenarioTitle": "Rebooking passengers after cancellations",
+    "branches": [
+      "flight",
+      "airport",
+      "engineering",
+      "support",
+      "finance",
+      "product"
+    ],
+    "departments": {
+      "engineering": [
+        "Builds software for booking, rebooking or managing operational information.",
+        "Airport operations and airline teams explain what happens during disruptions. Product decides which passenger problems to tackle."
+      ],
+      "product": [
+        "Shapes tools used by passengers or airline staff, such as check-in, booking and rebooking.",
+        "Operations explains which options are feasible. Support identifies common problems and engineering implements changes."
+      ],
+      "finance": [
+        "Tracks expenses, forecasts revenue and helps leaders compare the financial impact of operational choices.",
+        "Route and operations teams explain what drives volume and costs."
+      ],
+      "operations": [
+        "Coordinates what happens on the ground when schedules, gates, passengers or aircraft are affected.",
+        "Airline staff, airport teams and support share information when conditions change."
+      ],
+      "data": [
+        "Uses flight and passenger data to understand delays, demand and disruption patterns.",
+        "Works with airport and airline operations to interpret data against real events."
+      ],
+      "support": [
+        "Helps passengers with questions, changes and problems before, during or after travel.",
+        "Coordinates with airport and airline operations when a case depends on seats, baggage or a disrupted flight."
+      ],
+      "hr": [
+        "Plans staffing and onboarding with airline or ground operations teams.",
+        "Hiring managers, applicants, employees, payroll, and business leaders."
+      ],
+      "marketing": [
+        "Studies traveller needs and helps teams decide how to reach different passenger groups.",
+        "Research, creative, sales, product, and analytics teams."
+      ],
+      "sales": [
+        "Works with travel agencies or corporate accounts on travel programmes and service agreements.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "design": [
+        "Designs passenger-facing flows such as booking, check-in or rebooking.",
+        "Product, research, software engineering, marketing, and accessibility specialists."
+      ],
+      "science": [
+        "Studies passenger behaviour or tests how a process works in real conditions.",
+        "Field teams, lab colleagues, producers and other specialists."
+      ],
+      "treasury": [
+        "Forecasts cash and funding needs when ticket demand, aircraft payments or fuel costs change.",
+        "Finance, markets, risk, and operations."
+      ],
+      "risk": [
+        "Assesses exposure to disruption, fluctuating demand, suppliers and equipment problems.",
+        "Credit teams, finance, compliance, operations, and senior leadership."
+      ],
+      "procurement": [
+        "Sources aircraft parts, services and supplies while monitoring supplier reliability.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "quality": [
+        "Compares operating procedures and incident records with safety and service standards.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "compliance": [
+        "Helps teams understand aviation and passenger service rules and document how they follow them.",
+        "Legal counsel, operations, risk, and business owners."
+      ],
+      "security": [
+        "Protects booking, operational and employee systems and investigates access or data incidents.",
+        "IT, engineering, business owners and risk teams."
+      ],
+      "audit": [
+        "Tests financial records and controls, follows up on findings and reports the evidence to responsible leaders.",
+        "Finance, control owners, clients and audit leadership."
+      ],
+      "flight": [
+        "Checks crew and flight readiness and coordinates changes with dispatch.",
+        "Flight crew, dispatch, air traffic control and cabin crew."
+      ],
+      "cabin": [
+        "Coordinates cabin readiness, passenger service and communication with the rest of the crew.",
+        "Passengers, cabin crew, pilots, and ground teams."
+      ]
+    },
+    "studyFocus": {
+      "operations": "Look at how a delay changes gate, crew and passenger handoffs. Check the training and shift requirements for the specific employer."
+    }
+  },
+  "agriculture": {
+    "name": "Agriculture",
+    "color": "#78914c",
+    "summary": "Growing food, studying crops, and building services for producers.",
+    "scenario": "A team wants to help growers decide when to change their irrigation schedule.",
+    "teams": {
+      "science": "Designs field trials and interprets how crops respond.",
+      "data": "Analyses readings and compares outcomes across plots.",
+      "product": "Works with growers on which information would support a decision.",
+      "farm": "Coordinates crop work, equipment and people as conditions change."
+    },
+    "scenarioTitle": "Planning irrigation with field data",
+    "branches": [
+      "farm",
+      "science",
+      "operations",
+      "product",
+      "data",
+      "finance"
+    ],
+    "departments": {
+      "engineering": [
+        "Builds software that records field measurements, helps teams track trials or turns readings into alerts.",
+        "Scientists and field staff explain how measurements are collected and what conditions affect them."
+      ],
+      "product": [
+        "Works out which tools would help growers or field teams make a decision.",
+        "Growers, scientists and engineering help evaluate which changes are practical and useful."
+      ],
+      "finance": [
+        "Budgets around growing cycles, input costs and cash needs.",
+        "Works with operations and production teams to understand how seasons change costs and revenue."
+      ],
+      "operations": [
+        "Coordinates the movement of inputs, crops and supplies through production, storage or distribution.",
+        "Works with growers, field staff and distribution teams as conditions change."
+      ],
+      "data": [
+        "Analyses field records and yields to understand what changes across plots and over time.",
+        "Field teams and researchers help distinguish a genuine signal from a difference in measurement."
+      ],
+      "science": [
+        "Tests how growing conditions and practices affect soil, plants and crops.",
+        "Scientists, field staff and growers plan trials, collect measurements and interpret their results."
+      ],
+      "hr": [
+        "Supports seasonal and year-round hiring with farm, site, or distribution managers.",
+        "Hiring managers, applicants, employees, payroll, and business leaders."
+      ],
+      "marketing": [
+        "Finds out what producers and distributors need and how they learn about new services.",
+        "Research, creative, sales, product, and analytics teams."
+      ],
+      "sales": [
+        "Works with growers, buyers or distributors to find a fit for supplies, equipment or services.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "treasury": [
+        "Plans cash and borrowing around growing cycles, input bills and customer receipts.",
+        "Finance, markets, risk, and operations."
+      ],
+      "procurement": [
+        "Sources inputs, equipment and services and coordinates availability across seasonal peaks.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "quality": [
+        "Checks product quality and investigates deviations in field, storage or handling processes.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "compliance": [
+        "Tracks applicable rules for product claims, records, workplace practices and production processes.",
+        "Legal counsel, operations, risk, and business owners."
+      ],
+      "security": [
+        "Protects operational records, connected field systems and access to data about producers.",
+        "IT, engineering, business owners and risk teams."
+      ],
+      "risk": [
+        "Studies how weather, price movements or unreliable suppliers could affect production and cash flow.",
+        "Credit teams, finance, compliance, operations, and senior leadership."
+      ],
+      "support": [
+        "Helps producers or distributors resolve equipment, delivery and service issues.",
+        "Customers, operations, product, and frontline service teams."
+      ],
+      "design": [
+        "Designs controls or digital workflows that people can use in field or distribution settings.",
+        "Product, research, software engineering, marketing, and accessibility specialists."
+      ],
+      "audit": [
+        "Tests financial records and controls, follows up on findings and reports the evidence to responsible leaders.",
+        "Finance, control owners, clients and audit leadership."
+      ],
+      "farm": [
+        "Coordinates crop work, equipment and people as conditions change.",
+        "Farm workers, suppliers, growers and technical specialists."
+      ]
+    },
+    "studyFocus": {
+      "science": "Start with soil or plant science and learn how to compare field conditions without mistaking a site difference for an experimental result."
+    }
+  },
+  "finance": {
+    "name": "Finance",
+    "color": "#a1784f",
+    "summary": "Financial services beyond the bank branch, including corporate finance, lending products, investment and risk.",
+    "scenario": "A lender wants to make loan applications easier to complete.",
+    "teams": {
+      "product": "Identifies where applicants get stuck and prioritises improvements.",
+      "finance": "Reviews what the changes might cost and how they affect revenue.",
+      "sales": "Brings in the questions business customers ask before beginning an application.",
+      "risk": "Checks whether the changes affect lending controls.",
+      "engineering": "Implements and tests changes to the application flow."
+    },
+    "scenarioTitle": "Improving a loan application",
+    "branches": [
+      "accounting",
+      "sales",
+      "risk",
+      "product",
+      "engineering",
+      "operations"
+    ],
+    "departments": {
+      "product": [
+        "Decides what to improve in services like loans, payments or savings products.",
+        "Design and engineering build the changes. Risk and compliance help check the effect on customers and the business."
+      ],
+      "engineering": [
+        "Builds and maintains software for services such as loan applications, payments, account access and internal reporting.",
+        "Product helps define the work. Risk, compliance, security and operations help check controls and how exceptions are handled."
+      ],
+      "finance": [
+        "Plans budgets, tracks revenue and costs, and explains how decisions affect the financial health of the business.",
+        "Operations and product help explain what drives the numbers. Financial leaders use the results to plan spending and funding."
+      ],
+      "risk": [
+        "Measures and monitors the risk from lending or other financial activity.",
+        "Credit, compliance and product teams use the analysis when they review policies, limits and cases that need escalation."
+      ],
+      "operations": [
+        "Runs the processes behind financial services, such as verifying applications, handling exceptions and servicing accounts.",
+        "Support flags customer issues. Engineering and product help when system changes are needed."
+      ],
+      "data": [
+        "Uses data about transactions, applications or customers to answer questions about how a service is performing.",
+        "Risk explains credit measures, product frames user problems, and engineers help establish which data can be trusted."
+      ],
+      "hr": [
+        "Works with hiring managers to fill credit, finance and operations roles and coordinate onboarding.",
+        "Hiring managers, applicants, employees, payroll, and business leaders."
+      ],
+      "marketing": [
+        "Researches which customers a financial service could help and how to explain it clearly.",
+        "Research, creative, sales, product, and analytics teams."
+      ],
+      "sales": [
+        "Works with businesses to understand needs such as payments, collections or other financial services.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "design": [
+        "Designs journeys such as applying for a loan, supplying documents, or understanding a payment.",
+        "Product, research, software engineering, marketing, and accessibility specialists."
+      ],
+      "science": [
+        "Investigates how people understand financial services and where they struggle to use them.",
+        "Field teams, lab colleagues, producers and other specialists."
+      ],
+      "treasury": [
+        "Plans cash flows, financing and exposure to changing rates for a company or financial services business.",
+        "Finance, markets, risk, and operations."
+      ],
+      "procurement": [
+        "Evaluates vendors and tracks service commitments for outsourced work.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "quality": [
+        "Checks the consistency of processing, service decisions and corrective actions.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "compliance": [
+        "Checks how financial services policies are applied and records departures for review.",
+        "Legal counsel, operations, risk, and business owners."
+      ],
+      "security": [
+        "Protects customer and financial records and investigates access or account incidents.",
+        "IT, engineering, business owners and risk teams."
+      ],
+      "support": [
+        "Helps customers understand service requests, errors or missing records and escalates unusual cases.",
+        "Customers, operations, product, and frontline service teams."
+      ],
+      "audit": [
+        "Tests financial records and controls, follows up on findings and reports the evidence to responsible leaders.",
+        "Finance, control owners, clients and audit leadership."
+      ],
+      "legal": [
+        "Advises on contracts, disputes, rights and obligations.",
+        "Business owners, clients, compliance and outside counsel"
+      ],
+      "editorial": [
+        "Researches, interprets and communicates ideas, records and cultural material.",
+        "Editors, researchers, communities, archives and audiences"
+      ],
+      "advisory": [
+        "Investigates a client’s problem and helps evaluate or implement practical changes.",
+        "Clients, project managers, analysts and subject specialists"
+      ]
+    },
+    "studyFocus": {
+      "engineering": "Follow how a transaction moves through an API, a database and an audit trail. Practise handling duplicate requests and failed payments.",
+      "finance": "Pay attention to cash flows, fees and funding costs, and practise connecting a forecast back to financial statements.",
+      "risk": "Learn the difference between a late payment, a default and the expected loss on a loan.",
+      "sales": "Understand how a business uses payments or cash-management services before trying to explain how a product could help it.",
+      "product": "Learn to map an application from first contact to decision and identify where a change might affect customers or controls.",
+      "data": "Practise checking transaction and application data for missing records and explaining how you defined each metric."
+    }
+  },
+  "technology": {
+    "name": "Technology",
+    "color": "#8572a4",
+    "summary": "Building software, working with data, and leading technical teams.",
+    "scenario": "A software company wants to make its billing system more reliable.",
+    "teams": {
+      "engineering": "Investigates failures and designs changes to the system.",
+      "product": "Decides which customer problems are most urgent.",
+      "data": "Looks for patterns in failed payments and tests potential explanations."
+    },
+    "scenarioTitle": "Making software billing more reliable",
+    "branches": [
+      "engineering",
+      "product",
+      "data",
+      "operations",
+      "finance",
+      "support"
+    ],
+    "departments": {
+      "engineering": [
+        "Designs and operates the software behind products and internal services.",
+        "Product and design define what users need. Support and operations surface real failures."
+      ],
+      "product": [
+        "Decides which software problems to solve and checks whether changes improve how people use the product.",
+        "Works with design, research, engineering and support to choose and evaluate changes."
+      ],
+      "finance": [
+        "Plans revenue and spending and tracks the cost of running software.",
+        "Works with engineering and product to understand where resources are used and why."
+      ],
+      "operations": [
+        "Improves the internal workflows behind delivery, billing or customer onboarding.",
+        "Coordinates with support, product and other teams that own parts of the process."
+      ],
+      "data": [
+        "Studies how software is used and evaluates analysis, experiments or models.",
+        "Works with product and engineering to understand why data was collected and what it means."
+      ],
+      "support": [
+        "Helps customers use software and resolve account, billing or technical problems.",
+        "Works with engineering on recurring bugs and with product on gaps in the experience."
+      ],
+      "hr": [
+        "Works with team leads to hire and help new employees settle in as teams change.",
+        "Hiring managers, applicants, employees, payroll, and business leaders."
+      ],
+      "marketing": [
+        "Studies how customers currently solve a problem and what might make them try different software.",
+        "Research, creative, sales, product, and analytics teams."
+      ],
+      "sales": [
+        "Works with business customers to assess how software would fit their workflows and purchasing process.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "design": [
+        "Designs how people move through an application, including what happens when they get stuck.",
+        "Product, research, software engineering, marketing, and accessibility specialists."
+      ],
+      "science": [
+        "Studies how users act in real situations and tests whether a proposed design fits their needs.",
+        "Field teams, lab colleagues, producers and other specialists."
+      ],
+      "treasury": [
+        "Forecasts cash and funding needs around subscription receipts, spending and investment.",
+        "Finance, markets, risk, and operations."
+      ],
+      "procurement": [
+        "Evaluates software, cloud and equipment vendors and monitors their ongoing commitments.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "quality": [
+        "Investigates repeat software failures and checks that teams follow reliable release and incident processes.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "compliance": [
+        "Reviews how teams meet relevant obligations in areas such as data handling and contracts.",
+        "Legal counsel, operations, risk, and business owners."
+      ],
+      "security": [
+        "Protects accounts, software systems and customer data and investigates security alerts.",
+        "IT, engineering, business owners and risk teams."
+      ],
+      "risk": [
+        "Assesses reliability, vendor, security and financial risks as products and teams change.",
+        "Credit teams, finance, compliance, operations, and senior leadership."
+      ],
+      "audit": [
+        "Tests financial records and controls, follows up on findings and reports the evidence to responsible leaders.",
+        "Finance, control owners, clients and audit leadership."
+      ],
+      "legal": [
+        "Advises on contracts, disputes, rights and obligations.",
+        "Business owners, clients, compliance and outside counsel"
+      ],
+      "editorial": [
+        "Researches, interprets and communicates ideas, records and cultural material.",
+        "Editors, researchers, communities, archives and audiences"
+      ],
+      "behavioural": [
+        "Investigates behaviour and applies evidence in clinical, workplace or research settings.",
+        "Clients or participants, research colleagues and relevant care or workplace teams"
+      ]
+    },
+    "studyFocus": {
+      "engineering": "Practise tracing an application failure from the user report to logs, a code change and a test."
+    }
+  },
+  "healthcare": {
+    "name": "Healthcare",
+    "color": "#5c8b82",
+    "summary": "Patient care and the services, people and systems that support it.",
+    "scenario": "A hospital wants to reduce delays when patients move between care teams.",
+    "scenarioTitle": "Coordinating a patient handover",
+    "teams": {
+      "clinical": "Coordinates the patient’s care plan, medication handover and follow-up with the receiving team.",
+      "operations": "Tracks where beds, transport or scheduling are delaying a transfer.",
+      "engineering": "Improves the tools used to share handover information across services.",
+      "data": "Checks the quality of transfer timestamps and identifies recurring delays.",
+      "hr": "Works with clinical leaders on staffing and onboarding needs.",
+      "finance": "Tracks the costs of the service and reviews financial controls.",
+      "medicine": "Reviews the clinical plan and communicates care decisions during a handover."
+    },
+    "branches": [
+      "medicine",
+      "clinical",
+      "clinicalResearch",
+      "operations",
+      "quality",
+      "accounting"
+    ],
+    "departments": {
+      "clinical": [
+        "Coordinates the patient’s care plan, medication handover and follow-up with the receiving team.",
+        "In this example the team may coordinate with operations, engineering & technology, data & analytics as the work moves between teams."
+      ],
+      "operations": [
+        "Tracks where beds, transport or scheduling are delaying a transfer.",
+        "In this example the team may coordinate with clinical care, engineering & technology, data & analytics as the work moves between teams."
+      ],
+      "engineering": [
+        "Improves the tools used to share handover information across services.",
+        "In this example the team may coordinate with clinical care, operations, data & analytics as the work moves between teams."
+      ],
+      "data": [
+        "Checks the quality of transfer timestamps and identifies recurring delays.",
+        "In this example the team may coordinate with clinical care, operations, engineering & technology as the work moves between teams."
+      ],
+      "hr": [
+        "Works with clinical leaders on staffing and onboarding needs.",
+        "In this example the team may coordinate with clinical care, operations, engineering & technology as the work moves between teams."
+      ],
+      "finance": [
+        "Tracks the costs of the service and reviews financial controls.",
+        "In this example the team may coordinate with clinical care, operations, engineering & technology as the work moves between teams."
+      ],
+      "treasury": [
+        "Plans cash and funding around operating costs, facility spending and the timing of payments.",
+        "Finance, markets, risk, and operations."
+      ],
+      "science": [
+        "Studies questions about care delivery, patient experience or the performance of a service.",
+        "Field teams, lab colleagues, producers and other specialists."
+      ],
+      "risk": [
+        "Tracks operational risks in care transfers, staffing and service continuity.",
+        "Credit teams, finance, compliance, operations, and senior leadership."
+      ],
+      "procurement": [
+        "Sources clinical supplies and equipment and manages availability and handoffs.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "quality": [
+        "Studies care incidents, checks procedures and follows up on actions to improve safety.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "compliance": [
+        "Checks how policies are applied around patient records, reporting and service delivery.",
+        "Legal counsel, operations, risk, and business owners."
+      ],
+      "security": [
+        "Protects health records and systems and coordinates response when access is misused.",
+        "IT, engineering, business owners and risk teams."
+      ],
+      "support": [
+        "Helps patients navigate bookings, records requests and service problems.",
+        "Customers, operations, product, and frontline service teams."
+      ],
+      "product": [
+        "Works on services such as appointment booking, referrals or shared care information.",
+        "Design, engineering, user research, customer support and business leaders."
+      ],
+      "design": [
+        "Designs forms and service flows that patients and care teams can understand.",
+        "Product, research, software engineering, marketing, and accessibility specialists."
+      ],
+      "marketing": [
+        "Researches patient or referrer needs and helps communicate available services.",
+        "Research, creative, sales, product, and analytics teams."
+      ],
+      "sales": [
+        "In commercial providers, works with organisations considering a healthcare service or contract.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "audit": [
+        "Tests financial records and controls, follows up on findings and reports the evidence to responsible leaders.",
+        "Finance, control owners, clients and audit leadership."
+      ],
+      "legal": [
+        "Advises on contracts, disputes, rights and obligations.",
+        "Business owners, clients, compliance and outside counsel"
+      ],
+      "kitchen": [
+        "Prepares food, coordinates kitchen service and checks quality and consistency.",
+        "Kitchen stations, purchasing and front-of-house staff"
+      ],
+      "editorial": [
+        "Researches, interprets and communicates ideas, records and cultural material.",
+        "Editors, researchers, communities, archives and audiences"
+      ],
+      "advisory": [
+        "Investigates a client’s problem and helps evaluate or implement practical changes.",
+        "Clients, project managers, analysts and subject specialists"
+      ],
+      "behavioural": [
+        "Investigates behaviour and applies evidence in clinical, workplace or research settings.",
+        "Clients or participants, research colleagues and relevant care or workplace teams"
+      ],
+      "medicine": [
+        "Reviews the clinical plan and communicates care decisions during a handover.",
+        "Patients, physicians, nurses and wider care teams."
+      ]
+    }
+  },
+  "banking": {
+    "name": "Banking",
+    "color": "#53738e",
+    "summary": "Deposits, payments and lending inside banks.",
+    "scenario": "A bank wants to reduce delays when small businesses apply for a loan.",
+    "scenarioTitle": "Processing a small-business loan",
+    "teams": {
+      "lending": "Reviews the application, asks for missing records and coordinates the lending decision.",
+      "risk": "Reviews changes in defaults, exceptions and portfolio exposure.",
+      "operations": "Coordinates application verification, account setup and servicing handoffs.",
+      "sales": "Works with business customers to understand their borrowing or payments needs.",
+      "engineering": "Builds systems that move application records between review teams.",
+      "finance": "Checks loan balances, reporting controls and financial records.",
+      "treasury": "Checks whether additional lending fits the bank’s funding and liquidity plans."
+    },
+    "branches": [
+      "lending",
+      "treasury",
+      "risk",
+      "operations",
+      "sales",
+      "accounting"
+    ],
+    "departments": {
+      "lending": [
+        "Reviews the application, asks for missing records and coordinates the lending decision.",
+        "In this example the team may coordinate with risk, operations, sales as the work moves between teams."
+      ],
+      "risk": [
+        "Reviews changes in defaults, exceptions and portfolio exposure.",
+        "In this example the team may coordinate with lending, operations, sales as the work moves between teams."
+      ],
+      "operations": [
+        "Coordinates application verification, account setup and servicing handoffs.",
+        "In this example the team may coordinate with lending, risk, sales as the work moves between teams."
+      ],
+      "sales": [
+        "Works with business customers to understand their borrowing or payments needs.",
+        "In this example the team may coordinate with lending, risk, operations as the work moves between teams."
+      ],
+      "engineering": [
+        "Builds systems that move application records between review teams.",
+        "In this example the team may coordinate with lending, risk, operations as the work moves between teams."
+      ],
+      "finance": [
+        "Checks loan balances, reporting controls and financial records.",
+        "In this example the team may coordinate with lending, risk, operations as the work moves between teams."
+      ],
+      "hr": [
+        "Helps banking teams plan hiring, onboard employees and handle workplace policies.",
+        "Hiring managers, applicants, employees, payroll, and business leaders."
+      ],
+      "treasury": [
+        "Manages funding and liquidity so the bank can meet obligations. Monitors how deposits, loans and market funding respond differently to changing rates or withdrawals.",
+        "Finance, markets, risk, and operations."
+      ],
+      "science": [
+        "Studies customer needs or tests assumptions about financial products and services.",
+        "Field teams, lab colleagues, producers and other specialists."
+      ],
+      "procurement": [
+        "Evaluates outsourced services and coordinates vendor handoffs and delivery risk.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "quality": [
+        "Samples applications and servicing work to check accuracy and identify recurring errors.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "compliance": [
+        "Checks how controls and processes support applicable banking obligations.",
+        "Legal counsel, operations, risk, and business owners."
+      ],
+      "security": [
+        "Protects accounts, payment systems and bank data and investigates suspicious access.",
+        "IT, engineering, business owners and risk teams."
+      ],
+      "product": [
+        "Prioritises changes to products such as deposits, payments and lending.",
+        "Design, engineering, user research, customer support and business leaders."
+      ],
+      "data": [
+        "Checks transaction and application data to understand customer, service and portfolio outcomes.",
+        "Domain specialists, engineering, product and business teams."
+      ],
+      "support": [
+        "Helps customers resolve problems with bank services and directs specialised cases.",
+        "Customers, operations, product, and frontline service teams."
+      ],
+      "marketing": [
+        "Studies who needs a banking product and how people understand its terms.",
+        "Research, creative, sales, product, and analytics teams."
+      ],
+      "design": [
+        "Makes flows such as account opening and payments easier to understand.",
+        "Product, research, software engineering, marketing, and accessibility specialists."
+      ],
+      "audit": [
+        "Tests financial records and controls, follows up on findings and reports the evidence to responsible leaders.",
+        "Finance, control owners, clients and audit leadership."
+      ],
+      "legal": [
+        "Advises on contracts, disputes, rights and obligations.",
+        "Business owners, clients, compliance and outside counsel"
+      ],
+      "advisory": [
+        "Investigates a client’s problem and helps evaluate or implement practical changes.",
+        "Clients, project managers, analysts and subject specialists"
+      ],
+      "behavioural": [
+        "Investigates behaviour and applies evidence in clinical, workplace or research settings.",
+        "Clients or participants, research colleagues and relevant care or workplace teams"
+      ]
+    }
+  },
+  "manufacturing": {
+    "name": "Manufacturing",
+    "color": "#906a49",
+    "summary": "Making goods and coordinating the teams, materials and equipment behind them.",
+    "scenario": "A factory needs to keep output on schedule while investigating a recurring defect.",
+    "scenarioTitle": "Tracing a recurring production fault",
+    "teams": {
+      "production": "Checks what is happening on the line and adjusts the production plan.",
+      "operations": "Coordinates materials, maintenance and deliveries while the issue is resolved.",
+      "engineering": "Builds or maintains software that records defects and equipment status.",
+      "data": "Looks for patterns across shifts, suppliers and equipment.",
+      "finance": "Measures the cost of rework, stock and interruptions.",
+      "hr": "Works with plant managers on staffing and training for affected teams.",
+      "quality": "Checks defects and verifies whether corrective actions work.",
+      "procurement": "Makes sure teams have the materials and suppliers needed for production."
+    },
+    "branches": [
+      "production",
+      "quality",
+      "procurement",
+      "industrialResearch",
+      "engineering",
+      "operations"
+    ],
+    "departments": {
+      "production": [
+        "Checks what is happening on the line and adjusts the production plan.",
+        "In this example the team may coordinate with operations, engineering & technology, data & analytics as the work moves between teams."
+      ],
+      "operations": [
+        "Coordinates materials, maintenance and deliveries while the issue is resolved.",
+        "In this example the team may coordinate with production, engineering & technology, data & analytics as the work moves between teams."
+      ],
+      "engineering": [
+        "Builds or maintains software that records defects and equipment status.",
+        "In this example the team may coordinate with production, operations, data & analytics as the work moves between teams."
+      ],
+      "data": [
+        "Looks for patterns across shifts, suppliers and equipment.",
+        "In this example the team may coordinate with production, operations, engineering & technology as the work moves between teams."
+      ],
+      "finance": [
+        "Measures the cost of rework, stock and interruptions.",
+        "In this example the team may coordinate with production, operations, engineering & technology as the work moves between teams."
+      ],
+      "hr": [
+        "Works with plant managers on staffing and training for affected teams.",
+        "In this example the team may coordinate with production, operations, engineering & technology as the work moves between teams."
+      ],
+      "treasury": [
+        "Plans funding for inventory, supplier payments and plant investment.",
+        "Finance, markets, risk, and operations."
+      ],
+      "science": [
+        "Tests new materials, processes or designs before using them in production.",
+        "Field teams, lab colleagues, producers and other specialists."
+      ],
+      "procurement": [
+        "Sources components and materials and plans for supplier delays.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "quality": [
+        "Measures defects, investigates root causes and checks corrective actions.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "compliance": [
+        "Tracks product, plant and documentation obligations relevant to the business.",
+        "Legal counsel, operations, risk, and business owners."
+      ],
+      "security": [
+        "Protects business systems and the networks that support plant operations.",
+        "IT, engineering, business owners and risk teams."
+      ],
+      "risk": [
+        "Assesses disruptions from suppliers, equipment failures and other operating exposures.",
+        "Credit teams, finance, compliance, operations, and senior leadership."
+      ],
+      "product": [
+        "Prioritises product improvements based on customer needs and manufacturing constraints.",
+        "Design, engineering, user research, customer support and business leaders."
+      ],
+      "marketing": [
+        "Studies how customers compare products and communicates what the company makes.",
+        "Research, creative, sales, product, and analytics teams."
+      ],
+      "sales": [
+        "Works with buyers, distributors or commercial accounts.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "support": [
+        "Handles after-sales questions and recurring issues with products or equipment.",
+        "Customers, operations, product, and frontline service teams."
+      ],
+      "design": [
+        "Designs interfaces or workflows used by operators, customers and service teams.",
+        "Product, research, software engineering, marketing, and accessibility specialists."
+      ],
+      "audit": [
+        "Tests financial records and controls, follows up on findings and reports the evidence to responsible leaders.",
+        "Finance, control owners, clients and audit leadership."
+      ],
+      "legal": [
+        "Advises on contracts, disputes, rights and obligations.",
+        "Business owners, clients, compliance and outside counsel"
+      ],
+      "editorial": [
+        "Researches, interprets and communicates ideas, records and cultural material.",
+        "Editors, researchers, communities, archives and audiences"
+      ],
+      "advisory": [
+        "Investigates a client’s problem and helps evaluate or implement practical changes.",
+        "Clients, project managers, analysts and subject specialists"
+      ],
+      "behavioural": [
+        "Investigates behaviour and applies evidence in clinical, workplace or research settings.",
+        "Clients or participants, research colleagues and relevant care or workplace teams"
+      ]
+    }
+  },
+  "retail": {
+    "name": "Retail",
+    "color": "#a06a6d",
+    "summary": "How goods are selected, stocked, sold and returned in stores and online.",
+    "scenario": "A retailer launches a promotion and some stores run out of the featured products.",
+    "scenarioTitle": "Running a promotion across stores",
+    "teams": {
+      "store": "Checks what is on the floor, helps customers and flags missing stock.",
+      "operations": "Moves stock between locations and updates replenishment plans.",
+      "marketing": "Reviews the campaign’s reach and updates promotions based on availability.",
+      "product": "Improves how customers see stock or choose delivery options online.",
+      "data": "Compares sales and availability across stores to understand where the plan broke down.",
+      "finance": "Reconciles sales and returns and checks how inventory changes reach the accounts."
+    },
+    "branches": [
+      "store",
+      "operations",
+      "marketing",
+      "product",
+      "data",
+      "accounting"
+    ],
+    "departments": {
+      "store": [
+        "Checks what is on the floor, helps customers and flags missing stock.",
+        "In this example the team may coordinate with operations, marketing, product as the work moves between teams."
+      ],
+      "operations": [
+        "Moves stock between locations and updates replenishment plans.",
+        "In this example the team may coordinate with store operations, marketing, product as the work moves between teams."
+      ],
+      "marketing": [
+        "Reviews the campaign’s reach and updates promotions based on availability.",
+        "In this example the team may coordinate with store operations, operations, product as the work moves between teams."
+      ],
+      "product": [
+        "Improves how customers see stock or choose delivery options online.",
+        "In this example the team may coordinate with store operations, operations, marketing as the work moves between teams."
+      ],
+      "data": [
+        "Compares sales and availability across stores to understand where the plan broke down.",
+        "In this example the team may coordinate with store operations, operations, marketing as the work moves between teams."
+      ],
+      "finance": [
+        "Reconciles sales and returns and checks how inventory changes reach the accounts.",
+        "In this example the team may coordinate with store operations, operations, marketing as the work moves between teams."
+      ],
+      "hr": [
+        "Helps retail teams plan hiring, onboard employees and handle workplace policies.",
+        "Hiring managers, applicants, employees, payroll, and business leaders."
+      ],
+      "treasury": [
+        "Plans cash and working capital across stock purchases, sales and returns.",
+        "Finance, markets, risk, and operations."
+      ],
+      "science": [
+        "Studies how people shop and tests how changes affect their experience.",
+        "Field teams, lab colleagues, producers and other specialists."
+      ],
+      "procurement": [
+        "Sources stock and works with suppliers to meet replenishment and delivery plans.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "quality": [
+        "Checks returns patterns, stock procedures and service or product defects.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "compliance": [
+        "Tracks relevant obligations around promotions, consumer service and records.",
+        "Legal counsel, operations, risk, and business owners."
+      ],
+      "security": [
+        "Protects payment, inventory and customer systems from unauthorised access.",
+        "IT, engineering, business owners and risk teams."
+      ],
+      "risk": [
+        "Tracks inventory loss, disruption and other exposures that affect store operations.",
+        "Credit teams, finance, compliance, operations, and senior leadership."
+      ],
+      "engineering": [
+        "Maintains software for online sales, stock records, checkout or store services.",
+        "Product, design, operations, security and other engineers."
+      ],
+      "support": [
+        "Handles order, delivery, product and returns questions.",
+        "Customers, operations, product, and frontline service teams."
+      ],
+      "sales": [
+        "In business-facing retail operations, supports account sales and commercial customer relationships.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "design": [
+        "Improves digital shopping, checkout and returns journeys.",
+        "Product, research, software engineering, marketing, and accessibility specialists."
+      ],
+      "audit": [
+        "Tests financial records and controls, follows up on findings and reports the evidence to responsible leaders.",
+        "Finance, control owners, clients and audit leadership."
+      ],
+      "advisory": [
+        "Investigates a client’s problem and helps evaluate or implement practical changes.",
+        "Clients, project managers, analysts and subject specialists"
+      ],
+      "behavioural": [
+        "Investigates behaviour and applies evidence in clinical, workplace or research settings.",
+        "Clients or participants, research colleagues and relevant care or workplace teams"
+      ]
+    }
+  },
+  "energy": {
+    "name": "Energy",
+    "color": "#866c9b",
+    "summary": "Producing, delivering and managing power across infrastructure and services.",
+    "scenario": "A utility wants to connect a new power project to its electrical network.",
+    "scenarioTitle": "Connecting a project to the power grid",
+    "teams": {
+      "power": "Checks network performance, equipment limits and design assumptions.",
+      "operations": "Coordinates project handoffs and plans work that affects existing services.",
+      "engineering": "Maintains software for project records, outage tracking or operating data.",
+      "data": "Checks that demand and equipment data can support the planning assumptions.",
+      "finance": "Tracks project costs and how infrastructure investment is recorded.",
+      "hr": "Coordinates staffing and onboarding for engineering and site teams.",
+      "science": "Tests power-system assumptions before the project commits to a design."
+    },
+    "branches": [
+      "power",
+      "energyResearch",
+      "operations",
+      "engineering",
+      "accounting",
+      "hr"
+    ],
+    "departments": {
+      "power": [
+        "Checks network performance, equipment limits and design assumptions.",
+        "In this example the team may coordinate with operations, engineering & technology, data & analytics as the work moves between teams."
+      ],
+      "operations": [
+        "Coordinates project handoffs and plans work that affects existing services.",
+        "In this example the team may coordinate with power systems, engineering & technology, data & analytics as the work moves between teams."
+      ],
+      "engineering": [
+        "Maintains software for project records, outage tracking or operating data.",
+        "In this example the team may coordinate with power systems, operations, data & analytics as the work moves between teams."
+      ],
+      "data": [
+        "Checks that demand and equipment data can support the planning assumptions.",
+        "In this example the team may coordinate with power systems, operations, engineering & technology as the work moves between teams."
+      ],
+      "finance": [
+        "Tracks project costs and how infrastructure investment is recorded.",
+        "In this example the team may coordinate with power systems, operations, engineering & technology as the work moves between teams."
+      ],
+      "hr": [
+        "Coordinates staffing and onboarding for engineering and site teams.",
+        "In this example the team may coordinate with power systems, operations, engineering & technology as the work moves between teams."
+      ],
+      "treasury": [
+        "Plans funding for capital-intensive work and tracks financial exposure across long project timelines.",
+        "Finance, markets, risk, and operations."
+      ],
+      "science": [
+        "Studies grid performance, storage, generation and demand. Teams test technologies or methods before committing to designs or operating changes.",
+        "Field teams, lab colleagues, producers and other specialists."
+      ],
+      "procurement": [
+        "Sources project equipment, materials and contractors and tracks lead times.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "quality": [
+        "Investigates failures and checks that operating and project processes meet safety and quality standards.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "compliance": [
+        "Coordinates evidence for project, operating and reporting obligations.",
+        "Legal counsel, operations, risk, and business owners."
+      ],
+      "security": [
+        "Works to protect business, metering and operational systems.",
+        "IT, engineering, business owners and risk teams."
+      ],
+      "risk": [
+        "Studies operating, market and project risks that could affect generation or service.",
+        "Credit teams, finance, compliance, operations, and senior leadership."
+      ],
+      "support": [
+        "Handles service or billing enquiries and escalates faults or supply interruptions.",
+        "Customers, operations, product, and frontline service teams."
+      ],
+      "product": [
+        "Shapes customer tools, billing services or energy management products.",
+        "Design, engineering, user research, customer support and business leaders."
+      ],
+      "marketing": [
+        "Studies customer needs and how to communicate tariffs, services or programmes.",
+        "Research, creative, sales, product, and analytics teams."
+      ],
+      "sales": [
+        "Works with customers or organisations purchasing energy services or project capabilities.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "design": [
+        "Designs how staff and customers use monitoring, billing or service tools.",
+        "Product, research, software engineering, marketing, and accessibility specialists."
+      ],
+      "audit": [
+        "Tests financial records and controls, follows up on findings and reports the evidence to responsible leaders.",
+        "Finance, control owners, clients and audit leadership."
+      ],
+      "legal": [
+        "Advises on contracts, disputes, rights and obligations.",
+        "Business owners, clients, compliance and outside counsel"
+      ],
+      "editorial": [
+        "Researches, interprets and communicates ideas, records and cultural material.",
+        "Editors, researchers, communities, archives and audiences"
+      ],
+      "advisory": [
+        "Investigates a client’s problem and helps evaluate or implement practical changes.",
+        "Clients, project managers, analysts and subject specialists"
+      ]
+    }
+  },
+  "hospitality": {
+    "name": "Hospitality",
+    "color": "#9d735b",
+    "summary": "Hotels, restaurants and the teams that shape a guest’s experience.",
+    "scenario": "A hotel has a large event and needs to coordinate arrivals, rooms and meal service.",
+    "scenarioTitle": "Preparing for a fully booked hotel",
+    "teams": {
+      "hotel": "Coordinates arrivals, room assignments and guest requests.",
+      "kitchen": "Plans preparation and meal service around the event schedule.",
+      "operations": "Coordinates staffing, supplies and handoffs across teams.",
+      "hr": "Plans shift coverage and onboarding with department leads.",
+      "marketing": "Helps guests and event organisers understand what services are available.",
+      "finance": "Tracks bookings, supplier costs and payments.",
+      "housekeeping": "Plans room readiness and shares maintenance issues with the front office."
+    },
+    "branches": [
+      "hotel",
+      "housekeeping",
+      "kitchen",
+      "operations",
+      "hr",
+      "marketing"
+    ],
+    "departments": {
+      "hotel": [
+        "Coordinates arrivals, room assignments and guest requests.",
+        "Guests, front office, housekeeping and food service"
+      ],
+      "kitchen": [
+        "Plans preparation and meal service around the event schedule.",
+        "Kitchen stations, purchasing and front-of-house staff"
+      ],
+      "operations": [
+        "Coordinates staffing, supplies and handoffs across teams.",
+        "Frontline teams, partner organisations, and managers responsible for service delivery."
+      ],
+      "hr": [
+        "Plans shift coverage and onboarding with department leads.",
+        "Hiring managers, applicants, employees, payroll, and business leaders."
+      ],
+      "marketing": [
+        "Helps guests and event organisers understand what services are available.",
+        "Research, creative, sales, product, and analytics teams."
+      ],
+      "finance": [
+        "Tracks bookings, supplier costs and payments.",
+        "Finance leadership, operations, product and other business teams."
+      ],
+      "procurement": [
+        "Checks whether suppliers can deliver food, linen and equipment in time.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "quality": [
+        "Checks service procedures and follows up on recurring issues.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "sales": [
+        "Works with businesses and organisers considering a venue or group booking.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "security": [
+        "Helps protect guest records, booking systems and payment data.",
+        "IT, engineering, business owners and risk teams."
+      ],
+      "legal": [
+        "Advises on contracts, disputes, rights and obligations.",
+        "Business owners, clients, compliance and outside counsel"
+      ],
+      "housekeeping": [
+        "Plans room readiness and shares maintenance issues with the front office.",
+        "Room attendants, front office, guests and maintenance."
+      ]
+    }
+  },
+  "education": {
+    "name": "Education",
+    "color": "#7d759d",
+    "summary": "Teaching, learning support and the work that helps schools and education providers operate.",
+    "scenario": "A school finds that students are struggling with a difficult unit and wants to improve how it teaches and assesses it.",
+    "scenarioTitle": "Helping students get unstuck",
+    "teams": {
+      "teaching": "Reviews student work, adjusts teaching and checks whether students understand the unit better.",
+      "operations": "Coordinates room, timetable and learning resource changes.",
+      "data": "Helps staff interpret patterns in participation and assessment.",
+      "hr": "Supports staff recruitment, development and onboarding.",
+      "engineering": "Supports software and systems for learning and assessment.",
+      "finance": "Tracks spending on staffing, learning resources and systems."
+    },
+    "branches": [
+      "teaching",
+      "operations",
+      "data",
+      "hr",
+      "engineering",
+      "accounting"
+    ],
+    "departments": {
+      "teaching": [
+        "Reviews student work, adjusts teaching and checks whether students understand the unit better.",
+        "Students, teachers, school leaders and families."
+      ],
+      "operations": [
+        "Coordinates room, timetable and learning resource changes.",
+        "Frontline teams, partner organisations, and managers responsible for service delivery."
+      ],
+      "data": [
+        "Helps staff interpret patterns in participation and assessment.",
+        "Domain specialists, engineering, product and business teams."
+      ],
+      "hr": [
+        "Supports staff recruitment, development and onboarding.",
+        "Hiring managers, applicants, employees, payroll, and business leaders."
+      ],
+      "engineering": [
+        "Supports software and systems for learning and assessment.",
+        "Product, design, operations, security and other engineers."
+      ],
+      "finance": [
+        "Tracks spending on staffing, learning resources and systems.",
+        "Finance leadership, operations, product and other business teams."
+      ],
+      "quality": [
+        "Reviews service processes and evidence used to guide improvements.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "security": [
+        "Helps protect student records and learning systems.",
+        "IT, engineering, business owners and risk teams."
+      ],
+      "procurement": [
+        "Sources books, equipment and services needed by staff and students.",
+        "Suppliers, finance, logistics and operations."
+      ]
+    }
+  },
+  "construction": {
+    "name": "Construction",
+    "color": "#96704f",
+    "summary": "Building and infrastructure work, from planning and site delivery to safety, purchasing and payment.",
+    "scenario": "A delayed delivery affects several trades working on the same building.",
+    "scenarioTitle": "Keeping a building project on schedule",
+    "teams": {
+      "construction": "Reschedules work on site and checks that design changes reach the right teams.",
+      "procurement": "Works with suppliers to confirm materials and delivery alternatives.",
+      "quality": "Checks what can safely proceed while the plan changes.",
+      "operations": "Coordinates access, equipment and handoffs across crews.",
+      "engineering": "Checks design information and keeps project records usable by site teams.",
+      "finance": "Tracks the cost of changes and checks invoices before payment."
+    },
+    "branches": [
+      "construction",
+      "procurement",
+      "quality",
+      "operations",
+      "engineering",
+      "accounting"
+    ],
+    "departments": {
+      "construction": [
+        "Reschedules work on site and checks that design changes reach the right teams.",
+        "Site teams, designers, subcontractors and clients."
+      ],
+      "procurement": [
+        "Works with suppliers to confirm materials and delivery alternatives.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "quality": [
+        "Checks what can safely proceed while the plan changes.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "operations": [
+        "Coordinates access, equipment and handoffs across crews.",
+        "Frontline teams, partner organisations, and managers responsible for service delivery."
+      ],
+      "engineering": [
+        "Checks design information and keeps project records usable by site teams.",
+        "Product, design, operations, security and other engineers."
+      ],
+      "finance": [
+        "Tracks the cost of changes and checks invoices before payment.",
+        "Finance leadership, operations, product and other business teams."
+      ],
+      "hr": [
+        "Coordinates staffing and onboarding across sites.",
+        "Hiring managers, applicants, employees, payroll, and business leaders."
+      ],
+      "security": [
+        "Protects schedules, tender information and project records.",
+        "IT, engineering, business owners and risk teams."
+      ]
+    }
+  },
+  "property": {
+    "name": "Real Estate & Property",
+    "color": "#8a7760",
+    "summary": "Operating, leasing and maintaining property, from buildings and facilities to tenant services.",
+    "scenario": "An occupied building needs repairs, and the property team must coordinate work around tenants.",
+    "scenarioTitle": "Restoring a building service",
+    "teams": {
+      "property": "Schedules the work, tells tenants what to expect and follows up on complaints.",
+      "operations": "Coordinates building access and service appointments.",
+      "sales": "Handles leasing conversations and manages commitments to prospective tenants.",
+      "procurement": "Evaluates contractors, service costs and availability.",
+      "finance": "Checks repair costs, owner budgets and payment records.",
+      "compliance": "Reviews obligations and checks whether service decisions are well documented."
+    },
+    "branches": [
+      "property",
+      "operations",
+      "sales",
+      "procurement",
+      "accounting",
+      "compliance"
+    ],
+    "departments": {
+      "property": [
+        "Schedules the work, tells tenants what to expect and follows up on complaints.",
+        "Tenants, owners, contractors and finance teams."
+      ],
+      "operations": [
+        "Coordinates building access and service appointments.",
+        "Frontline teams, partner organisations, and managers responsible for service delivery."
+      ],
+      "sales": [
+        "Handles leasing conversations and manages commitments to prospective tenants.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "procurement": [
+        "Evaluates contractors, service costs and availability.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "finance": [
+        "Checks repair costs, owner budgets and payment records.",
+        "Finance leadership, operations, product and other business teams."
+      ],
+      "compliance": [
+        "Reviews obligations and checks whether service decisions are well documented.",
+        "Legal counsel, operations, risk, and business owners."
+      ]
+    }
+  },
+  "logistics": {
+    "name": "Transport, Logistics & Wholesale",
+    "color": "#5c7c82",
+    "summary": "Moving people and goods, running warehouses, supplying businesses and coordinating deliveries.",
+    "scenario": "A wholesale distributor is behind schedule and must decide how to use limited transport and warehouse capacity.",
+    "scenarioTitle": "Recovering late shipments",
+    "teams": {
+      "logistics": "Reroutes or reschedules shipments, and keeps warehouse and carrier handoffs working.",
+      "procurement": "Checks supply availability, order quantities and supplier changes.",
+      "operations": "Adjusts staffing and coordinates local handoffs when work moves.",
+      "sales": "Discusses delivery options and priorities with business customers.",
+      "data": "Measures where delays accumulate and what recovery changes help.",
+      "finance": "Tracks transport costs, inventory and billing effects."
+    },
+    "branches": [
+      "logistics",
+      "procurement",
+      "operations",
+      "sales",
+      "data",
+      "accounting"
+    ],
+    "departments": {
+      "logistics": [
+        "Reroutes or reschedules shipments, and keeps warehouse and carrier handoffs working.",
+        "Suppliers, dispatch, warehouse teams and business customers."
+      ],
+      "procurement": [
+        "Checks supply availability, order quantities and supplier changes.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "operations": [
+        "Adjusts staffing and coordinates local handoffs when work moves.",
+        "Frontline teams, partner organisations, and managers responsible for service delivery."
+      ],
+      "sales": [
+        "Discusses delivery options and priorities with business customers.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "data": [
+        "Measures where delays accumulate and what recovery changes help.",
+        "Domain specialists, engineering, product and business teams."
+      ],
+      "finance": [
+        "Tracks transport costs, inventory and billing effects.",
+        "Finance leadership, operations, product and other business teams."
+      ],
+      "hr": [
+        "Supports recruiting and staff coverage at warehouses and transport sites.",
+        "Hiring managers, applicants, employees, payroll, and business leaders."
+      ],
+      "security": [
+        "Protects stock, dispatch and carrier systems.",
+        "IT, engineering, business owners and risk teams."
+      ]
+    }
+  },
+  "public": {
+    "name": "Government & Community Services",
+    "color": "#638169",
+    "summary": "Public administration, local services and community programmes that help people access support.",
+    "scenario": "A public agency finds that eligible residents often abandon a confusing application.",
+    "scenarioTitle": "Improving access to a public service",
+    "teams": {
+      "public": "Reviews access barriers and coordinates changes with delivery partners.",
+      "operations": "Changes the service process and tracks delays and unresolved requests.",
+      "data": "Checks where applications stop and whether changes reach the intended groups.",
+      "compliance": "Reviews how eligibility and records are handled.",
+      "hr": "Supports staffing and training for teams helping residents.",
+      "finance": "Tracks spending and supports the checks needed for public accountability."
+    },
+    "branches": [
+      "public",
+      "operations",
+      "data",
+      "compliance",
+      "hr",
+      "accounting"
+    ],
+    "departments": {
+      "public": [
+        "Reviews access barriers and coordinates changes with delivery partners.",
+        "Residents, service staff, policy teams and community organisations."
+      ],
+      "operations": [
+        "Changes the service process and tracks delays and unresolved requests.",
+        "Frontline teams, partner organisations, and managers responsible for service delivery."
+      ],
+      "data": [
+        "Checks where applications stop and whether changes reach the intended groups.",
+        "Domain specialists, engineering, product and business teams."
+      ],
+      "compliance": [
+        "Reviews how eligibility and records are handled.",
+        "Legal counsel, operations, risk, and business owners."
+      ],
+      "hr": [
+        "Supports staffing and training for teams helping residents.",
+        "Hiring managers, applicants, employees, payroll, and business leaders."
+      ],
+      "finance": [
+        "Tracks spending and supports the checks needed for public accountability.",
+        "Finance leadership, operations, product and other business teams."
+      ],
+      "procurement": [
+        "Sources goods and services and tracks supplier performance.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "security": [
+        "Helps protect public records and service systems.",
+        "IT, engineering, business owners and risk teams."
+      ],
+      "quality": [
+        "Checks service quality and where residents encounter repeated problems.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "design": [
+        "Shapes how people experience products, services and communications.",
+        "Product, research, software engineering, marketing, and accessibility specialists."
+      ],
+      "editorial": [
+        "Researches, interprets and communicates ideas, records and cultural material.",
+        "Editors, researchers, communities, archives and audiences"
+      ]
+    }
+  },
+  "media": {
+    "name": "Media, Arts & Entertainment",
+    "color": "#976d81",
+    "summary": "Publishing, film, events, culture and other work that creates and brings content to audiences.",
+    "scenario": "A production team needs to finish a project on time while keeping its creative, audience and rights decisions aligned.",
+    "scenarioTitle": "Preparing a production for release",
+    "teams": {
+      "media": "Coordinates creative work, schedule and resources through production.",
+      "design": "Develops visual concepts and materials to help audiences understand the work.",
+      "marketing": "Researches audiences and plans how to reach them.",
+      "sales": "Works with advertisers, sponsors, clients or other commercial partners where relevant.",
+      "operations": "Coordinates schedules, permissions, locations and practical handoffs.",
+      "finance": "Tracks production spending and financial commitments."
+    },
+    "branches": [
+      "media",
+      "design",
+      "marketing",
+      "sales",
+      "operations",
+      "accounting"
+    ],
+    "departments": {
+      "media": [
+        "Coordinates creative work, schedule and resources through production.",
+        "Creatives, editors, production crews and distribution teams."
+      ],
+      "design": [
+        "Develops visual concepts and materials to help audiences understand the work.",
+        "Product, research, software engineering, marketing, and accessibility specialists."
+      ],
+      "marketing": [
+        "Researches audiences and plans how to reach them.",
+        "Research, creative, sales, product, and analytics teams."
+      ],
+      "sales": [
+        "Works with advertisers, sponsors, clients or other commercial partners where relevant.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "operations": [
+        "Coordinates schedules, permissions, locations and practical handoffs.",
+        "Frontline teams, partner organisations, and managers responsible for service delivery."
+      ],
+      "finance": [
+        "Tracks production spending and financial commitments.",
+        "Finance leadership, operations, product and other business teams."
+      ],
+      "hr": [
+        "Recruits production staff and coordinates onboarding.",
+        "Hiring managers, applicants, employees, payroll, and business leaders."
+      ],
+      "quality": [
+        "Checks production standards, handoffs and recurring issues.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "editorial": [
+        "Researches, interprets and communicates ideas, records and cultural material.",
+        "Editors, researchers, communities, archives and audiences"
+      ]
+    }
+  },
+  "professional": {
+    "name": "Professional & Technical Services",
+    "color": "#6b768e",
+    "summary": "Expert work done for clients in consulting, legal services, accounting, research and technical services.",
+    "scenario": "A client asks a specialist firm to investigate what is causing an expensive service problem.",
+    "scenarioTitle": "Turning a client question into a project",
+    "teams": {
+      "advisory": "Defines the client question, collects evidence and develops recommendations.",
+      "data": "Checks how the client measures the problem and tests competing explanations.",
+      "engineering": "Builds or assesses the tools and systems used in technical work.",
+      "sales": "Scopes prospective work and hands commitments over to the delivery team.",
+      "operations": "Plans deadlines, records and team handoffs across engagements.",
+      "finance": "Tracks project spending, billing and financial records."
+    },
+    "branches": [
+      "advisory",
+      "data",
+      "engineering",
+      "sales",
+      "operations",
+      "accounting"
+    ],
+    "departments": {
+      "advisory": [
+        "Defines the client question, collects evidence and develops recommendations.",
+        "Clients, project managers, analysts and subject specialists"
+      ],
+      "data": [
+        "Checks how the client measures the problem and tests competing explanations.",
+        "Domain specialists, engineering, product and business teams."
+      ],
+      "engineering": [
+        "Builds or assesses the tools and systems used in technical work.",
+        "Product, design, operations, security and other engineers."
+      ],
+      "sales": [
+        "Scopes prospective work and hands commitments over to the delivery team.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "operations": [
+        "Plans deadlines, records and team handoffs across engagements.",
+        "Frontline teams, partner organisations, and managers responsible for service delivery."
+      ],
+      "finance": [
+        "Tracks project spending, billing and financial records.",
+        "Finance leadership, operations, product and other business teams."
+      ],
+      "audit": [
+        "Reviews evidence and controls for audit and assurance clients.",
+        "Finance, control owners, clients and audit leadership."
+      ],
+      "hr": [
+        "Plans staffing for specialist and client delivery teams.",
+        "Hiring managers, applicants, employees, payroll, and business leaders."
+      ],
+      "legal": [
+        "Advises on contracts, disputes, rights and obligations.",
+        "Business owners, clients, compliance and outside counsel"
+      ]
+    }
+  },
+  "mining": {
+    "name": "Mining & Natural Resources",
+    "color": "#83734d",
+    "summary": "Extracting mineral resources and coordinating engineering, safety, logistics and environmental monitoring.",
+    "scenario": "New site observations affect the assumptions behind a mine’s production plan.",
+    "scenarioTitle": "Updating a mine’s operating plan",
+    "teams": {
+      "mining": "Checks site data and updates the engineering and production plan.",
+      "quality": "Reviews safeguards and follows up on findings that affect site operations.",
+      "operations": "Coordinates people, equipment and transport as the plan changes.",
+      "procurement": "Checks availability of site supplies, equipment and services.",
+      "data": "Compares site measurements with production and planning assumptions.",
+      "finance": "Tracks extraction costs and the financial effects of changes at the site."
+    },
+    "branches": [
+      "mining",
+      "quality",
+      "operations",
+      "procurement",
+      "data",
+      "accounting"
+    ],
+    "departments": {
+      "mining": [
+        "Checks site data and updates the engineering and production plan.",
+        "Site crews, geologists, engineers and safety teams."
+      ],
+      "quality": [
+        "Reviews safeguards and follows up on findings that affect site operations.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "operations": [
+        "Coordinates people, equipment and transport as the plan changes.",
+        "Frontline teams, partner organisations, and managers responsible for service delivery."
+      ],
+      "procurement": [
+        "Checks availability of site supplies, equipment and services.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "data": [
+        "Compares site measurements with production and planning assumptions.",
+        "Domain specialists, engineering, product and business teams."
+      ],
+      "finance": [
+        "Tracks extraction costs and the financial effects of changes at the site.",
+        "Finance leadership, operations, product and other business teams."
+      ]
+    }
+  },
+  "water": {
+    "name": "Water & Environmental Services",
+    "color": "#4b8390",
+    "summary": "Water supply, wastewater, waste collection and environmental services.",
+    "scenario": "A treatment facility finds readings it needs to verify and coordinate across teams.",
+    "scenarioTitle": "Following up on unexpected plant readings",
+    "teams": {
+      "water": "Checks operational records and follows up on differences in plant readings.",
+      "quality": "Reviews how readings were checked and how concerns were escalated.",
+      "operations": "Coordinates staffing, maintenance and responses to service interruptions.",
+      "engineering": "Maintains systems used to capture and share site information.",
+      "data": "Validates measurements and looks for changes over time.",
+      "finance": "Tracks service costs, maintenance spending and resource needs."
+    },
+    "branches": [
+      "water",
+      "quality",
+      "operations",
+      "engineering",
+      "data",
+      "accounting"
+    ],
+    "departments": {
+      "water": [
+        "Checks operational records and follows up on differences in plant readings.",
+        "Plant staff, maintenance, quality and regulatory teams."
+      ],
+      "quality": [
+        "Reviews how readings were checked and how concerns were escalated.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "operations": [
+        "Coordinates staffing, maintenance and responses to service interruptions.",
+        "Frontline teams, partner organisations, and managers responsible for service delivery."
+      ],
+      "engineering": [
+        "Maintains systems used to capture and share site information.",
+        "Product, design, operations, security and other engineers."
+      ],
+      "data": [
+        "Validates measurements and looks for changes over time.",
+        "Domain specialists, engineering, product and business teams."
+      ],
+      "finance": [
+        "Tracks service costs, maintenance spending and resource needs.",
+        "Finance leadership, operations, product and other business teams."
+      ],
+      "science": [
+        "Investigates questions through experiments, measurement, and analysis.",
+        "Field teams, lab colleagues, producers and other specialists."
+      ]
+    }
+  },
+  "insurance": {
+    "name": "Insurance",
+    "color": "#6f7799",
+    "summary": "Assessing risks, designing coverage, serving customers and resolving claims.",
+    "scenario": "An insurer wants to understand why one group of policies is costing more than expected.",
+    "scenarioTitle": "Understanding a change in claims costs",
+    "teams": {
+      "actuarial": "Tests whether claim frequency, severity or model assumptions explain the change.",
+      "underwriting": "Reviews whether the affected policies were assessed consistently.",
+      "claims": "Checks the claims records and explains how cases were handled.",
+      "sales": "Helps explain how products and coverage are discussed with customers and partners.",
+      "operations": "Checks whether records, queues or service processes contributed to delays.",
+      "finance": "Reconciles costs and reports how the change affects financial results."
+    },
+    "branches": [
+      "actuarial",
+      "underwriting",
+      "claims",
+      "sales",
+      "operations",
+      "accounting"
+    ],
+    "departments": {
+      "actuarial": [
+        "Tests whether claim frequency, severity or model assumptions explain the change.",
+        "Underwriting, claims, finance, product and risk teams."
+      ],
+      "underwriting": [
+        "Reviews whether the affected policies were assessed consistently.",
+        "Applicants, sales, actuarial and risk teams."
+      ],
+      "claims": [
+        "Checks the claims records and explains how cases were handled.",
+        "Customers, claims teams, assessors and policy specialists."
+      ],
+      "sales": [
+        "Helps explain how products and coverage are discussed with customers and partners.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "operations": [
+        "Checks whether records, queues or service processes contributed to delays.",
+        "Frontline teams, partner organisations, and managers responsible for service delivery."
+      ],
+      "finance": [
+        "Reconciles costs and reports how the change affects financial results.",
+        "Finance leadership, operations, product and other business teams."
+      ],
+      "risk": [
+        "Monitors exposures and helps assess how changes in claims and operations affect the business.",
+        "Credit teams, finance, compliance, operations, and senior leadership."
+      ],
+      "security": [
+        "Protects policy and claims records and responds to suspicious access.",
+        "IT, engineering, business owners and risk teams."
+      ]
+    }
+  },
+  "repair": {
+    "name": "Repair & Personal Services",
+    "color": "#9a7a61",
+    "summary": "Local services such as equipment repair, maintenance and customer-facing personal services.",
+    "scenario": "A service centre notices customers returning with the same problem after a repair.",
+    "scenarioTitle": "Reducing repeat service visits",
+    "teams": {
+      "repair": "Reviews diagnoses and completion checks to understand repeat work.",
+      "operations": "Coordinates appointments, staffing and returns across the service team.",
+      "support": "Captures what customers report and escalates repeat complaints.",
+      "procurement": "Checks whether parts and supplies meet technicians’ needs.",
+      "quality": "Reviews completed work and helps teams check whether fixes hold.",
+      "finance": "Tracks service costs, repeat visits and customer charges."
+    },
+    "branches": [
+      "repair",
+      "operations",
+      "support",
+      "procurement",
+      "quality",
+      "accounting"
+    ],
+    "departments": {
+      "repair": [
+        "Reviews diagnoses and completion checks to understand repeat work.",
+        "Customers, service advisers, technicians and parts suppliers."
+      ],
+      "operations": [
+        "Coordinates appointments, staffing and returns across the service team.",
+        "Frontline teams, partner organisations, and managers responsible for service delivery."
+      ],
+      "support": [
+        "Captures what customers report and escalates repeat complaints.",
+        "Customers, operations, product, and frontline service teams."
+      ],
+      "procurement": [
+        "Checks whether parts and supplies meet technicians’ needs.",
+        "Suppliers, finance, logistics and operations."
+      ],
+      "quality": [
+        "Reviews completed work and helps teams check whether fixes hold.",
+        "Frontline operators, compliance, engineering and service leads."
+      ],
+      "finance": [
+        "Tracks service costs, repeat visits and customer charges.",
+        "Finance leadership, operations, product and other business teams."
+      ],
+      "engineering": [
+        "Designs, builds and runs the systems the organisation depends on.",
+        "Product, design, operations, security and other engineers."
+      ]
+    }
+  },
+  "telecom": {
+    "name": "Telecommunications",
+    "color": "#6c8499",
+    "summary": "Building and running the mobile, broadband and other communication services people and organisations use.",
+    "scenarioTitle": "Investigating a local connectivity outage",
+    "scenario": "A provider sees several customers in the same area lose service and needs to coordinate repairs and updates.",
+    "teams": {
+      "network": "Checks network measurements and works with field teams to narrow down the fault.",
+      "engineering": "Maintains tools used to monitor service, locate faults and track work.",
+      "operations": "Coordinates field appointments and handoffs during service restoration.",
+      "support": "Updates customers and records what they are experiencing.",
+      "sales": "Coordinates updates with business customers who rely on the service.",
+      "finance": "Tracks repair costs and service charges that need adjustment."
+    },
+    "branches": [
+      "network",
+      "engineering",
+      "operations",
+      "support",
+      "sales",
+      "accounting"
+    ],
+    "departments": {
+      "network": [
+        "Checks network measurements and works with field teams to narrow down the fault.",
+        "Network engineers, field technicians, service operations and customers."
+      ],
+      "engineering": [
+        "Maintains tools used to monitor service, locate faults and track work.",
+        "Product, design, operations, security and other engineers."
+      ],
+      "operations": [
+        "Coordinates field appointments and handoffs during service restoration.",
+        "Frontline teams, partner organisations, and managers responsible for service delivery."
+      ],
+      "support": [
+        "Updates customers and records what they are experiencing.",
+        "Customers, operations, product, and frontline service teams."
+      ],
+      "sales": [
+        "Coordinates updates with business customers who rely on the service.",
+        "Prospective customers, marketing, product specialists, legal, and account teams."
+      ],
+      "finance": [
+        "Tracks repair costs and service charges that need adjustment.",
+        "Finance leadership, operations, product and other business teams."
+      ],
+      "security": [
+        "Reviews unexpected access and protects systems used to operate the network.",
+        "IT, engineering, business owners and risk teams."
+      ]
+    }
+  }
+}

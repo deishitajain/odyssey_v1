@@ -1,0 +1,660 @@
+{
+  "product": {
+    "name": "Product",
+    "summary": "Decides which problems a product team should solve and how to measure whether the work helped.",
+    "people": "Design, engineering, user research, customer support and business leaders.",
+    "preparation": [
+      "Entry routes include associate product roles and internships. A background in business, design, engineering or another field can be useful. Check the degree and experience asked for in each posting.",
+      [
+        "User research and problem framing",
+        "Basic statistics and product metrics",
+        "Business models and prioritisation"
+      ],
+      "Explain one product decision, the alternatives you considered, and how you would tell if it worked."
+    ]
+  },
+  "engineering": {
+    "name": "Engineering & Technology",
+    "summary": "Designs, builds and runs the systems the organisation depends on.",
+    "people": "Product, design, operations, security and other engineers.",
+    "preparation": [
+      "Many software developer postings ask for a bachelor’s in computing, engineering, mathematics or a related field. A relevant B.Tech is one route. Check whether the employer also considers equivalent experience.",
+      [
+        "Programming and debugging",
+        "Data structures and algorithms",
+        "Databases, operating systems and networking"
+      ],
+      "Build and test a small application. Be ready to trace what happens when someone uses it."
+    ]
+  },
+  "data": {
+    "name": "Data & Analytics",
+    "summary": "Uses data to answer questions, test ideas, and inform decisions.",
+    "people": "Domain specialists, engineering, product and business teams.",
+    "preparation": [
+      "A bachelor’s in mathematics, statistics, computer science or a related field is a common route into data science. Some specialised roles ask for postgraduate study.",
+      [
+        "Probability and statistics",
+        "SQL and data quality",
+        "Programming, modelling and evaluation"
+      ],
+      "Start with a clear question, build a simple baseline, and show where your result may be unreliable."
+    ]
+  },
+  "finance": {
+    "name": "Finance",
+    "summary": "Helps the organisation understand money, exposure, and the trade-offs behind decisions.",
+    "people": "Finance leadership, operations, product and other business teams.",
+    "preparation": [
+      "Analyst roles commonly ask for a bachelor’s degree. Finance, accounting, economics, mathematics and statistics are useful backgrounds. Check which roles ask for accounting credentials or prior experience.",
+      [
+        "Financial statements and accounting",
+        "Corporate finance and budgeting",
+        "Spreadsheet modelling and statistics"
+      ],
+      "Build a basic cash or cost forecast and explain what changes if one assumption moves."
+    ]
+  },
+  "operations": {
+    "name": "Operations",
+    "summary": "Coordinates the day-to-day work needed to deliver a service.",
+    "people": "Frontline teams, partner organisations, and managers responsible for service delivery.",
+    "preparation": [
+      "Entry roles vary by sector. Analyst postings may ask for a relevant degree, and coordinator roles can put more weight on practical experience. Check site-specific or shift requirements.",
+      [
+        "Process mapping and handoffs",
+        "Capacity, scheduling and queues",
+        "Spreadsheets and applied statistics"
+      ],
+      "Map a real service process and explain which step limits how much work the team can handle."
+    ]
+  },
+  "science": {
+    "name": "Research & Science",
+    "summary": "Investigates questions through experiments, measurement, and analysis.",
+    "people": "Field teams, lab colleagues, producers and other specialists.",
+    "preparation": [
+      "Qualifications depend on the research. Field science roles can call for a relevant science degree, and some specialist posts ask for postgraduate study. For user research, look for the methods and evidence of experience the posting asks for.",
+      [
+        "Research design and sampling",
+        "Quantitative or qualitative analysis",
+        "Subject-specific methods and research ethics"
+      ],
+      "Write a small study plan that explains what you would measure, who or what you would sample, and what conclusions you could draw."
+    ]
+  },
+  "support": {
+    "name": "Customer Support",
+    "summary": "Helps customers resolve problems and brings recurring issues to the people who can fix them.",
+    "people": "Customers, operations, product, and frontline service teams.",
+    "preparation": [
+      "Many frontline customer support jobs accept a secondary-school qualification and provide training. Specialist support roles may ask for product, technical or sector knowledge.",
+      [
+        "Clear written communication",
+        "Troubleshooting and record-keeping",
+        "Escalation and handover basics"
+      ],
+      "Practise replying to a customer, documenting the issue and deciding when another team needs to take over."
+    ]
+  },
+  "risk": {
+    "name": "Risk",
+    "summary": "Assesses what could go wrong and helps teams decide how much risk they can take.",
+    "people": "Credit teams, finance, compliance, operations, and senior leadership.",
+    "preparation": [
+      "A bachelor’s in a quantitative or business subject is a common route into analyst work. Check the specific posting for degree, experience and modelling tools.",
+      [
+        "Probability and statistics",
+        "Financial statements and market basics",
+        "Credit exposure, defaults and loss scenarios"
+      ],
+      "Use sample figures to explain how higher defaults might affect losses on a portfolio."
+    ]
+  },
+  "hr": {
+    "name": "People & HR",
+    "summary": "Helps hire, onboard and support employees. It also handles people policies and employee relations.",
+    "people": "Hiring managers, applicants, employees, payroll, and business leaders.",
+    "preparation": [
+      "HR specialist roles frequently ask for a bachelor’s degree in HR, business or a related field. Entry coordinator roles can have different criteria.",
+      [
+        "Organisational behaviour",
+        "Structured interviewing and onboarding",
+        "Confidential record-keeping and local workplace rules"
+      ],
+      "Draft an interview scorecard and a simple onboarding checklist for a new employee."
+    ]
+  },
+  "marketing": {
+    "name": "Marketing",
+    "summary": "Finds out who a business can serve and works out how to reach those people.",
+    "people": "Research, creative, sales, product, and analytics teams.",
+    "preparation": [
+      "A bachelor’s is common in market research analyst roles. Campaign and creative postings can also look for examples of writing, audience research or measurement.",
+      [
+        "Marketing fundamentals and consumer behaviour",
+        "Survey design and basic statistics",
+        "Campaign measurement and communication"
+      ],
+      "Pick an audience, draft a campaign idea and explain how you would judge whether the message reached the right people."
+    ]
+  },
+  "sales": {
+    "name": "Sales",
+    "summary": "Works with prospective customers to understand what they need and whether a business can meet that need.",
+    "people": "Prospective customers, marketing, product specialists, legal, and account teams.",
+    "preparation": [
+      "Requirements depend on the product and buyer. Some entry sales roles accept secondary education, while technical roles can ask for a relevant bachelor’s degree or specialist experience.",
+      [
+        "Customer discovery and business communication",
+        "Negotiation and product knowledge",
+        "Pipeline basics and follow-up"
+      ],
+      "Prepare discovery questions and write a short proposal based on what a customer tells you."
+    ]
+  },
+  "design": {
+    "name": "Design & Creative",
+    "summary": "Shapes how people experience products, services and communications.",
+    "people": "Product, research, software engineering, marketing, and accessibility specialists.",
+    "preparation": [
+      "Check for any degree requirement and what the employer expects in a portfolio. Relevant study can include design, interaction design or human–computer interaction.",
+      [
+        "Interaction design and prototyping",
+        "Accessibility and usability testing",
+        "Visual communication"
+      ],
+      "Show a before-and-after design with the evidence that led you to change it."
+    ]
+  },
+  "clinical": {
+    "name": "Clinical Care",
+    "summary": "Delivers patient care and coordinates clinical teams.",
+    "people": "Patients, nurses, physicians, pharmacy, and care coordinators.",
+    "preparation": [
+      "Clinical roles can require accredited education and professional registration. Check the local regulator and the exact position.",
+      [
+        "Patient care foundations",
+        "Clinical communication",
+        "Care records and safety"
+      ],
+      "Practise a structured clinical handover in your training setting."
+    ]
+  },
+  "lending": {
+    "name": "Lending",
+    "summary": "Assess loan applications and manage how eligible borrowers access credit.",
+    "people": "Borrowers, relationship teams, credit risk, operations, and compliance.",
+    "preparation": [
+      "Look for banking, business or quantitative backgrounds in the postings you’re targeting. Check training and any role-specific authorisations locally.",
+      [
+        "Credit analysis",
+        "Financial statements",
+        "Loan operations"
+      ],
+      "Explain what information you’d need before reaching a lending decision."
+    ]
+  },
+  "production": {
+    "name": "Production",
+    "summary": "Organises how goods are made and checks safety, quality and throughput.",
+    "people": "Line teams, quality, maintenance, logistics and procurement.",
+    "preparation": [
+      "Plants hire across vocational, technical and degree routes. Engineering or operations training is relevant to some supervisory and planning roles.",
+      [
+        "Production planning",
+        "Quality and process control",
+        "Industrial operations"
+      ],
+      "Map a production process and explain how you would identify a recurring defect."
+    ]
+  },
+  "store": {
+    "name": "Store Operations",
+    "summary": "Runs the floor, manages stock and helps customers in stores.",
+    "people": "Store associates, supervisors, suppliers, and merchandising teams.",
+    "preparation": [
+      "Check each employer’s entry requirements. Frontline experience can help prepare for supervisory work.",
+      [
+        "Customer service",
+        "Inventory",
+        "Retail operations"
+      ],
+      "Explain how you’d handle a stock discrepancy and communicate it to the next shift."
+    ]
+  },
+  "power": {
+    "name": "Power Systems",
+    "summary": "Designs, operates and maintains systems that deliver electrical power.",
+    "people": "Engineers, field crews, control-room operators and project managers.",
+    "preparation": [
+      "Engineering roles commonly call for a relevant engineering degree. Check local authorisation or professional requirements for the specific work.",
+      [
+        "Circuits and electrical machines",
+        "Power systems",
+        "Engineering analysis"
+      ],
+      "Explain a small power network model and the assumptions behind your calculations."
+    ]
+  },
+  "treasury": {
+    "name": "Treasury",
+    "summary": "Manages funding, cash and liquidity, including mismatches between when money comes in and goes out.",
+    "people": "Finance, markets, risk, and operations.",
+    "preparation": [
+      "Check each posting for relevant study, experience and any local professional requirements. Technical or regulated positions can specify additional training.",
+      [
+        "Cash-flow forecasting",
+        "Funding and liquidity",
+        "Interest-rate basics"
+      ],
+      "Practise building a cash forecast and explaining what happens if expected funding is delayed."
+    ]
+  },
+  "audit": {
+    "name": "Audit & Assurance",
+    "summary": "Independently tests evidence and controls and reports findings to the people responsible for oversight.",
+    "people": "Finance, control owners, clients and audit leadership.",
+    "preparation": [
+      "Check each posting for relevant study, experience and any local professional requirements. Technical or regulated positions can specify additional training.",
+      [
+        "Accounting and internal controls",
+        "Audit evidence and sampling",
+        "Professional ethics"
+      ],
+      "Practise explaining which records would verify a financial figure or whether a control operated."
+    ]
+  },
+  "compliance": {
+    "name": "Legal & Compliance",
+    "summary": "Interprets rules and helps teams demonstrate how they meet them.",
+    "people": "Legal counsel, operations, risk, and business owners.",
+    "preparation": [
+      "Check each posting for relevant study, experience and any local professional requirements. Technical or regulated positions can specify additional training.",
+      [
+        "Local rules and business law",
+        "Policy interpretation",
+        "Documentation and escalation"
+      ],
+      "Map a written policy to a real process and explain what records would show that it was followed."
+    ]
+  },
+  "security": {
+    "name": "Information Security",
+    "summary": "Protects information and systems through monitoring, access controls and incident response.",
+    "people": "IT, engineering, business owners and risk teams.",
+    "preparation": [
+      "Check each posting for relevant study, experience and any local professional requirements. Technical or regulated positions can specify additional training.",
+      [
+        "Networking and system fundamentals",
+        "Access control and logging",
+        "Incident response"
+      ],
+      "Practise reading sample system logs and explaining who should have access to a service."
+    ]
+  },
+  "procurement": {
+    "name": "Procurement & Supply Chain",
+    "summary": "Sources goods and services and manages the handoffs that keep them available.",
+    "people": "Suppliers, finance, logistics and operations.",
+    "preparation": [
+      "Check each posting for relevant study, experience and any local professional requirements. Technical or regulated positions can specify additional training.",
+      [
+        "Purchasing and supplier evaluation",
+        "Inventory and logistics",
+        "Cost analysis"
+      ],
+      "Compare suppliers on cost, delivery and reliability and explain the trade-offs."
+    ]
+  },
+  "quality": {
+    "name": "Quality & Safety",
+    "summary": "Checks work against standards and investigates defects, incidents and recurring failures.",
+    "people": "Frontline operators, compliance, engineering and service leads.",
+    "preparation": [
+      "Check each posting for relevant study, experience and any local professional requirements. Technical or regulated positions can specify additional training.",
+      [
+        "Quality measurement",
+        "Root cause analysis",
+        "Sector-specific safety expectations"
+      ],
+      "Take a recurring error and propose a way to measure it, investigate it and check whether a fix helped."
+    ]
+  },
+  "legal": {
+    "name": "Legal",
+    "summary": "Advises on contracts, disputes, rights and obligations.",
+    "people": "Business owners, clients, compliance and outside counsel",
+    "preparation": [
+      "Check entry criteria for the specific role, employer and country. Some routes require professional education or registration.",
+      [
+        "Legal research and writing",
+        "Contracts and legal reasoning",
+        "Professional ethics"
+      ],
+      "Read a case or contract and write a brief explaining the issue, facts and relevant rule."
+    ]
+  },
+  "hotel": {
+    "name": "Hotel Operations",
+    "summary": "Coordinates guest services and the front office, rooms and service teams that support a stay.",
+    "people": "Guests, front office, housekeeping and food service",
+    "preparation": [
+      "Check entry criteria for the specific role, employer and country. Some routes require professional education or registration.",
+      [
+        "Hospitality operations",
+        "Guest communication",
+        "Service planning"
+      ],
+      "Map a guest’s journey and show how teams would handle a room or booking problem."
+    ]
+  },
+  "kitchen": {
+    "name": "Culinary & Kitchen Operations",
+    "summary": "Prepares food, coordinates kitchen service and checks quality and consistency.",
+    "people": "Kitchen stations, purchasing and front-of-house staff",
+    "preparation": [
+      "Check entry criteria for the specific role, employer and country. Some routes require professional education or registration.",
+      [
+        "Cooking fundamentals",
+        "Food safety",
+        "Costing and kitchen operations"
+      ],
+      "Plan a menu with portions and costs, then describe how a team would prepare it on schedule."
+    ]
+  },
+  "editorial": {
+    "name": "Editorial & Cultural Work",
+    "summary": "Researches, interprets and communicates ideas, records and cultural material.",
+    "people": "Editors, researchers, communities, archives and audiences",
+    "preparation": [
+      "Check entry criteria for the specific role, employer and country. Some routes require professional education or registration.",
+      [
+        "Research methods",
+        "Writing and editing",
+        "Source evaluation"
+      ],
+      "Build a short piece using primary sources and explain what the sources can and cannot support."
+    ]
+  },
+  "advisory": {
+    "name": "Consulting & Advisory",
+    "summary": "Investigates a client’s problem and helps evaluate or implement practical changes.",
+    "people": "Clients, project managers, analysts and subject specialists",
+    "preparation": [
+      "Check entry criteria for the specific role, employer and country. Some routes require professional education or registration.",
+      [
+        "Structured problem solving",
+        "Business fundamentals",
+        "Data and communication"
+      ],
+      "Analyse a specific problem, explain what evidence you need and present a recommendation with limitations."
+    ]
+  },
+  "behavioural": {
+    "name": "Psychology & Behaviour",
+    "summary": "Investigates behaviour and applies evidence in clinical, workplace or research settings.",
+    "people": "Clients or participants, research colleagues and relevant care or workplace teams",
+    "preparation": [
+      "Check entry criteria for the specific role, employer and country. Some routes require professional education or registration.",
+      [
+        "Research methods and statistics",
+        "Ethics",
+        "Psychological theory"
+      ],
+      "Compare two published studies and explain what their methods allow you to infer."
+    ]
+  },
+  "teaching": {
+    "name": "Teaching & Learning",
+    "summary": "Plans lessons, teaches students and checks what they understand and where they need help.",
+    "people": "Students, teachers, school leaders and families.",
+    "preparation": [
+      "Check the teacher training and credential requirements for the school system you want to work in.",
+      [
+        "Subject knowledge",
+        "Teaching and assessment",
+        "Learning and communication"
+      ],
+      "Prepare a short lesson, test whether students understood the idea and explain what you would change after the lesson."
+    ]
+  },
+  "construction": {
+    "name": "Construction Delivery",
+    "summary": "Plans and delivers work on building and infrastructure sites.",
+    "people": "Site teams, designers, subcontractors and clients.",
+    "preparation": [
+      "Check the employer and local regulator for any required education, training, licence or experience.",
+      [
+        "Construction methods",
+        "Planning and estimating",
+        "Site safety and documentation"
+      ],
+      "Read a simple design and explain its sequence of work, dependencies and checks."
+    ]
+  },
+  "property": {
+    "name": "Property Management",
+    "summary": "Runs occupied properties and coordinates maintenance, budgets and tenant services.",
+    "people": "Tenants, owners, contractors and finance teams.",
+    "preparation": [
+      "Check the employer and local regulator for any required education, training, licence or experience.",
+      [
+        "Property operations",
+        "Budgeting",
+        "Facilities and tenant communication"
+      ],
+      "Compare property operations roles and practise planning a response to a recurring maintenance issue."
+    ]
+  },
+  "logistics": {
+    "name": "Logistics & Fulfilment",
+    "summary": "Coordinates freight, inventory and the movement of goods between suppliers, warehouses and customers.",
+    "people": "Suppliers, dispatch, warehouse teams and business customers.",
+    "preparation": [
+      "Check the employer and local regulator for any required education, training, licence or experience.",
+      [
+        "Inventory and warehousing",
+        "Transport planning",
+        "Service and cost analysis"
+      ],
+      "Map an order from receipt to delivery and explain where delays can propagate."
+    ]
+  },
+  "public": {
+    "name": "Public Programme Delivery",
+    "summary": "Organises public and community services and monitors whether people can use them.",
+    "people": "Residents, service staff, policy teams and community organisations.",
+    "preparation": [
+      "Check the employer and local regulator for any required education, training, licence or experience.",
+      [
+        "Public administration",
+        "Policy and programme evaluation",
+        "Service operations"
+      ],
+      "Compare two ways to deliver a local service and explain who could struggle to access it."
+    ]
+  },
+  "media": {
+    "name": "Media & Creative Production",
+    "summary": "Plans and produces content for audiences, clients or cultural programmes.",
+    "people": "Creatives, editors, production crews and distribution teams.",
+    "preparation": [
+      "Check the employer and local regulator for any required education, training, licence or experience.",
+      [
+        "Storytelling and audience research",
+        "Production planning",
+        "Editing and rights basics"
+      ],
+      "Create a small production brief with audience, schedule and release decisions."
+    ]
+  },
+  "mining": {
+    "name": "Mining Operations",
+    "summary": "Plans resource extraction and coordinates geology, site work and safety.",
+    "people": "Site crews, geologists, engineers and safety teams.",
+    "preparation": [
+      "Check the employer and local regulator for any required education, training, licence or experience.",
+      [
+        "Geology",
+        "Mine planning",
+        "Safety and environmental monitoring"
+      ],
+      "Learn to interpret basic site and production information and check the qualifications for the role you want."
+    ]
+  },
+  "water": {
+    "name": "Water & Waste Operations",
+    "summary": "Operates systems that treat water or waste and records whether their performance meets requirements.",
+    "people": "Plant staff, maintenance, quality and regulatory teams.",
+    "preparation": [
+      "Check the employer and local regulator for any required education, training, licence or experience.",
+      [
+        "Water and waste basics",
+        "Monitoring and record-keeping",
+        "Plant processes"
+      ],
+      "Learn how a treatment process is monitored and check local training or operator credential requirements."
+    ]
+  },
+  "actuarial": {
+    "name": "Actuarial & Insurance Risk",
+    "summary": "Uses probability and data to estimate insurance costs and assess uncertainty.",
+    "people": "Underwriting, claims, finance, product and risk teams.",
+    "preparation": [
+      "Check the employer and local regulator for any required education, training, licence or experience.",
+      [
+        "Probability and statistics",
+        "Insurance and financial mathematics",
+        "Modelling and assumptions"
+      ],
+      "Build a simple claims-cost model and explain how sensitive it is to assumptions. Check professional pathways in your country."
+    ]
+  },
+  "repair": {
+    "name": "Repair & Maintenance",
+    "summary": "Diagnoses problems, prepares service work and checks repairs before items return to customers.",
+    "people": "Customers, service advisers, technicians and parts suppliers.",
+    "preparation": [
+      "Check the employer and local regulator for any required education, training, licence or experience.",
+      [
+        "Diagnosis and troubleshooting",
+        "Tools and technical documentation",
+        "Service handovers"
+      ],
+      "Learn to document the symptoms, tests and limits of a diagnosis. Check training for the equipment you intend to service."
+    ]
+  },
+  "flight": {
+    "name": "Flight Operations",
+    "summary": "Prepares and operates flights in coordination with dispatch, air traffic control and crew.",
+    "people": "Flight crew, dispatch, air traffic control and cabin crew.",
+    "preparation": [
+      "Check the employer and local regulator for any required education, training, licence or experience.",
+      [
+        "Aviation fundamentals",
+        "Flight planning",
+        "Crew coordination"
+      ],
+      "Check your country’s aviation regulator for licensing, training and medical requirements before choosing a pilot route."
+    ]
+  },
+  "medicine": {
+    "name": "Medical Practice",
+    "summary": "Assesses patients, plans care and coordinates treatment with other health professionals.",
+    "people": "Patients, physicians, nurses and wider care teams.",
+    "preparation": [
+      "Check the employer and local regulator for any required education, training, licence or experience.",
+      [
+        "Biomedical sciences",
+        "Clinical reasoning",
+        "Care communication and ethics"
+      ],
+      "Check recognised medical training and registration requirements where you want to practise."
+    ]
+  },
+  "farm": {
+    "name": "Farm Operations",
+    "summary": "Plans seasonal production and coordinates labour, equipment, inputs and field work.",
+    "people": "Farm workers, suppliers, growers and technical specialists.",
+    "preparation": [
+      "Check the employer and local regulator for any required education, training, licence or experience.",
+      [
+        "Crop or livestock fundamentals",
+        "Farm business and operations",
+        "Field records and observations"
+      ],
+      "Plan a production season and explain how weather, equipment or costs can change the work."
+    ]
+  },
+  "housekeeping": {
+    "name": "Housekeeping",
+    "summary": "Prepares rooms and shared spaces and coordinates with the front desk and facilities teams.",
+    "people": "Room attendants, front office, guests and maintenance.",
+    "preparation": [
+      "Check the employer and local regulator for any required education, training, licence or experience.",
+      [
+        "Rooms operations",
+        "Service standards",
+        "Scheduling and handover"
+      ],
+      "Map how a vacant room becomes ready for the next guest and identify the points where teams need to communicate."
+    ]
+  },
+  "underwriting": {
+    "name": "Underwriting",
+    "summary": "Assesses applications and decides what coverage can be offered and under what terms.",
+    "people": "Applicants, sales, actuarial and risk teams.",
+    "preparation": [
+      "Check the relevant job posting and local rules for education, training and any professional requirements.",
+      [
+        "Insurance and policy terms",
+        "Risk assessment",
+        "Documentation and decisions"
+      ],
+      "Read a sample policy or application and explain what information you would need before making a decision."
+    ]
+  },
+  "claims": {
+    "name": "Claims",
+    "summary": "Investigates reported events and helps determine what a policy covers and how a claim should be resolved.",
+    "people": "Customers, claims teams, assessors and policy specialists.",
+    "preparation": [
+      "Check the relevant job posting and local rules for education, training and any professional requirements.",
+      [
+        "Insurance and policy terms",
+        "Risk assessment",
+        "Documentation and decisions"
+      ],
+      "Read a sample policy or application and explain what information you would need before making a decision."
+    ]
+  },
+  "cabin": {
+    "name": "Cabin Services",
+    "summary": "Coordinates passenger service and cabin safety before, during and after a flight.",
+    "people": "Passengers, cabin crew, pilots, and ground teams.",
+    "preparation": [
+      "Check the airline’s eligibility, training and language requirements and the rules where you intend to work.",
+      [
+        "Passenger communication",
+        "Crew coordination",
+        "Service procedures"
+      ],
+      "Practise a passenger-service handover and compare the training and work requirements different airlines list."
+    ]
+  },
+  "network": {
+    "name": "Network Operations",
+    "summary": "Builds, monitors and maintains communications networks and coordinates service restoration when problems occur.",
+    "people": "Network engineers, field technicians, service operations and customers.",
+    "preparation": [
+      "Check whether the job calls for engineering, IT, technical training or field experience.",
+      [
+        "Networking and communications",
+        "Equipment and monitoring basics",
+        "Troubleshooting and documentation"
+      ],
+      "Draw a simplified network and explain how you would use basic measurements to narrow down a service problem."
+    ]
+  }
+}
