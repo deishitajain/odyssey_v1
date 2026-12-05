@@ -2,7 +2,7 @@
   "film-preservation": {
     "name": "Film Preservation",
     "summary": "Two copies of one film turn up before a screening. Follow the team’s decision about what the audience gets to see and hear.",
-    "situation": "A screening in Pune is tomorrow. The archive’s clearest copy of the film has a missing stretch of audio. The sound survives in a second copy, but the two versions might have been edited differently. The programme can still change.",
+    "situation": "The screening in Pune is tomorrow. You have two copies of the same film and time to prepare just one screening file.",
     "sectors": [
       "media"
     ],
@@ -25,17 +25,28 @@
     ],
     "decision": {
       "title": "What would you screen?",
-      "prompt": "The programme team needs a decision. Open either option to see what it changes for the people working on the film.",
-      "options": [
+      "prompt": "Choose what to put on tomorrow’s programme. You can compare what happens under either choice.",
+      "storyTitle": "How did the team find the mismatch?",
+      "evidence": [
         {
-          "title": "Keep the screening and explain the missing sound",
-          "consequence": "The team can show the best verified copy on time. The archivist drafts a programme note about what is missing. The editor checks the screening file as it stands and gives the audience a way to understand the gap.",
-          "role": "film-archivist"
+          "title": "Copy A · Clear picture",
+          "detail": "The team can verify this cut. Part of the soundtrack is missing."
         },
         {
-          "title": "Change the programme and investigate the second copy",
-          "consequence": "The programme team needs another film for tomorrow. The restoration technician and editor gain time to compare the two cuts and look for further evidence. The archive can revisit the screening when it knows which picture and sound belong together.",
-          "role": "film-restoration-technician"
+          "title": "Copy B · More sound",
+          "detail": "The missing audio survives here. One cut happens sooner, so the sound falls out of sync."
+        }
+      ],
+      "options": [
+        {
+          "title": "Screen Copy A tomorrow",
+          "consequence": "The screening goes ahead. The archivist writes a programme note explaining the silent stretch. The editor checks the copy the audience will see, and the team keeps the second version for further study.",
+          "roles": ["film-archivist", "film-editor"]
+        },
+        {
+          "title": "Change the programme and hold the film",
+          "consequence": "The venue needs a replacement for tomorrow. The restoration technician and editor can compare both cuts without rushing a decision about which picture goes with which sound.",
+          "roles": ["film-restoration-technician", "film-editor"]
         }
       ]
     },

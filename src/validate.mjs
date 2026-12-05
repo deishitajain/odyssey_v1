@@ -63,11 +63,14 @@ export function validateCatalog() {
       check(title && detail,id+': incomplete step for '+role);
     }
     if (world.decision) {
-      const {title,prompt,options} = world.decision;
-      check(title && prompt && options?.length>=2,id+': incomplete decision');
+      const {title,prompt,options,evidence,storyTitle} = world.decision;
+      check(title && prompt && storyTitle && options?.length>=2 && evidence?.length>=2,id+': incomplete decision');
+      for (const clue of evidence ?? []) check(clue.title && clue.detail,id+': incomplete evidence');
       for (const option of options ?? []) {
-        check(option.title && option.consequence,id+': incomplete decision option');
-        check(world.steps?.some(step=>step.role===option.role),id+': decision role must appear in the story');
+        check(option.title && option.consequence && option.roles?.length,id+': incomplete decision option');
+        for (const role of option.roles ?? []) {
+          check(world.steps?.some(step=>step.role===role),id+': decision role must appear in the story');
+        }
       }
     }
   }

@@ -28,7 +28,7 @@ try { savedTheme = localStorage.getItem('odyssey-theme'); } catch {}
 function setTheme(mode) {
   const dark = mode === 'dark';
   document.documentElement.dataset.theme = mode;
-  themeButton.setAttribute('aria-pressed',String(dark));
+  themeButton.textContent = dark ? 'Light mode' : 'Dark mode';
   themeColor.setAttribute('content',dark ? '#171e19' : '#f6f3eb');
 }
 

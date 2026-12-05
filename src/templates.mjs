@@ -129,16 +129,23 @@ function worldPage(id) {
   const links = world.steps.map(({role,title,detail}) => {
     return '<li><h3>' + title + '</h3><p>' + detail + '</p><div class="chips">' + roleChip(role) + '</div></li>';
   }).join("");
-  const decision = world.decision ? section(world.decision.title,
+  const story = '<ol class="path world-path">' + links + '</ol>';
+  const situation = world.decision
+    ? '<div class="box example world-situation"><p>' + world.situation + '</p><div class="world-evidence">'
+      + world.decision.evidence.map(({title,detail}) => box(title,'<p>' + detail + '</p>')).join("") + '</div></div>'
+    : '<div class="box example"><p>' + world.situation + '</p></div>';
+  const work = world.decision ? section(world.decision.title,
     '<p class="world-decision-prompt">' + world.decision.prompt + '</p>'
-      + '<div class="detail-list world-decisions">' + world.decision.options.map(({title,consequence,role}) =>
-        reveal(title,'<p>' + consequence + '</p><div class="chips">' + roleChip(role) + '</div>')
-      ).join("") + '</div>') : "";
+      + '<div class="world-decisions">' + world.decision.options.map(({title,consequence,roles}) =>
+        '<details name="world-choice"><summary>' + title + '</summary><div class="detail-body"><p>' + consequence
+        + '</p><div class="chips">' + roles.map(roleChip).join("") + '</div></div></details>'
+      ).join("") + '</div>'
+      + '<div class="detail-list world-context">' + reveal(world.decision.storyTitle,story) + '</div>')
+    : section("How the work moves",story);
   return titlePage(world.name,world.summary,"worlds")
     + '<div class="chips">' + world.sectors.map(sector => chip("sectors",sector)).join("") + '</div>'
-    + section("The situation",'<div class="box example"><p>' + world.situation + '</p></div>')
-    + section("How the work moves",'<ol class="path world-path">' + links + '</ol>')
-    + decision
+    + section("The situation",situation)
+    + work
     + '<div class="source-note evidence">' + reveal("Sources and further reading",
       '<p class="fine">The scenario is illustrative. The references describe the work and roles behind it.</p>' + sourceLinks(world.sources)) + '</div>';
 }
