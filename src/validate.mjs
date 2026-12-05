@@ -1,11 +1,11 @@
-import { roles, sectors, departments, fields, paths, orgBranches, sources } from './catalog.mjs';
+import { catalog, roles, sectors, departments, fields, worlds, paths, orgBranches, sources } from './catalog.mjs';
 
 const own = (object,key) => Object.hasOwn(object,key);
 
 export function validateCatalog() {
   const issues = [];
   const check = (condition,message) => { if (!condition) issues.push(message); };
-  for(const [category,records] of Object.entries({roles,sectors,departments,fields})) {
+  for(const [category,records] of Object.entries(catalog)) {
     for(const [id,record] of Object.entries(records)){
       check(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id),category+'/'+id+': invalid URL id');
       check(record.name && record.summary,category+'/'+id+': missing name or summary');
@@ -52,6 +52,16 @@ export function validateCatalog() {
     check(field.study && field.entry && field.roles?.length && field.refs?.length,id+': incomplete field');
     for(const role of field.roles ?? []) check(own(roles,role),id+': unknown role '+role);
     for(const ref of field.refs ?? []) check(own(sources,ref),id+': unknown source '+ref);
+  }
+  for(const [id,world] of Object.entries(worlds)) {
+    check(world.situation && world.sectors?.length && world.sources?.length,id+': incomplete world');
+    check(new Set(world.steps?.map(step=>step.role)).size>=3,id+': expected at least three roles in the story');
+    for(const sector of world.sectors ?? []) check(own(sectors,sector),id+': unknown sector '+sector);
+    for(const ref of world.sources ?? []) check(own(sources,ref),id+': unknown source '+ref);
+    for(const {role,title,detail} of world.steps ?? []) {
+      check(own(roles,role),id+': unknown role '+role);
+      check(title && detail,id+': incomplete step for '+role);
+    }
   }
   for(const [id,branch] of Object.entries(orgBranches)){
     check(branch.length>=2,id+': incomplete branch');

@@ -1,5 +1,5 @@
 
-import { catalog, labels, categoryOrder, sortedIds, roles, sectors, departments, fields,
+import { catalog, labels, categoryOrder, sortedIds, roles, sectors, departments, fields, worlds,
   workdays, reviewerProfiles, progressionBranches, sectorBranches, sectorDepartments,
   departmentPreparation, departmentSectorFocus, paths, orgBranches, branchTitle, sources } from './catalog.mjs';
 
@@ -67,6 +67,9 @@ function chip(type, id, context) {
 
 function home() {
   return '<section class="hero"><div class="hero-copy"><span class="kicker">The career encyclopedia</span><h1>Explore the world of work.</h1><p>See what people do, how teams work together, and where a job can take you.</p></div><div class="art" aria-hidden="true"><div class="orbit"></div><div class="orbit"></div><div class="orbit"></div><div class="orb"></div><span class="star">✦</span><span class="star">✧</span></div></section>'
+    + section("Explore worlds of work", '<p class="fine">Start with a situation and meet the people who make the work happen.</p>'
+      + cards(["film-preservation","airport-wildlife","flavour-development"].map(id => card("worlds",id)))
+      + '<div class="chips"><a class="chip" href="#/worlds">Browse all worlds</a></div>')
     + section("Explore sectors", cards(sortedIds("sectors").map(id => card("sectors", id))))
     + section("Find your way around a company", '<p class="fine">A selection of common teams. Companies group and name them differently.</p>' + cards(Object.keys(departments).map(id => card("departments", id))))
     + section("Explore work through fields of study", '<p class="fine">Start with a subject or a kind of work and see where it can lead.</p>' + cards(sortedIds("fields").map(id => card("fields", id))));
@@ -85,7 +88,8 @@ function indexPage(type) {
     const descriptions = {
       fields:"Start with what you might study or the kind of work that interests you. Explore the roles and sectors it can lead to.",
       sectors:"See which teams and jobs are involved in different parts of the economy.",
-      departments:"Explore common teams and the roles within them. Companies group and name teams differently."
+      departments:"Explore common teams and the roles within them. Companies group and name teams differently.",
+      worlds:"Step into a work setting and discover the people who make it run."
     };
     const description = descriptions[type];
     const name = type === "fields" ? "fields" : type;
@@ -116,11 +120,25 @@ function fieldPage(id) {
 }
 
 function searchPage() {
-  return titlePage("Search Odyssey","Find a sector, department, role or field by name or keyword.")
+  return titlePage("Search Odyssey","Find a sector, department, role, field or world by name or keyword.")
     + searchControls("Search the catalog")
     + '<div class="filters" role="group" aria-label="Search category"><button type="button" data-scope="all" aria-pressed="true">All</button>'
     + categoryOrder.map(type => '<button type="button" data-scope="' + type + '" aria-pressed="false">' + (type === "fields" ? "Fields" : labels[type]) + '</button>').join("")
     + '</div>' + searchOutput();
+}
+
+function worldPage(id) {
+  const world = worlds[id];
+  const links = world.steps.map(({role,title,detail}) => {
+    const context = world.sectors.find(sector => Object.hasOwn(roles[role].examples,sector));
+    return '<li><h3>' + title + '</h3><p>' + detail + '</p><div class="chips">' + chip("roles",role,context) + '</div></li>';
+  }).join("");
+  return titlePage(world.name,world.summary,"worlds")
+    + '<div class="chips">' + world.sectors.map(sector => chip("sectors",sector)).join("") + '</div>'
+    + section("The situation",'<div class="box example"><p>' + world.situation + '</p></div>')
+    + section("How the work moves",'<ol class="path world-path">' + links + '</ol>')
+    + '<div class="source-note evidence">' + reveal("Sources and further reading",
+      '<p class="fine">The scenario is illustrative. The references describe the work and roles behind it.</p>' + sourceLinks(world.sources)) + '</div>';
 }
 
 function orgRoleList(roleIds, context) {
@@ -275,12 +293,14 @@ function rolePage(id, requestedContext) {
   });
   const references = sourceLinks(role.sources);
   const relatedFields = Object.keys(fields).filter(field => fields[field].roles.includes(id));
+  const relatedWorlds = sortedIds("worlds").filter(world => worlds[world].steps.some(step => step.role === id));
   return titlePage(role.name, role.summary, "roles", context)
     + '<div class="chips">' + chip("departments", role.department, context) + relatedFields.map(field => chip("fields",field)).join("") + '</div>' + contextual
     + section("Working in this role", working)
     + section("Career progression", '<div class="stack">' + progressionFor(id, context).map(path => pathBox(path, id, context)).join("") + '</div>')
     + section("Before you apply", '<div class="prep-grid">' + box("Skills used on the job", list(role.skills)) + box("Subjects to study", list(role.subjects)) + box("What you can do as a student", '<p>' + role.preparation + '</p><p class="fine">Check the qualifications and experience in the specific job posting.</p>') + '</div>')
     + section("Where this role exists", '<p class="fine">Explore the same role in different sectors and see how the work changes.</p>' + cards(sectorExamples))
+    + (relatedWorlds.length ? section("See this role in action",cards(relatedWorlds.map(world => card("worlds",world)))) : "")
     + '<div class="source-note evidence">' + reveal("Sources and further reading", '<p class="fine">References for the role overview. The workdays and reporting lines are examples.</p>' + references) + '</div>';
 }
 
@@ -291,4 +311,4 @@ function aboutPage() {
 }
 
 
-export { home, indexPage, searchPage, fieldPage, sectorPage, departmentPage, rolePage, aboutPage, card, cards };
+export { home, indexPage, searchPage, fieldPage, sectorPage, departmentPage, rolePage, worldPage, aboutPage, card, cards };

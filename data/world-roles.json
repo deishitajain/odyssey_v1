@@ -1,0 +1,765 @@
+{
+  "film-archivist": {
+    "name": "Film Archivist",
+    "department": "editorial",
+    "summary": "Catalogues and preserves moving-image collections and helps others understand what survives.",
+    "day": [
+      "Inspect a donated reel, compare labels with existing records, and record what is known about its version and condition.",
+      "Hand over a catalogue record and condition notes for preservation staff."
+    ],
+    "skills": [
+      "Cataloguing",
+      "Source evaluation",
+      "Writing condition and provenance notes"
+    ],
+    "subjects": [
+      "Film history",
+      "Archival studies",
+      "Digital preservation basics"
+    ],
+    "preparation": "Compare two editions of a public-domain film and write a short catalogue record that distinguishes them.",
+    "examples": {
+      "media": "Inspect a donated reel, compare labels with existing records, and record what is known about its version and condition."
+    },
+    "sources": [
+      "film-archive"
+    ],
+    "paths": [],
+    "workday": [
+      "Talk to donors, preservation technicians and researchers about what the collection contains.",
+      "Provenance, catalogue gaps and material that needs early attention.",
+      "An archive or collections lead reviews descriptions and priorities.",
+      "Hand over a catalogue record and condition notes for preservation staff."
+    ],
+    "progression": [
+      "archive assistant",
+      "film-archivist",
+      "film collections lead"
+    ]
+  },
+  "film-restoration-technician": {
+    "name": "Film Restoration Technician",
+    "department": "media",
+    "summary": "Helps prepare and digitise archival film and checks whether the resulting picture and sound preserve its character.",
+    "day": [
+      "Compare a scan with the source and flag damage, missing frames or an audio problem for review.",
+      "Hand over a checked digital file and a record of the decisions made."
+    ],
+    "skills": [
+      "Comparing image and sound",
+      "Keeping version records",
+      "Reviewing restoration quality"
+    ],
+    "subjects": [
+      "Film and audio editing",
+      "Colour and sound basics",
+      "Preservation ethics"
+    ],
+    "preparation": "Compare two transfers of the same public-domain clip and describe differences without assuming every defect should be removed.",
+    "examples": {
+      "media": "Compare a scan with the source and flag damage, missing frames or an audio problem for review."
+    },
+    "sources": [
+      "film-archive"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with archivists, scanning staff, colourists and sound specialists.",
+      "Which copy was used, scan quality and unresolved differences between versions.",
+      "A restoration or preservation lead reviews substantial changes.",
+      "Hand over a checked digital file and a record of the decisions made."
+    ],
+    "progression": [
+      "digitisation assistant",
+      "film-restoration-technician",
+      "restoration supervisor"
+    ]
+  },
+  "airport-wildlife-biologist": {
+    "name": "Airport Wildlife Biologist",
+    "department": "science",
+    "summary": "Studies how wildlife uses an airport and helps operations staff interpret patterns in sightings and incidents.",
+    "day": [
+      "Review observation records for recurring patterns and explain what the evidence can support.",
+      "Hand over a summary of patterns, uncertainties and follow-up questions."
+    ],
+    "skills": [
+      "Species identification",
+      "Field observation",
+      "Interpreting incident records"
+    ],
+    "subjects": [
+      "Ecology",
+      "Ornithology",
+      "Applied statistics"
+    ],
+    "preparation": "Use a public bird observation dataset to compare seasonal patterns and explain the limits of the records.",
+    "examples": {
+      "aviation": "Review observation records for recurring patterns and explain what the evidence can support."
+    },
+    "sources": [
+      "faa-wildlife",
+      "feather-lab"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with airport operations, field staff and identification specialists.",
+      "Location and time of observations, recurring activity and uncertain identifications.",
+      "An airport wildlife programme lead or technical peer reviews findings.",
+      "Hand over a summary of patterns, uncertainties and follow-up questions."
+    ],
+    "progression": [
+      "field survey assistant",
+      "airport-wildlife-biologist",
+      "wildlife programme lead"
+    ]
+  },
+  "wildlife-identification-specialist": {
+    "name": "Wildlife Identification Specialist",
+    "department": "science",
+    "summary": "Uses specimen evidence and reference collections to help identify an animal involved in an incident.",
+    "day": [
+      "Compare the material available from an aircraft wildlife report with reference information and record how certain the identification is.",
+      "Send the identification and its limits back to the reporting team."
+    ],
+    "skills": [
+      "Observational comparison",
+      "Recording uncertainty",
+      "Working with reference collections"
+    ],
+    "subjects": [
+      "Zoology",
+      "Ornithology",
+      "Collections methods"
+    ],
+    "preparation": "Compare publicly available bird illustrations and write down which features distinguish similar species.",
+    "examples": {
+      "aviation": "Compare the material available from an aircraft wildlife report with reference information and record how certain the identification is."
+    },
+    "sources": [
+      "feather-lab"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with collection specialists, lab colleagues and airport wildlife teams.",
+      "Specimen quality, reference records and uncertainty about the species.",
+      "A lab lead or experienced identification specialist reviews difficult cases.",
+      "Send the identification and its limits back to the reporting team."
+    ],
+    "progression": [
+      "museum collections assistant",
+      "wildlife-identification-specialist",
+      "identification lab lead"
+    ]
+  },
+  "flavourist": {
+    "name": "Flavourist",
+    "department": "science",
+    "summary": "Develops flavour formulations and adapts them to the food or drink in which they will be used.",
+    "day": [
+      "Prepare small samples against a brief and ask the sensory team to compare what tasters notice.",
+      "Hand over a sample and a clear record of what changed."
+    ],
+    "skills": [
+      "Describing sensory differences",
+      "Formulation and iteration",
+      "Recording test results"
+    ],
+    "subjects": [
+      "Food chemistry",
+      "Sensory science",
+      "Food processing"
+    ],
+    "preparation": "Compare the taste of two versions of a familiar food, write neutral descriptors, and track what you changed.",
+    "examples": {
+      "manufacturing": "Prepare small samples against a brief and ask the sensory team to compare what tasters notice."
+    },
+    "sources": [
+      "flavour-research"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with product developers, sensory scientists and the teams responsible for scaling production.",
+      "Which samples meet the brief and where their flavour changes in the finished product.",
+      "A senior flavourist or project lead reviews trade-offs and what should be tested next.",
+      "Hand over a sample and a clear record of what changed."
+    ],
+    "progression": [
+      "flavour lab assistant",
+      "flavourist",
+      "senior flavourist"
+    ]
+  },
+  "sensory-scientist": {
+    "name": "Sensory Scientist",
+    "department": "science",
+    "summary": "Designs tests that help food teams understand what people notice and prefer.",
+    "day": [
+      "Plan a fair comparison of samples and explain which differences the test can support.",
+      "Deliver a short findings report with limitations and a next test."
+    ],
+    "skills": [
+      "Test design",
+      "Interpreting tasting results",
+      "Writing clear sensory summaries"
+    ],
+    "subjects": [
+      "Statistics",
+      "Sensory science",
+      "Food science"
+    ],
+    "preparation": "Design a blinded comparison of familiar foods and decide in advance what you want tasters to report.",
+    "examples": {
+      "manufacturing": "Plan a fair comparison of samples and explain which differences the test can support."
+    },
+    "sources": [
+      "flavour-research"
+    ],
+    "paths": [],
+    "workday": [
+      "Talk to flavourists, product developers and tasting-panel staff.",
+      "Blind presentation, consistent conditions, and differences between preference and perception.",
+      "Research peers review the test design and how the results are interpreted.",
+      "Deliver a short findings report with limitations and a next test."
+    ],
+    "progression": [
+      "sensory research assistant",
+      "sensory-scientist",
+      "sensory research lead"
+    ]
+  },
+  "transplant-coordinator": {
+    "name": "Transplant Coordinator",
+    "department": "clinical",
+    "summary": "Coordinates information and handoffs between people involved in a transplant pathway.",
+    "day": [
+      "Confirm that the relevant teams have current information and bring unresolved questions to the appropriate clinical lead.",
+      "Provide an accurate record and a clear handoff across teams."
+    ],
+    "skills": [
+      "Coordinating handoffs",
+      "Communicating accurately",
+      "Documenting updates"
+    ],
+    "subjects": [
+      "Healthcare operations",
+      "Professional ethics",
+      "Clinical communication"
+    ],
+    "preparation": "Research local requirements for hospital coordination and transplant roles and compare how teams describe responsibilities.",
+    "examples": {
+      "healthcare": "Confirm that the relevant teams have current information and bring unresolved questions to the appropriate clinical lead."
+    },
+    "sources": [
+      "transplant-teams",
+      "notto"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with donation coordinators, retrieval and transplant teams, and hospital operations staff.",
+      "Verified information, team readiness and handoffs that are still open.",
+      "Clinical and coordination leads review escalations and work within their responsibilities.",
+      "Provide an accurate record and a clear handoff across teams."
+    ],
+    "progression": [
+      "clinical coordination support",
+      "transplant-coordinator",
+      "transplant coordination lead"
+    ]
+  },
+  "organ-donation-specialist-nurse": {
+    "name": "Organ Donation Specialist Nurse",
+    "department": "clinical",
+    "summary": "Works with clinical teams and supports families during the organ donation process.",
+    "day": [
+      "Coordinate with the clinical team and support clear, sensitive communication within the applicable local process.",
+      "Provide a sensitive, accurate handover to the relevant team."
+    ],
+    "skills": [
+      "Sensitive communication",
+      "Care coordination",
+      "Accurate documentation"
+    ],
+    "subjects": [
+      "Nursing",
+      "Health ethics",
+      "Clinical communication"
+    ],
+    "preparation": "Explore recognised nursing routes and check what specialist donation employers require in your jurisdiction.",
+    "examples": {
+      "healthcare": "Coordinate with the clinical team and support clear, sensitive communication within the applicable local process."
+    },
+    "sources": [
+      "transplant-teams",
+      "notto"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with families, hospital clinicians, specialist donation teams and coordinators.",
+      "Questions that need follow-up, records relevant to handover, and decisions within local policy.",
+      "Specialist nursing and clinical supervisors review escalated concerns.",
+      "Provide a sensitive, accurate handover to the relevant team."
+    ],
+    "progression": [
+      "registered-nurse",
+      "organ-donation-specialist-nurse",
+      "organ donation nursing lead"
+    ]
+  },
+  "humanitarian-logistics-coordinator": {
+    "name": "Humanitarian Logistics Coordinator",
+    "department": "operations",
+    "summary": "Helps relief organisations plan the movement and storage of supplies and share accurate updates.",
+    "day": [
+      "Compare requests with available transport and storage, and flag where plans conflict or information is missing.",
+      "Share an updated delivery plan and unresolved issues."
+    ],
+    "skills": [
+      "Planning handoffs",
+      "Tracking capacity",
+      "Communicating changes"
+    ],
+    "subjects": [
+      "Supply chain",
+      "Operations planning",
+      "Humanitarian logistics"
+    ],
+    "preparation": "Make a fictional aid delivery plan with limited warehouse and transport capacity, then explain your assumptions.",
+    "examples": {
+      "public": "Compare requests with available transport and storage, and flag where plans conflict or information is missing."
+    },
+    "sources": [
+      "wfp-logistics"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with partner organisations, transport teams and warehouse staff.",
+      "Capacity, delivery status, conflicting requests and the source of each update.",
+      "Response or logistics leads review priorities with partners.",
+      "Share an updated delivery plan and unresolved issues."
+    ],
+    "progression": [
+      "logistics-coordinator",
+      "humanitarian-logistics-coordinator",
+      "humanitarian logistics lead"
+    ]
+  },
+  "game-localisation-qa-tester": {
+    "name": "Game Localisation QA Tester",
+    "department": "quality",
+    "summary": "Checks how translated text and audio work in a game and reports issues a team can reproduce.",
+    "day": [
+      "Review a translated scene in context and report a line that is clipped, mistranslated or out of place.",
+      "File an issue with enough context for the team to find and confirm it."
+    ],
+    "skills": [
+      "Language review",
+      "Writing reproducible issue reports",
+      "Testing translations in context"
+    ],
+    "subjects": [
+      "Languages",
+      "Game production",
+      "Software testing basics"
+    ],
+    "preparation": "Translate a short menu mockup or use a bilingual sample, then document where the wording would cause a player problem.",
+    "examples": {
+      "technology": "Review a translated scene in context and report a line that is clipped, mistranslated or out of place."
+    },
+    "sources": [
+      "localisation-qa"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with localisers, language reviewers, game developers and QA leads.",
+      "Build versions, language, the affected screen and whether a fix resolved the issue.",
+      "A localisation QA lead reviews the report and the team retests the fix.",
+      "File an issue with enough context for the team to find and confirm it."
+    ],
+    "progression": [
+      "game QA tester",
+      "game-localisation-qa-tester",
+      "localisation QA lead"
+    ]
+  },
+  "publishing-rights-assistant": {
+    "name": "Publishing Rights Assistant",
+    "department": "editorial",
+    "summary": "Helps a publisher keep track of permissions and rights for different formats and markets.",
+    "day": [
+      "Check which rights are recorded for a title and flag a missing detail before the team replies to an enquiry.",
+      "Update the rights record and hand over open points."
+    ],
+    "skills": [
+      "Working with structured records",
+      "Checking terms",
+      "Clear correspondence"
+    ],
+    "subjects": [
+      "Publishing basics",
+      "Rights and permissions concepts",
+      "Languages or business communication"
+    ],
+    "preparation": "Make a fictional tracker for print, audio and translation rights across two territories.",
+    "examples": {
+      "media": "Check which rights are recorded for a title and flag a missing detail before the team replies to an enquiry."
+    },
+    "sources": [
+      "publishing-guide"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with rights managers, editorial, contracts staff and publishers in other markets.",
+      "Territories, languages, formats, deadlines and unanswered questions.",
+      "A rights manager or contracts colleague reviews relevant records and proposed responses.",
+      "Update the rights record and hand over open points."
+    ],
+    "progression": [
+      "publishing assistant",
+      "publishing-rights-assistant",
+      "rights manager"
+    ]
+  },
+  "audiobook-producer": {
+    "name": "Audiobook Producer",
+    "department": "media",
+    "summary": "Coordinates the work that turns a manuscript into recorded audio.",
+    "day": [
+      "Review the script and work with recording and editorial colleagues on pronunciation or corrections.",
+      "Deliver recording notes, approvals and the material needed for release."
+    ],
+    "skills": [
+      "Coordinating creative work",
+      "Reviewing audio",
+      "Managing corrections"
+    ],
+    "subjects": [
+      "Audio production",
+      "Publishing",
+      "Project coordination"
+    ],
+    "preparation": "Record a short public-domain passage and document the edit choices it took to make it listenable.",
+    "examples": {
+      "media": "Review the script and work with recording and editorial colleagues on pronunciation or corrections."
+    },
+    "sources": [
+      "publishing-guide"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with editors, narrators, recording engineers and release teams.",
+      "Recording schedule, corrections, approvals and delivery requirements.",
+      "An audio production or editorial lead reviews significant decisions.",
+      "Deliver recording notes, approvals and the material needed for release."
+    ],
+    "progression": [
+      "audio production assistant",
+      "audiobook-producer",
+      "audio production lead"
+    ]
+  },
+  "pattern-cutter": {
+    "name": "Pattern Cutter",
+    "department": "design",
+    "summary": "Turns a clothing design into pattern pieces that can be cut and assembled.",
+    "day": [
+      "Compare a sample garment with its intended fit and update the pattern after a fitting.",
+      "Hand over versioned patterns and clear notes about changed pieces."
+    ],
+    "skills": [
+      "Reading garment designs",
+      "Measuring fit",
+      "Recording pattern changes"
+    ],
+    "subjects": [
+      "Garment construction",
+      "Textiles",
+      "Pattern development"
+    ],
+    "preparation": "Take a simple paper pattern and explain how changing one seam or measurement affects the assembled piece.",
+    "examples": {
+      "manufacturing": "Compare a sample garment with its intended fit and update the pattern after a fitting."
+    },
+    "sources": [
+      "pattern-cutting"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with fashion designers, sample machinists and production staff.",
+      "Fit notes, material behaviour, measurements and which pattern version is current.",
+      "A senior pattern cutter, designer or technical team reviews the sample.",
+      "Hand over versioned patterns and clear notes about changed pieces."
+    ],
+    "progression": [
+      "pattern room assistant",
+      "pattern-cutter",
+      "senior pattern cutter"
+    ]
+  },
+  "sample-machinist": {
+    "name": "Sample Machinist",
+    "department": "production",
+    "summary": "Sews prototype garments so a design team can see how the pattern and fabric behave together.",
+    "day": [
+      "Assemble a sample and flag where the pattern or construction is difficult to reproduce consistently.",
+      "Deliver a sample and notes for the next fitting or production trial."
+    ],
+    "skills": [
+      "Sewing construction",
+      "Reading pattern markings",
+      "Reporting construction problems"
+    ],
+    "subjects": [
+      "Garment construction",
+      "Textiles",
+      "Industrial sewing basics"
+    ],
+    "preparation": "Make a small sample seam in two materials and describe how each changes the result.",
+    "examples": {
+      "manufacturing": "Assemble a sample and flag where the pattern or construction is difficult to reproduce consistently."
+    },
+    "sources": [
+      "pattern-cutting"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with pattern cutters, designers and technical production staff.",
+      "Material behaviour, construction notes and differences between a sample and the intended design.",
+      "The sample-room or garment technical lead checks the result with the design team.",
+      "Deliver a sample and notes for the next fitting or production trial."
+    ],
+    "progression": [
+      "sample room assistant",
+      "sample-machinist",
+      "sample room supervisor"
+    ]
+  },
+  "film-location-manager": {
+    "name": "Film Location Manager",
+    "department": "media",
+    "summary": "Finds or manages places where a production can film and coordinates their practical use.",
+    "day": [
+      "Review proposed locations with the production team and check access, schedules and practical constraints.",
+      "Hand over a location brief with confirmed arrangements and unresolved issues."
+    ],
+    "skills": [
+      "Location research",
+      "Planning access",
+      "Stakeholder communication"
+    ],
+    "subjects": [
+      "Film production",
+      "Event logistics",
+      "Project coordination"
+    ],
+    "preparation": "Compare two plausible locations for a short scene and explain how each affects crew access and timing.",
+    "examples": {
+      "media": "Review proposed locations with the production team and check access, schedules and practical constraints."
+    },
+    "sources": [
+      "location-management"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with production staff, property contacts, crew leads and local stakeholders.",
+      "Availability, access, crew needs, and changes that affect the filming day.",
+      "A supervising location manager or production lead reviews decisions that affect filming.",
+      "Hand over a location brief with confirmed arrangements and unresolved issues."
+    ],
+    "progression": [
+      "location assistant",
+      "film-location-manager",
+      "supervising location manager"
+    ]
+  },
+  "stadium-pitch-manager": {
+    "name": "Stadium Pitch Manager",
+    "department": "operations",
+    "summary": "Coordinates how a stadium’s playing surface is prepared and maintained for a schedule of events.",
+    "day": [
+      "Review surface observations and the event calendar to decide which work should be prioritised.",
+      "Hand over a readiness update and priorities for the grounds team."
+    ],
+    "skills": [
+      "Interpreting surface observations",
+      "Scheduling maintenance",
+      "Preparing handovers"
+    ],
+    "subjects": [
+      "Turf science",
+      "Plant biology",
+      "Venue operations"
+    ],
+    "preparation": "Compare the daylight and use patterns of two sports venues and explain why the same surface might behave differently.",
+    "examples": {
+      "media": "Review surface observations and the event calendar to decide which work should be prioritised."
+    },
+    "sources": [
+      "fifa-pitches"
+    ],
+    "paths": [],
+    "workday": [
+      "Talk to grounds staff, venue operations and turf specialists.",
+      "Surface condition, venue constraints and the time available between events.",
+      "Venue or tournament pitch leads review readiness and significant changes.",
+      "Hand over a readiness update and priorities for the grounds team."
+    ],
+    "progression": [
+      "grounds team assistant",
+      "stadium-pitch-manager",
+      "tournament pitch lead"
+    ]
+  },
+  "hydrographic-survey-technician": {
+    "name": "Hydrographic Survey Technician",
+    "department": "data",
+    "summary": "Helps collect and check underwater measurements used to make or update charts.",
+    "day": [
+      "Review survey records for gaps or conflicting readings and flag what needs a second check.",
+      "Deliver checked data and notes about coverage and uncertainty."
+    ],
+    "skills": [
+      "Checking geospatial data",
+      "Recording uncertainty",
+      "Organising survey records"
+    ],
+    "subjects": [
+      "Geography",
+      "GIS",
+      "Surveying and data analysis"
+    ],
+    "preparation": "Use an open bathymetry dataset to make a simple map and explain where its resolution affects interpretation.",
+    "examples": {
+      "water": "Review survey records for gaps or conflicting readings and flag what needs a second check."
+    },
+    "sources": [
+      "noaa-survey"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with survey leads, vessel crew and people preparing charts from the measurements.",
+      "Measurement quality, mapping coverage and how observations are documented.",
+      "A survey lead checks whether measurements are ready to hand over.",
+      "Deliver checked data and notes about coverage and uncertainty."
+    ],
+    "progression": [
+      "survey assistant",
+      "hydrographic-survey-technician",
+      "hydrographic survey lead"
+    ]
+  },
+  "e-discovery-specialist": {
+    "name": "E-discovery Specialist",
+    "department": "legal",
+    "summary": "Helps legal teams organise and review electronic records relevant to a case.",
+    "day": [
+      "Work with attorneys on review needs and help organise digital records for consistent search and review.",
+      "Deliver an organised review collection and clear notes on limitations."
+    ],
+    "skills": [
+      "Organising document collections",
+      "Checking search results",
+      "Documenting review workflows"
+    ],
+    "subjects": [
+      "Information retrieval",
+      "Legal research basics",
+      "Data handling ethics"
+    ],
+    "preparation": "Organise a small set of public documents so another person can locate relevant passages, and record where keyword search fell short.",
+    "examples": {
+      "professional": "Work with attorneys on review needs and help organise digital records for consistent search and review."
+    },
+    "sources": [
+      "litigation-support"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with litigation attorneys, document reviewers and technical support staff.",
+      "Review scope, permissions, indexing quality and documentation of changes.",
+      "Litigation counsel or a support lead reviews work according to the engagement.",
+      "Deliver an organised review collection and clear notes on limitations."
+    ],
+    "progression": [
+      "litigation support assistant",
+      "e-discovery-specialist",
+      "e-discovery project lead"
+    ]
+  },
+  "courtroom-presentation-specialist": {
+    "name": "Courtroom Presentation Specialist",
+    "department": "legal",
+    "summary": "Helps legal teams organise exhibits and present material during a hearing or trial.",
+    "day": [
+      "Check that exhibit versions and references match what the legal team plans to present.",
+      "Provide an organised set of materials that the team can retrieve during the hearing."
+    ],
+    "skills": [
+      "Organising exhibits",
+      "Version checking",
+      "Preparing visual material"
+    ],
+    "subjects": [
+      "Legal process basics",
+      "Document production",
+      "Presentation tools"
+    ],
+    "preparation": "Use a fictional case to create a clean list of exhibits with consistent names, references and versions.",
+    "examples": {
+      "professional": "Check that exhibit versions and references match what the legal team plans to present."
+    },
+    "sources": [
+      "litigation-support"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with attorneys, litigation support and other staff preparing exhibits.",
+      "Which exhibits the team has approved, naming consistency and changes to the schedule.",
+      "The legal team reviews what can be presented and in what form.",
+      "Provide an organised set of materials that the team can retrieve during the hearing."
+    ],
+    "progression": [
+      "litigation support assistant",
+      "courtroom-presentation-specialist",
+      "trial presentation lead"
+    ]
+  },
+  "game-localiser": {
+    "name": "Game Localiser",
+    "department": "editorial",
+    "summary": "Adapts game dialogue and interface text so players in another language can follow the meaning and tone.",
+    "day": [
+      "Rewrite a line that no longer fits a scene after translation and check it against the surrounding dialogue.",
+      "Hand over revised wording and notes about the trade-offs."
+    ],
+    "skills": [
+      "Translation and adaptation",
+      "Writing within constraints",
+      "Tracking terminology"
+    ],
+    "subjects": [
+      "Languages",
+      "Translation",
+      "Game narrative"
+    ],
+    "preparation": "Compare two translations of a short game scene and explain which one fits the tone and screen space.",
+    "examples": {
+      "technology": "Rewrite a line that no longer fits a scene after translation and check it against the surrounding dialogue."
+    },
+    "sources": [
+      "localisation-qa"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with writers, localisation QA testers and game developers.",
+      "Tone, terminology, space limits and the context in which a player reads the line.",
+      "A language lead or editor reviews key language choices alongside test feedback.",
+      "Hand over revised wording and notes about the trade-offs."
+    ],
+    "progression": [
+      "translation assistant",
+      "game-localiser",
+      "localisation language lead"
+    ]
+  }
+}

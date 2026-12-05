@@ -21,8 +21,9 @@ const search = makeSearchIndex();
 const catalogLabels = { roles:'See what people do, what skills they use, and which roles you could explore next.',
   fields:'Start with what you might study or the kind of work that interests you. Explore the roles and sectors it can lead to.',
   sectors:'See which teams and jobs are involved in different parts of the economy.',
-  departments:'Explore common teams and the roles within them. Companies group and name teams differently.' };
-const renderers = { sectors:view.sectorPage, departments:view.departmentPage, roles:view.rolePage, fields:view.fieldPage };
+  departments:'Explore common teams and the roles within them. Companies group and name teams differently.',
+  worlds:'Step into a work setting and discover the people who make it run.' };
+const renderers = { sectors:view.sectorPage, departments:view.departmentPage, roles:view.rolePage, fields:view.fieldPage, worlds:view.worldPage };
 const description = 'See what people do, how teams work together, and where a job can take you.';
 const searchHint = 'Try Treasury, Psychology, or Product Manager.';
 const earlyTheme = "<script>try{const t=localStorage.getItem('odyssey-theme');document.documentElement.dataset.theme=t==='light'||t==='dark'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch{}</script>";
@@ -35,7 +36,7 @@ function add(route, title, description, content, options = {}) {
 validateCatalog();
 add('', 'Odyssey · The world of work', description, view.home());
 add('about/', 'About · Odyssey', 'Odyssey helps you understand what people do at work and how different jobs connect.', view.aboutPage());
-add('search/', 'Search · Odyssey', 'Find a sector, department, role or field by name or keyword.', view.searchPage().replace('role="status"></p>','role="status">'+searchHint+'</p>'),{type:'search',noindex:true});
+add('search/', 'Search · Odyssey', 'Find a sector, department, role, field or world by name or keyword.', view.searchPage().replace('role="status"></p>','role="status">'+searchHint+'</p>'),{type:'search',noindex:true});
 for (const [type,items] of Object.entries(catalog)) {
   const count = search[type].length;
   const listing = view.indexPage(type).replace('role="status"></p>','role="status">'+count+(count===1?' result':' results')+'</p>')

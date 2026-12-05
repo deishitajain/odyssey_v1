@@ -7,6 +7,7 @@ This project builds the existing Odyssey encyclopedia into static pages. It uses
 - `data/roles.json` holds each role's profile, sector examples, workday and any custom progression or reviewer links.
 - `data/sectors.json` holds each sector, featured branches and contextual department information.
 - `data/departments.json` and `data/fields.json` hold department and field profiles.
+- `data/worlds.json` holds workplace scenarios and their role handoffs. New profiles and references for this release are in `data/world-roles.json` and `data/world-sources.json`.
 - `data/reference.json` holds shared sources, organisation branches, named career paths and search aliases.
 
 Use the existing URL IDs when editing entries. The build checks references between records and checks that every internal link has a generated destination.

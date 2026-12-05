@@ -2,13 +2,13 @@ import { normalizeSearch, searchEntries } from './search.mjs';
 
 const root = document.querySelector('main');
 const base = new URL(document.querySelector('.brand').href);
-const categories = ['sectors','departments','roles','fields'];
-const labels = { sectors:'Sectors', departments:'Departments', roles:'Roles', fields:'Fields of study & work' };
+const categories = ['sectors','departments','roles','fields','worlds'];
+const labels = { sectors:'Sectors', departments:'Departments', roles:'Roles', fields:'Fields of study & work', worlds:'Worlds of work' };
 
 function forwardLegacyLink() {
   if (!location.hash.startsWith('#/')) return;
   const path = location.hash.slice(2);
-  if (!/^(?:(?:sectors|departments|roles|fields|about|search)(?:\/[a-z0-9-]+){0,2}\/?|)$/.test(path)) return;
+  if (!/^(?:(?:sectors|departments|roles|fields|worlds|about|search)(?:\/[a-z0-9-]+){0,2}\/?|)$/.test(path)) return;
   location.replace(new URL(path ? path.replace(/\/$/,'')+'/' : './',base));
 }
 window.addEventListener('hashchange',forwardLegacyLink);

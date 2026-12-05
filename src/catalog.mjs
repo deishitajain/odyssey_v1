@@ -4,15 +4,25 @@ function load(name) {
   return JSON.parse(readFileSync(new URL('../data/' + name + '.json', import.meta.url), 'utf8'));
 }
 
-export const roles = load('roles');
+function extend(name, additions) {
+  const original = load(name);
+  for (const id of Object.keys(additions)) {
+    if (Object.hasOwn(original, id)) throw Error('Duplicate catalog entry in '+name+': '+id);
+  }
+  return {...original,...additions};
+}
+
+export const roles = extend('roles', load('world-roles'));
 export const sectors = load('sectors');
 export const departments = load('departments');
 export const fields = load('fields');
-export const { paths, orgBranches, branchTitle, sources, searchAliases } = load('reference');
+export const worlds = load('worlds');
+export const { paths, orgBranches, branchTitle, sources: coreSources, searchAliases } = load('reference');
+export const sources = {...coreSources,...load('world-sources')};
 
-export const catalog = { sectors, departments, roles, fields };
+export const catalog = { sectors, departments, roles, fields, worlds };
 export const categoryOrder = Object.keys(catalog);
-export const labels = { sectors: 'Sectors', departments: 'Departments', roles: 'Roles', fields: 'Fields of study & work' };
+export const labels = { sectors: 'Sectors', departments: 'Departments', roles: 'Roles', fields: 'Fields of study & work', worlds: 'Worlds of work' };
 
 function project(records, key) {
   return Object.fromEntries(Object.entries(records).flatMap(([id, record]) =>

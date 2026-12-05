@@ -1,0 +1,340 @@
+{
+  "film-preservation": {
+    "name": "Film Preservation",
+    "summary": "Follow a film reel through cataloguing, preservation and digital restoration.",
+    "situation": "An old film arrives at an archive in Pune. Before anyone can screen it, the team needs to identify the version, check the material and decide how to capture and preserve it.",
+    "sectors": [
+      "media"
+    ],
+    "steps": [
+      {
+        "role": "film-archivist",
+        "title": "Identify the reel",
+        "detail": "Record its history and condition, and flag what the preservation team needs to inspect."
+      },
+      {
+        "role": "film-restoration-technician",
+        "title": "Capture and check the material",
+        "detail": "Prepare a digital version and document damage or missing material so colleagues know what can be recovered."
+      },
+      {
+        "role": "film-editor",
+        "title": "Review picture and sound",
+        "detail": "Compare the result against the intended sequence and raise inconsistencies for the restoration team."
+      }
+    ],
+    "sources": [
+      "film-archive"
+    ]
+  },
+  "airport-wildlife": {
+    "name": "Airport Wildlife",
+    "summary": "See how airports and wildlife specialists connect a report with evidence about what happened.",
+    "situation": "An aircraft reports a bird strike. The airport team has a report and limited information about the species involved.",
+    "sectors": [
+      "aviation"
+    ],
+    "steps": [
+      {
+        "role": "airport-operations",
+        "title": "Record the report",
+        "detail": "Capture the details for the people reviewing the incident and flag what information is still missing."
+      },
+      {
+        "role": "wildlife-identification-specialist",
+        "title": "Help identify the species",
+        "detail": "Compare available evidence with references and record how certain the identification is."
+      },
+      {
+        "role": "airport-wildlife-biologist",
+        "title": "Look for a wider pattern",
+        "detail": "Use the identification alongside other observations to explain what the records suggest and where more evidence is needed."
+      }
+    ],
+    "sources": [
+      "faa-wildlife",
+      "feather-lab"
+    ]
+  },
+  "flavour-development": {
+    "name": "Flavour Development",
+    "summary": "Follow a food brief from lab samples to a product the team can make consistently.",
+    "situation": "A food company wants a snack with a particular flavour. A promising lab sample behaves differently when the team makes a larger batch.",
+    "sectors": [
+      "manufacturing"
+    ],
+    "steps": [
+      {
+        "role": "flavourist",
+        "title": "Make a sample from the brief",
+        "detail": "Prepare several versions and record which changes could explain differences in the finished snack."
+      },
+      {
+        "role": "sensory-scientist",
+        "title": "Run a fair comparison",
+        "detail": "Help the team distinguish what tasters can detect from which version they prefer."
+      },
+      {
+        "role": "production-manager",
+        "title": "Check what changes at scale",
+        "detail": "Compare the trial with production constraints and agree what the next sample needs to demonstrate."
+      }
+    ],
+    "sources": [
+      "flavour-research"
+    ]
+  },
+  "transplant-coordination": {
+    "name": "Transplant Coordination",
+    "summary": "Explore the people who coordinate donation, retrieval and transplant teams.",
+    "situation": "A potential donation moves into a transplant pathway. Several specialist teams need consistent information about what has been arranged and what still needs a decision.",
+    "sectors": [
+      "healthcare"
+    ],
+    "steps": [
+      {
+        "role": "organ-donation-specialist-nurse",
+        "title": "Support the donation team and family",
+        "detail": "Coordinate information with clinical colleagues and make sure relevant updates reach the people taking over."
+      },
+      {
+        "role": "transplant-coordinator",
+        "title": "Keep teams aligned",
+        "detail": "Track the handoffs between donation, retrieval and recipient teams, and pass unresolved questions to the appropriate clinical lead."
+      },
+      {
+        "role": "nurse-manager",
+        "title": "Coordinate the receiving team",
+        "detail": "Help the receiving unit prepare staff and resources according to local procedures."
+      }
+    ],
+    "sources": [
+      "transplant-teams",
+      "notto"
+    ]
+  },
+  "disaster-relief-logistics": {
+    "name": "Disaster-Relief Logistics",
+    "summary": "See how humanitarian teams plan what can move, where it can be stored and who needs an update.",
+    "situation": "Several relief organisations need to move supplies into the same region. Drivers, vehicles and warehouse capacity are limited.",
+    "sectors": [
+      "public"
+    ],
+    "steps": [
+      {
+        "role": "humanitarian-logistics-coordinator",
+        "title": "Compare needs with capacity",
+        "detail": "Bring together the requests and flag which handoffs or storage plans are missing."
+      },
+      {
+        "role": "logistics-coordinator",
+        "title": "Keep transport and storage aligned",
+        "detail": "Check dispatch information, record a change and pass it to the people expecting the delivery."
+      },
+      {
+        "role": "public-programme-officer",
+        "title": "Update the teams receiving supplies",
+        "detail": "Confirm what arrived, record problems and get the revised information back to partners."
+      }
+    ],
+    "sources": [
+      "wfp-logistics"
+    ]
+  },
+  "game-localisation": {
+    "name": "Game Localisation",
+    "summary": "Discover what happens when translated games have to work on real screens and inside real scenes.",
+    "situation": "A joke works in the original language, but the translation is clipped on screen and changes the meaning of the scene.",
+    "sectors": [
+      "technology"
+    ],
+    "steps": [
+      {
+        "role": "game-localisation-qa-tester",
+        "title": "Catch the problem in context",
+        "detail": "Document the scene, language, build and what a player sees."
+      },
+      {
+        "role": "software-engineer",
+        "title": "Check what the interface allows",
+        "detail": "Investigate whether the layout can support the revised text and share the constraint with the localisation team."
+      },
+      {
+        "role": "game-localiser",
+        "title": "Adapt the line to the scene",
+        "detail": "Rewrite the joke within the space available and send the new wording back to QA for a check in context."
+      }
+    ],
+    "sources": [
+      "localisation-qa"
+    ]
+  },
+  "book-rights-and-audiobooks": {
+    "name": "Book Rights & Audiobooks",
+    "summary": "Explore the work behind a translation deal and an audiobook release.",
+    "situation": "A publisher wants to release an audiobook and a translated edition. The two releases depend on rights, contracts and separate production plans.",
+    "sectors": [
+      "media"
+    ],
+    "steps": [
+      {
+        "role": "publishing-rights-assistant",
+        "title": "Check which rights are recorded",
+        "detail": "Confirm the language, territory and format details that the rights team needs before the project can proceed."
+      },
+      {
+        "role": "audiobook-producer",
+        "title": "Coordinate recording and corrections",
+        "detail": "Work with editorial, the narrator and audio staff to turn the manuscript into a reviewed recording."
+      },
+      {
+        "role": "production-coordinator",
+        "title": "Keep delivery visible",
+        "detail": "Track approvals and dates so the people preparing the release know what still needs to arrive."
+      }
+    ],
+    "sources": [
+      "publishing-guide"
+    ]
+  },
+  "fashion-sampling": {
+    "name": "Fashion Sampling",
+    "summary": "Follow a garment from a drawing through its first fitting and the next version.",
+    "situation": "A jacket looks right in the drawing, but pulls across the shoulders at its first fitting. The team needs to identify what to change.",
+    "sectors": [
+      "manufacturing"
+    ],
+    "steps": [
+      {
+        "role": "pattern-cutter",
+        "title": "Turn the design into a pattern",
+        "detail": "Trace how measurements, shape and fabric affect where the sample pulls."
+      },
+      {
+        "role": "sample-machinist",
+        "title": "Make the next sample",
+        "detail": "Assemble the revised pieces and report any construction problems the pattern does not show."
+      },
+      {
+        "role": "quality-analyst",
+        "title": "Check against the requirements",
+        "detail": "Record whether the revised garment meets the agreed measurements and flag differences for the next review."
+      }
+    ],
+    "sources": [
+      "pattern-cutting"
+    ]
+  },
+  "film-locations": {
+    "name": "Film Locations",
+    "summary": "See how a real street, building or landscape becomes somewhere a crew can film.",
+    "situation": "A director wants to film on a busy street. The desired look is only one part of deciding whether a shoot can work there.",
+    "sectors": [
+      "media"
+    ],
+    "steps": [
+      {
+        "role": "film-location-manager",
+        "title": "Assess the space",
+        "detail": "Compare the creative request with access, timing and the practical needs of the people working there."
+      },
+      {
+        "role": "producer",
+        "title": "Decide what the production can commit to",
+        "detail": "Compare options with the budget and schedule, and agree what trade-offs the production can make."
+      },
+      {
+        "role": "production-coordinator",
+        "title": "Get the arrangements to the crew",
+        "detail": "Record confirmed access and work times so each department prepares for the same plan."
+      }
+    ],
+    "sources": [
+      "location-management"
+    ]
+  },
+  "stadium-turf": {
+    "name": "Stadium Turf",
+    "summary": "Explore the plant science and venue work behind a playing surface.",
+    "situation": "Two venues need pitches ready for the same tournament. Their surfaces have different light, weather and use patterns.",
+    "sectors": [
+      "media"
+    ],
+    "steps": [
+      {
+        "role": "stadium-pitch-manager",
+        "title": "Compare readiness at each venue",
+        "detail": "Use surface observations and the calendar to work out what needs attention."
+      },
+      {
+        "role": "soil-scientist",
+        "title": "Investigate the growing conditions",
+        "detail": "Help explain why surface performance might differ and what observations could test that explanation."
+      },
+      {
+        "role": "operations-manager",
+        "title": "Make space for the work",
+        "detail": "Coordinate venue schedules and handoffs so ground staff know when they can carry out the plan."
+      }
+    ],
+    "sources": [
+      "fifa-pitches"
+    ]
+  },
+  "seafloor-mapping": {
+    "name": "Seafloor Mapping",
+    "summary": "Follow underwater survey readings from a vessel into a chart people can use.",
+    "situation": "A survey vessel returns with measurements of the seabed. Some readings disagree and the team has to decide what is ready to use.",
+    "sectors": [
+      "water"
+    ],
+    "steps": [
+      {
+        "role": "hydrographic-survey-technician",
+        "title": "Check the measurements",
+        "detail": "Flag gaps and conflicting observations and record what would help explain them."
+      },
+      {
+        "role": "data-scientist",
+        "title": "Review patterns and uncertainty",
+        "detail": "Help compare the datasets and document where the evidence does not support a confident conclusion."
+      },
+      {
+        "role": "quality-analyst",
+        "title": "Review the handover",
+        "detail": "Check that the records explain which measurements were used, which were excluded and why."
+      }
+    ],
+    "sources": [
+      "noaa-survey"
+    ]
+  },
+  "litigation-support": {
+    "name": "Litigation Support",
+    "summary": "Explore how legal teams organise digital evidence and prepare material for a hearing.",
+    "situation": "A legal team receives a large set of digital records. They need to make it possible for the right people to find and review relevant material.",
+    "sectors": [
+      "professional"
+    ],
+    "steps": [
+      {
+        "role": "e-discovery-specialist",
+        "title": "Make the records reviewable",
+        "detail": "Help the legal team organise the collection and document the limits of search and review."
+      },
+      {
+        "role": "litigation-associate",
+        "title": "Review relevant material",
+        "detail": "Use the organised records to develop case work, and raise gaps or conflicting information for follow-up."
+      },
+      {
+        "role": "courtroom-presentation-specialist",
+        "title": "Prepare material for the hearing",
+        "detail": "Check that the exhibits match what the legal team intends to present and are easy for the team to retrieve."
+      }
+    ],
+    "sources": [
+      "litigation-support"
+    ]
+  }
+}
