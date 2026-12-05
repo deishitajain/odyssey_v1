@@ -66,13 +66,8 @@ function chip(type, id, context) {
 }
 
 function home() {
-  return '<section class="hero"><div class="hero-copy"><span class="kicker">The career encyclopedia</span><h1>Explore the world of work.</h1><p>See what people do, how teams work together, and where a job can take you.</p></div><div class="art" aria-hidden="true"><div class="orbit"></div><div class="orbit"></div><div class="orbit"></div><div class="orb"></div><span class="star">✦</span><span class="star">✧</span></div></section>'
-    + section("Explore worlds of work", '<p class="fine">Start with a situation and meet the people who make the work happen.</p>'
-      + cards(["film-preservation","airport-wildlife","flavour-development"].map(id => card("worlds",id)))
-      + '<div class="chips"><a class="chip" href="#/worlds">Browse all worlds</a></div>')
-    + section("Explore sectors", cards(sortedIds("sectors").map(id => card("sectors", id))))
-    + section("Find your way around a company", '<p class="fine">A selection of common teams. Companies group and name them differently.</p>' + cards(Object.keys(departments).map(id => card("departments", id))))
-    + section("Explore work through fields of study", '<p class="fine">Start with a subject or a kind of work and see where it can lead.</p>' + cards(sortedIds("fields").map(id => card("fields", id))));
+  return titlePage("Explore sectors", "See what people do, how teams work together, and where a job can take you.")
+    + '<div class="sector-home-grid">' + cards(sortedIds("sectors").map(id => card("sectors", id))) + '</div>';
 }
 
 function searchControls(label) {
