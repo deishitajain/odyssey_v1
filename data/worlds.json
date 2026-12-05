@@ -41,12 +41,18 @@
         {
           "title": "Screen Copy A tomorrow",
           "consequence": "The screening goes ahead. The archivist writes a programme note explaining the silent stretch. The editor checks the copy the audience will see, and the team keeps the second version for further study.",
-          "roles": ["film-archivist", "film-editor"]
+          "roles": [
+            "film-archivist",
+            "film-editor"
+          ]
         },
         {
           "title": "Change the programme and hold the film",
           "consequence": "The venue needs a replacement for tomorrow. The restoration technician and editor can compare both cuts without rushing a decision about which picture goes with which sound.",
-          "roles": ["film-restoration-technician", "film-editor"]
+          "roles": [
+            "film-restoration-technician",
+            "film-editor"
+          ]
         }
       ]
     },
@@ -363,5 +369,309 @@
     "sources": [
       "litigation-support"
     ]
+  },
+  "eras-tour": {
+    "name": "Inside the Eras Tour",
+    "summary": "Follow a stadium tour from the first venue deal to the last truck out, and see how Taylor Swift’s Eras Tour earned beyond the stage.",
+    "situation": "You see a few hours on stage. Follow what has to happen before, during and after those hours, and who gets the work from one city to the next.",
+    "sectors": [
+      "media",
+      "logistics",
+      "finance"
+    ],
+    "steps": [
+      {
+        "role": "concert-promoter",
+        "title": "Make a show possible",
+        "detail": "Match dates, venues and the financial plan."
+      },
+      {
+        "role": "ticketing-operations-coordinator",
+        "title": "Turn seats into a sale",
+        "detail": "Put inventory, rules and show information together."
+      },
+      {
+        "role": "tour-production-manager",
+        "title": "Build a show that can travel",
+        "detail": "Make the design, crew and equipment fit the tour."
+      },
+      {
+        "role": "logistics-coordinator",
+        "title": "Move it to the next stadium",
+        "detail": "Plan what needs to arrive and in which order."
+      },
+      {
+        "role": "stage-manager",
+        "title": "Run show night",
+        "detail": "Coordinate live cues across departments."
+      },
+      {
+        "role": "live-sound-engineer",
+        "title": "Keep the audience hearing the show",
+        "detail": "Balance the sound and coordinate live fixes."
+      },
+      {
+        "role": "tour-wardrobe-technician",
+        "title": "Reset costumes between sets",
+        "detail": "Make sure performers have what they need for their next entrance."
+      },
+      {
+        "role": "tour-merchandise-manager",
+        "title": "Run the merchandise operation",
+        "detail": "Plan stock and track sales across stops."
+      },
+      {
+        "role": "tour-accountant",
+        "title": "Reconcile the date",
+        "detail": "Check ticket, expense and settlement records."
+      },
+      {
+        "role": "producer",
+        "title": "Bring the show to another screen",
+        "detail": "Coordinate the production and delivery of the film."
+      },
+      {
+        "role": "film-editor",
+        "title": "Shape the footage for release",
+        "detail": "Work with the audio team to turn live coverage into a film."
+      },
+      {
+        "role": "production-coordinator",
+        "title": "Make handoffs visible",
+        "detail": "Keep crew calls, equipment and venue requirements together in a production schedule."
+      },
+      {
+        "role": "operations-manager",
+        "title": "Get the venue ready for people",
+        "detail": "Coordinate entry, accessibility and guest services with front-of-house teams."
+      }
+    ],
+    "sources": [
+      "eras-gross",
+      "eras-ticketmaster",
+      "eras-amc",
+      "eras-disney",
+      "eras-doc",
+      "eras-crew",
+      "eras-merch",
+      "concert-economics"
+    ],
+    "feature": {
+      "eyebrow": "A stadium tour, end to end",
+      "headline": "How the Eras Tour worked",
+      "image": {
+        "file": "eras-tour-wembley.jpg",
+        "alt": "A wide view of Taylor Swift performing at Wembley Stadium during the Eras Tour",
+        "credit": "Wembley Stadium, August 2024. Photo by BrigidLIS via Wikimedia Commons.",
+        "source": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_Eras_Tour_London_20240819_1989era.jpg",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "licenseLabel": "CC BY 4.0"
+      },
+      "metrics": [
+        {
+          "value": "149",
+          "label": "shows"
+        },
+        {
+          "value": "19",
+          "label": "countries"
+        },
+        {
+          "value": "$2.08B",
+          "label": "reported ticket gross"
+        }
+      ],
+      "context": "The Eras Tour ran from March 2023 to December 2024. The public facts below are specific to the tour. The handoffs explain how a stadium production can work, with illustrative examples where contracts and schedules are private.",
+      "chapters": [
+        {
+          "id": "plan",
+          "number": "01",
+          "title": "Make the tour possible",
+          "question": "How does the first date get on the calendar?",
+          "paragraphs": [
+            "An artist’s team needs to decide what audiences will see, which markets to visit and how far the production can travel between shows. Promoters and venue teams turn the routing into bookable dates and estimate what it takes to open the building.",
+            "The decisions feed one another. A stadium that can hold more people can also cost more to run. Dates that look good on a map can leave too little time to set up. The producer and technical teams have to design within the route the commercial team can book."
+          ],
+          "roles": [
+            "concert-promoter",
+            "producer"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "Artist team and promoter → feasible dates, budget and venue requirements → tour production."
+          },
+          "sources": [
+            "concert-economics",
+            "eras-gross"
+          ]
+        },
+        {
+          "id": "sell",
+          "number": "02",
+          "title": "Put tickets on sale",
+          "question": "What turns a stadium map into seats people can buy?",
+          "paragraphs": [
+            "A box office and ticketing team need an approved seat map. They account for the stage footprint, sightlines, accessible seating and seats held for different purposes. Sales and customer support teams then need the same information about timings and policies.",
+            "The U.S. Eras Tour on-sale used Ticketmaster’s Verified Fan registration and drew demand the system struggled to handle. That is part of the tour’s story too. Before anyone hears a song, software, ticket inventory and customer support already shape the experience."
+          ],
+          "roles": [
+            "ticketing-operations-coordinator",
+            "concert-promoter"
+          ],
+          "fact": {
+            "label": "Follow the money",
+            "text": "Face-value ticket sales create gross receipts. Fees, taxes, refunds, agreed costs and the contract all affect how cash moves afterward."
+          },
+          "sources": [
+            "eras-ticketmaster",
+            "concert-economics"
+          ]
+        },
+        {
+          "id": "build",
+          "number": "03",
+          "title": "Build a show that can travel",
+          "question": "How do you pack a concert that changes around the performers?",
+          "paragraphs": [
+            "Production turns the creative plan into physical work. Stage, lighting, video, audio and wardrobe teams agree what each set needs, when it changes and who is responsible. Rehearsals turn those decisions into a running order and cues.",
+            "The tour is a repeatable production with a different building at every stop. Local crews and touring staff have to share enough information to get the right equipment to the right place, test it, and clear the stage before doors open."
+          ],
+          "roles": [
+            "tour-production-manager",
+            "production-coordinator",
+            "logistics-coordinator"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "Creative design → equipment list, cue plan and crew schedule → venue build and rehearsal."
+          },
+          "sources": [
+            "eras-doc",
+            "eras-crew"
+          ]
+        },
+        {
+          "id": "show",
+          "number": "04",
+          "title": "Open doors and run the show",
+          "question": "Who is working while the audience is watching?",
+          "paragraphs": [
+            "Out front, venue staff manage entry, queues and guest services. Backstage, stage management coordinates cues while audio, lighting, video, band, dancers and wardrobe prepare the next transition.",
+            "A cue has dependencies. A performer’s next entrance may need a costume ready, a clear path and the right audio and lighting. Those teams each have a different kind of work, and the audience experiences their handoffs as one continuous show."
+          ],
+          "roles": [
+            "stage-manager",
+            "live-sound-engineer",
+            "tour-wardrobe-technician",
+            "operations-manager"
+          ],
+          "fact": {
+            "label": "Watch one handoff",
+            "text": "Wardrobe confirms the performer is ready. Stage management coordinates the entrance. Audio and lighting teams act on their cues."
+          },
+          "sources": [
+            "eras-doc",
+            "eras-crew"
+          ]
+        },
+        {
+          "id": "reset",
+          "number": "05",
+          "title": "Pack up, reconcile, move on",
+          "question": "What starts after the final bow?",
+          "paragraphs": [
+            "Crew take down and pack the production, check what needs repair and move equipment toward the next venue. The teams doing the work need a sharp distinction between what is packed, what is missing and what has to be ready first at the next stop.",
+            "The commercial work continues too. Ticketing, venue and promoter records feed show settlement. Finance checks the figures and questions from that date. Merchandise staff reconcile stock, and the next venue needs updated schedules before the tour arrives."
+          ],
+          "roles": [
+            "logistics-coordinator",
+            "tour-production-manager",
+            "tour-accountant"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "Closed show → packing and exception records, sales and expense reports → next city and financial settlement."
+          },
+          "sources": [
+            "eras-crew",
+            "concert-economics"
+          ]
+        },
+        {
+          "id": "film",
+          "number": "06",
+          "title": "Turn the show into a film",
+          "question": "How does a stadium performance become something people can watch anywhere?",
+          "paragraphs": [
+            "Filming turns a show into a separate production. Camera and audio teams capture what happens, while the producer plans how the recording will become a finished film. Editors make choices about whose point of view you see, what to show in close-up and how sound and picture play together.",
+            "The Eras Tour concert film reached cinemas while the tour was still running. AMC handled theatrical distribution. An expanded version later reached Disney+, extending the audience beyond the venues and cinema run."
+          ],
+          "roles": [
+            "producer",
+            "film-editor"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "Recorded performance → edit, sound and finished film → cinema distribution and streaming release."
+          },
+          "sources": [
+            "eras-amc",
+            "eras-disney"
+          ]
+        },
+        {
+          "id": "money",
+          "number": "07",
+          "title": "Follow the money",
+          "question": "What can we actually say about what the Eras Tour earned?",
+          "paragraphs": [
+            "The headline number is about $2.08 billion in reported concert ticket gross across 149 shows. It is a measure of ticket sales. Take-home income depends on costs and agreements that these public figures do not disclose.",
+            "There were other ways the tour reached paying audiences. Fans could buy merchandise. AMC distributed the concert film theatrically and reported more than $261.6 million in worldwide box office by January 2024. Disney+ later released an expanded version. Each channel involves different teams, costs and rights. The private splits are unavailable in these sources."
+          ],
+          "roles": [
+            "tour-accountant",
+            "tour-merchandise-manager",
+            "producer"
+          ],
+          "fact": {
+            "label": "Read the figures separately",
+            "text": "Concert tickets, merchandise, cinema box office and streaming are different revenue streams. A public sales figure says little by itself about the artist’s share."
+          },
+          "sources": [
+            "eras-gross",
+            "eras-merch",
+            "eras-amc",
+            "eras-disney",
+            "concert-economics"
+          ]
+        }
+      ],
+      "money": [
+        {
+          "title": "Concert tickets",
+          "number": "$2.08B",
+          "detail": "Reported tour gross. Promoters, venues, ticketing and tour finance all work on parts of the sale and settlement.",
+          "source": "eras-gross"
+        },
+        {
+          "title": "Merchandise",
+          "number": "Sales channel",
+          "detail": "Tour merchandise was sold. Stock, design, manufacturing and fulfilment affect what is left after costs. Tour-wide revenue is undisclosed in these sources.",
+          "source": "eras-merch"
+        },
+        {
+          "title": "Cinema box office",
+          "number": "$261.6M+",
+          "detail": "Worldwide concert-film box office reported by AMC in January 2024. Distribution and exhibition have their own commercial arrangements.",
+          "source": "eras-amc"
+        },
+        {
+          "title": "Streaming",
+          "number": "Rights deal",
+          "detail": "Disney+ released the expanded concert film. The announcement confirms the release. Financial terms are unavailable in that source.",
+          "source": "eras-disney"
+        }
+      ]
+    }
   }
 }

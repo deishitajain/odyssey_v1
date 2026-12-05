@@ -126,6 +126,7 @@ function searchPage() {
 function worldPage(id) {
   const world = worlds[id];
   const roleChip = role => chip("roles",role,world.sectors.find(sector => Object.hasOwn(roles[role].examples,sector)));
+  if (world.feature) return featurePage(world, roleChip);
   const links = world.steps.map(({role,title,detail}) => {
     return '<li><h3>' + title + '</h3><p>' + detail + '</p><div class="chips">' + roleChip(role) + '</div></li>';
   }).join("");
@@ -148,6 +149,36 @@ function worldPage(id) {
     + work
     + '<div class="source-note evidence">' + reveal("Sources and further reading",
       '<p class="fine">The scenario is illustrative. The references describe the work and roles behind it.</p>' + sourceLinks(world.sources)) + '</div>';
+}
+
+function featurePage(world, roleChip) {
+  const {eyebrow,headline,image,metrics,context,chapters,money} = world.feature;
+  const photo = '<figure class="feature-photo"><img src="../../assets/' + image.file + '" width="960" height="720" alt="' + image.alt
+    + '" fetchpriority="high"><figcaption><a href="' + image.source + '">' + image.credit + '</a> <a href="' + image.license + '">'
+    + image.licenseLabel + '</a> · Cropped for layout</figcaption></figure>';
+  const hero = '<section class="feature-hero"><div class="feature-intro"><a class="feature-back" href="#/worlds">← Worlds of work</a>'
+    + '<p class="feature-kicker">' + eyebrow + '</p><h1>' + headline + '</h1><p>' + world.summary + '</p>'
+    + '<a class="feature-start" href="#' + chapters[0].id + '">Start with the first deal ↓</a></div>' + photo + '</section>';
+  const numbers = '<dl class="feature-metrics">' + metrics.map(({value,label}) => '<div><dt>' + label + '</dt><dd>' + value + '</dd></div>').join("") + '</dl>';
+  const chaptersNav = '<nav class="feature-nav" aria-label="Tour chapters">' + chapters.map(chapter => '<a href="#' + chapter.id + '"><span>'
+    + chapter.number + '</span> ' + chapter.title + '</a>').join("") + '</nav>';
+  const story = chapters.map(({id,number,title,question,paragraphs,roles,fact,sources}) =>
+    '<section class="feature-chapter" id="' + id + '"><div class="chapter-intro"><span aria-hidden="true" class="chapter-number">' + number
+    + '</span><h2>' + title + '</h2><p>' + question + '</p></div><div class="chapter-body">'
+    + paragraphs.map(text=>'<p>' + text + '</p>').join("")
+    + '<aside class="chapter-fact"><strong>' + fact.label + '</strong><p>' + fact.text + '</p></aside>'
+    + '<div class="chapter-roles"><h3>Meet the people behind it</h3><div class="chips">' + roles.map(roleChip).join("") + '</div></div>'
+    + '<div class="feature-chapter-sources evidence">' + reveal("Chapter sources",sourceLinks(sources)) + '</div></div></section>'
+  ).join("");
+  const receipts = '<section class="feature-receipts"><h2>Four ways the tour reached paying audiences</h2><div class="receipt-grid">'
+    + money.map(({title,number,detail,source}) => {
+      const [label,url] = sources[source];
+      return '<div class="receipt"><h3>' + title + '</h3><strong>' + number + '</strong><p>' + detail + '</p><a href="' + url
+        + '" target="_blank" rel="noopener noreferrer">' + label + '</a></div>';
+    }).join("") + '</div></section>';
+  return '<article class="world-feature">' + hero + numbers + '<p class="feature-context">' + context + '</p>' + chaptersNav + story + receipts
+    + '<div class="feature-footer evidence">' + reveal("All sources",sourceLinks(world.sources))
+    + '<a class="chip" href="#/worlds">Explore more worlds</a></div></article>';
 }
 
 function orgRoleList(roleIds, context) {

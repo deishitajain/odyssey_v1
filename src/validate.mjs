@@ -73,6 +73,20 @@ export function validateCatalog() {
         }
       }
     }
+    if (world.feature) {
+      const {image,chapters,metrics,money} = world.feature;
+      check(/^[-a-z0-9]+\.jpg$/.test(image?.file ?? '') && image.alt && image.credit && image.source && image.license,id+': incomplete image attribution');
+      check(metrics?.length && money?.length && chapters?.length,id+': incomplete world feature');
+      const anchors = new Set();
+      for (const chapter of chapters ?? []) {
+        check(/^[a-z-]+$/.test(chapter.id) && !anchors.has(chapter.id),id+': invalid chapter ID '+chapter.id);
+        anchors.add(chapter.id);
+        check(chapter.title && chapter.question && chapter.paragraphs?.length && chapter.roles?.length && chapter.fact?.text,id+': incomplete chapter '+chapter.id);
+        for (const role of chapter.roles ?? []) check(world.steps?.some(step=>step.role===role),id+': missing chapter role '+role);
+        for (const ref of chapter.sources ?? []) check(own(sources,ref),id+': unknown chapter source '+ref);
+      }
+      for (const item of money ?? []) check(item.title && item.number && item.detail && own(sources,item.source),id+': incomplete revenue item');
+    }
   }
   for(const [id,branch] of Object.entries(orgBranches)){
     check(branch.length>=2,id+': incomplete branch');

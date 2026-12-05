@@ -106,7 +106,7 @@ for(const [route,page] of pages) {
 if (output === join(here,'dist')) rmSync(output,{recursive:true,force:true});
 for (const [route,html] of compiled) write(route,html);
 write('assets/search-index.json',JSON.stringify(search));
-for(const file of ['styles.css','app.mjs','search.mjs','odyssey-share.png']) copyFileSync(join(here,'src',file),join(output,'assets',file));
+for(const file of ['styles.css','app.mjs','search.mjs','odyssey-share.png','eras-tour-wembley.jpg']) copyFileSync(join(here,'src',file),join(output,'assets',file));
 if(base) {
   const urls = [...pages].filter(([,page])=>!page.noindex && !page.canonical).map(([route])=>'<url><loc>'+escape(new URL(route,base).href)+'</loc></url>');
   write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.join('\n')+'\n</urlset>\n');

@@ -761,5 +761,315 @@
       "game-localiser",
       "localisation language lead"
     ]
+  },
+  "concert-promoter": {
+    "name": "Concert Promoter",
+    "department": "sales",
+    "summary": "Works with artist representatives and venues to finance, market and present live shows.",
+    "day": [
+      "Evaluate a date and venue, and work with the team on costs and expected demand.",
+      "Review sales and marketing plans before the show goes on sale."
+    ],
+    "skills": [
+      "Budgeting",
+      "Negotiation",
+      "Interpreting demand"
+    ],
+    "subjects": [
+      "Live events business",
+      "Marketing",
+      "Finance"
+    ],
+    "preparation": "Model a fictional show budget and see how venue size and ticket sales change the outcome.",
+    "examples": {
+      "media": "Evaluate a date and venue, and work with the team on costs and expected demand."
+    },
+    "sources": [
+      "concert-economics"
+    ],
+    "paths": [],
+    "workday": [
+      "Talk to booking agents, venue staff, production, finance and marketing.",
+      "Budget exposure, ticket demand and commitments to venues and suppliers.",
+      "A promotions lead or commercial team reviews the proposal and its assumptions.",
+      "Hand over an agreed show plan with dates, responsibilities and budget assumptions."
+    ],
+    "progression": [
+      "promotions assistant",
+      "concert-promoter",
+      "tour promotions lead"
+    ]
+  },
+  "ticketing-operations-coordinator": {
+    "name": "Ticketing Operations Coordinator",
+    "department": "operations",
+    "summary": "Helps turn an approved seating plan into a sale, then supports ticket and access operations.",
+    "day": [
+      "Check how the seating plan translates into sellable inventory.",
+      "Coordinate sale information and share an update when the box office needs to review an issue."
+    ],
+    "skills": [
+      "Handling inventory data",
+      "Coordinating updates",
+      "Checking seat maps"
+    ],
+    "subjects": [
+      "Operations",
+      "Data handling",
+      "Customer service"
+    ],
+    "preparation": "Make a sample seating inventory with hold, sale and accessibility categories, and explain how you would check for inconsistencies.",
+    "examples": {
+      "media": "Check how the seating plan translates into sellable inventory."
+    },
+    "sources": [
+      "eras-ticketmaster",
+      "concert-economics"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with box office staff, venue operations, promoter teams and ticketing support.",
+      "Seat inventory, sale dates, accessibility enquiries and open issues.",
+      "A ticketing or box office lead reviews changes affecting the sale.",
+      "Hand over an accurate inventory update and a record of unresolved issues."
+    ],
+    "progression": [
+      "box office assistant",
+      "ticketing-operations-coordinator",
+      "ticketing operations lead"
+    ]
+  },
+  "tour-production-manager": {
+    "name": "Tour Production Manager",
+    "department": "media",
+    "summary": "Turns a show design into a schedule, crew plan and equipment plan that can travel between venues.",
+    "day": [
+      "Compare the production schedule with venue access and setup windows.",
+      "Work with technical leads to resolve conflicts affecting sound, lighting, video or staging."
+    ],
+    "skills": [
+      "Scheduling",
+      "Cross-team planning",
+      "Technical communication"
+    ],
+    "subjects": [
+      "Event production",
+      "Project coordination",
+      "Technical theatre"
+    ],
+    "preparation": "Draft a one-page load-in schedule for a fictional live show and identify what stops if a delivery runs late.",
+    "examples": {
+      "media": "Compare the production schedule with venue access and setup windows."
+    },
+    "sources": [
+      "eras-crew",
+      "eras-doc"
+    ],
+    "paths": [],
+    "workday": [
+      "Coordinate with a production coordinator, venue teams, stage management, logistics and technical department heads.",
+      "Setup windows, crew calls, equipment dependencies and likely delays.",
+      "Tour leadership and technical leads review decisions around scope, time and resources.",
+      "Publish the production schedule and a clear list of work needing a handoff."
+    ],
+    "progression": [
+      "production-coordinator",
+      "tour-production-manager",
+      "tour production director"
+    ]
+  },
+  "stage-manager": {
+    "name": "Stage Manager",
+    "department": "media",
+    "summary": "Keeps the show running to a cue plan and coordinates communication between backstage teams.",
+    "day": [
+      "Walk through cues with the teams responsible for each change.",
+      "Confirm which parts are ready before the production moves to its next cue."
+    ],
+    "skills": [
+      "Cue coordination",
+      "Calm communication",
+      "Running-order management"
+    ],
+    "subjects": [
+      "Theatre production",
+      "Live event operations",
+      "Communication"
+    ],
+    "preparation": "Make a mock cue sheet for a short school performance and rehearse the timing with a friend.",
+    "examples": {
+      "media": "Walk through cues with the teams responsible for each change."
+    },
+    "sources": [
+      "eras-crew",
+      "eras-doc"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with performers, wardrobe, lighting, audio and production staff.",
+      "Cue timings, performer readiness and changes to the running order.",
+      "The production lead reviews rehearsal notes and decisions that change the show.",
+      "Keep a dependable cue record and flag the changes other departments need to know."
+    ],
+    "progression": [
+      "assistant stage manager",
+      "stage-manager",
+      "show caller or production stage manager"
+    ]
+  },
+  "live-sound-engineer": {
+    "name": "Live Sound Engineer",
+    "department": "media",
+    "summary": "Balances audio for a live audience or performers and helps diagnose problems during checks and performances.",
+    "day": [
+      "Check inputs with the crew before doors open.",
+      "Listen to how the mix changes across a performance and coordinate any necessary correction with other audio staff."
+    ],
+    "skills": [
+      "Critical listening",
+      "Audio routing",
+      "Live troubleshooting"
+    ],
+    "subjects": [
+      "Acoustics",
+      "Audio production",
+      "Signal flow basics"
+    ],
+    "preparation": "Mix a small live or recorded ensemble and explain what changes made the main voices easier to hear.",
+    "examples": {
+      "media": "Check inputs with the crew before doors open."
+    },
+    "sources": [
+      "eras-crew",
+      "eras-doc"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with musicians, stage staff, monitor engineers and production managers.",
+      "Input levels, sound checks and issues that could affect the audience or performers.",
+      "An audio lead reviews setup and issues that need a change to the production plan.",
+      "Deliver a workable mix and hand over notes about problems to check at the next venue."
+    ],
+    "progression": [
+      "audio crew assistant",
+      "live-sound-engineer",
+      "tour audio lead"
+    ]
+  },
+  "tour-wardrobe-technician": {
+    "name": "Tour Wardrobe Technician",
+    "department": "media",
+    "summary": "Prepares, maintains and tracks costumes used through a touring performance.",
+    "day": [
+      "Check costumes against the running order and prepare them backstage.",
+      "Record repairs, changes and pieces that need attention before the next show."
+    ],
+    "skills": [
+      "Costume maintenance",
+      "Tracking inventory",
+      "Organising quick changes"
+    ],
+    "subjects": [
+      "Garment construction",
+      "Costume production",
+      "Live performance workflows"
+    ],
+    "preparation": "Make a costume change plan for a short performance and track how much time each reset would need.",
+    "examples": {
+      "media": "Check costumes against the running order and prepare them backstage."
+    },
+    "sources": [
+      "eras-crew",
+      "eras-doc"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with performers, dressers, costume supervisors and stage management.",
+      "Costume locations, repair needs and the time available between changes.",
+      "A wardrobe supervisor reviews readiness and adjustments.",
+      "Hand over labelled costumes and a repair or reset list."
+    ],
+    "progression": [
+      "wardrobe assistant",
+      "tour-wardrobe-technician",
+      "tour wardrobe supervisor"
+    ]
+  },
+  "tour-merchandise-manager": {
+    "name": "Tour Merchandise Manager",
+    "department": "sales",
+    "summary": "Plans stock, staffing and sales reporting for merchandise sold around a tour.",
+    "day": [
+      "Compare expected demand with stock and the selling locations at the venue.",
+      "Reconcile what sold against stock remaining and prepare for the next stop."
+    ],
+    "skills": [
+      "Stock planning",
+      "Sales reconciliation",
+      "Coordinating venue handoffs"
+    ],
+    "subjects": [
+      "Retail operations",
+      "Inventory management",
+      "Merchandise costing"
+    ],
+    "preparation": "Set up a mock merch stock sheet and explain what you would reorder after two contrasting shows.",
+    "examples": {
+      "media": "Compare expected demand with stock and the selling locations at the venue."
+    },
+    "sources": [
+      "eras-merch",
+      "eras-crew"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with the merchandise supplier, retail staff, venue teams and tour finance.",
+      "Units sold by item and size, outstanding transfers and inventory discrepancies.",
+      "A merchandise or finance lead reviews stock and sales reports.",
+      "Hand over reliable sales numbers and a stock plan for the next show."
+    ],
+    "progression": [
+      "merchandise seller",
+      "tour-merchandise-manager",
+      "tour merchandise director"
+    ]
+  },
+  "tour-accountant": {
+    "name": "Tour Accountant",
+    "department": "finance",
+    "summary": "Tracks tour costs and reconciles show and supplier records with finance and promoter teams.",
+    "day": [
+      "Compare ticketing and expense reports against the information needed for show settlement.",
+      "Investigate an unexplained difference before closing the file for that date."
+    ],
+    "skills": [
+      "Reconciliation",
+      "Reading contracts and reports",
+      "Budget tracking"
+    ],
+    "subjects": [
+      "Accounting",
+      "Event finance",
+      "Spreadsheet modelling"
+    ],
+    "preparation": "Use a fictional show to reconcile gross receipts, operating costs and the amounts owed under a simple contract.",
+    "examples": {
+      "media": "Compare ticketing and expense reports against the information needed for show settlement."
+    },
+    "sources": [
+      "concert-economics"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with promoter finance, suppliers, venue representatives and tour management.",
+      "Show receipts, invoices, costs, open questions and settlement dates.",
+      "Tour finance or artist management reviews the figures and any disputed items.",
+      "Deliver a reconciliation that distinguishes gross sales from costs and amounts owed."
+    ],
+    "progression": [
+      "finance assistant",
+      "tour-accountant",
+      "tour finance lead"
+    ]
   }
 }

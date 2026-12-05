@@ -39,5 +39,8 @@ export const departmentSectorFocus = project(sectors, 'studyFocus');
 
 const names = new Intl.Collator('en', { sensitivity: 'base' });
 export function sortedIds(type) {
-  return Object.keys(catalog[type]).sort((a, b) => names.compare(catalog[type][a].name, catalog[type][b].name));
+  return Object.keys(catalog[type]).sort((a, b) => {
+    const priority = type === 'worlds' ? Number(Boolean(worlds[b].feature))-Number(Boolean(worlds[a].feature)) : 0;
+    return priority || names.compare(catalog[type][a].name, catalog[type][b].name);
+  });
 }
