@@ -6,6 +6,56 @@ const base = new URL(document.querySelector('.brand').href);
 const categories = ['sectors','departments','roles','fields','worlds'];
 const labels = { sectors:'Sectors', departments:'Departments', roles:'Roles', fields:'Fields of study & work', worlds:'Worlds of work' };
 
+const chapterIndex = root.querySelector('.feature-nav');
+if (chapterIndex) setupChapterIndex(chapterIndex);
+
+function setupChapterIndex(nav) {
+  const details = nav.querySelector('details');
+  const summary = details.querySelector('summary');
+  const links = [...details.querySelectorAll('a')];
+  const chapters = links.map(link => document.getElementById(link.hash.slice(1)));
+  const position = nav.querySelector('.feature-index-position');
+  const formatNumber = number => String(number).padStart(2, '0');
+  let current = -1;
+  let frame;
+
+  function updatePosition() {
+    frame = undefined;
+    const readingLine = nav.getBoundingClientRect().bottom + 20;
+    const next = chapters.findLastIndex(chapter => chapter.getBoundingClientRect().top <= readingLine);
+    if (next === current) return;
+    links[current]?.removeAttribute('aria-current');
+    current = next;
+    position.hidden = current < 0;
+    if (current < 0) return;
+    links[current].setAttribute('aria-current', 'location');
+    position.textContent = formatNumber(current + 1) + ' / ' + formatNumber(chapters.length);
+  }
+
+  function queuePositionUpdate() {
+    frame ??= requestAnimationFrame(updatePosition);
+  }
+
+  details.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    details.open = false;
+    const heading = chapters[links.indexOf(link)].querySelector('h2');
+    requestAnimationFrame(() => heading.focus({preventScroll:true}));
+  });
+  document.addEventListener('click', event => {
+    if (details.open && !details.contains(event.target)) details.open = false;
+  });
+  details.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !details.open) return;
+    details.open = false;
+    summary.focus();
+  });
+  window.addEventListener('scroll', queuePositionUpdate, {passive:true});
+  window.addEventListener('resize', queuePositionUpdate);
+  queuePositionUpdate();
+}
+
 function forwardLegacyLink() {
   if (!location.hash.startsWith('#/')) return;
   const path = location.hash.slice(2);

@@ -175,11 +175,12 @@ function featurePage(id, world, roleChip) {
     + '<p class="feature-kicker">' + eyebrow + '</p><h1>' + headline + '</h1><p>' + world.summary + '</p>'
     + '<a class="feature-start" href="#' + chapters[0].id + '">' + (money ? "Start with the first deal" : "Start at the beginning") + ' ↓</a></div>' + photo + '</section>';
   const numbers = '<dl class="feature-metrics">' + metrics.map(({value,label}) => '<div><dt>' + label + '</dt><dd>' + value + '</dd></div>').join("") + '</dl>';
-  const chaptersNav = '<nav class="feature-nav" aria-label="Chapters">' + chapters.map(chapter => '<a href="#' + chapter.id + '"><span>'
-    + chapter.number + '</span> ' + chapter.title + '</a>').join("") + '</nav>';
+  const chaptersNav = '<nav class="feature-nav" aria-label="Chapters"><details class="feature-index"><summary>Chapters</summary><ol>'
+    + chapters.map(chapter => '<li><a href="#' + chapter.id + '"><span>' + chapter.number + '</span> ' + chapter.title + '</a></li>').join("")
+    + '</ol></details><span class="feature-index-position" aria-hidden="true" hidden></span></nav>';
   const story = chapters.map(({id,number,title,question,paragraphs,roles,fact,sources}) =>
     '<section class="feature-chapter" id="' + id + '"><div class="chapter-intro"><span aria-hidden="true" class="chapter-number">' + number
-    + '</span><h2>' + title + '</h2><p>' + question + '</p></div><div class="chapter-body">'
+    + '</span><h2 tabindex="-1">' + title + '</h2><p>' + question + '</p></div><div class="chapter-body">'
     + paragraphs.map(text=>'<p>' + text + '</p>').join("")
     + '<aside class="chapter-fact"><strong>' + fact.label + '</strong><p>' + fact.text + '</p></aside>'
     + '<div class="chapter-roles"><h3>Meet the people behind it</h3><div class="chips">' + roles.map(roleChip).join("") + '</div></div>'
