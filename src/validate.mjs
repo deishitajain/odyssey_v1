@@ -76,7 +76,10 @@ export function validateCatalog() {
     }
     if (world.feature) {
       const {image,chapters,metrics,money} = world.feature;
-      check(/^[-a-z0-9]+\.jpg$/.test(image?.file ?? '') && image.alt && image.credit && image.source && image.license,id+': incomplete image attribution');
+      check(/^[-a-z0-9]+\.jpg$/.test(image?.file ?? '') && image.alt && image.credit,id+': incomplete image attribution');
+      if (image?.source || image?.license || image?.licenseLabel) {
+        check(image.source && image.license && image.licenseLabel,id+': incomplete external image attribution');
+      }
       check(metrics?.length && chapters?.length,id+': incomplete world feature');
       check(!world.feature.tone || ['boardroom','gallery'].includes(world.feature.tone),id+': unknown visual theme');
       const anchors = new Set();

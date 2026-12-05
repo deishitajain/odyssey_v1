@@ -717,12 +717,11 @@
       "headline": "The day before a board meeting",
       "tone": "boardroom",
       "image": {
-        "file": "world-boardroom.jpg",
-        "alt": "An empty boardroom with a long meeting table and whiteboards",
-        "credit": "Board room photo by hunterdt via Wikimedia Commons.",
-        "source": "https://commons.wikimedia.org/wiki/File:Board_room.jpg",
-        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "licenseLabel": "CC BY-SA 3.0"
+        "file": "world-boardroom-cover.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "Colleagues reviewing a board pack at a long table overlooking the city at dusk",
+        "credit": "AI-generated illustration for Odyssey"
       },
       "context": "This is an illustrative board cycle. The board’s authority, procedures and supporting roles depend on the organisation and jurisdiction.",
       "metrics": [
@@ -945,14 +944,11 @@
       "headline": "Before the gallery opens",
       "tone": "gallery",
       "image": {
-        "file": "world-gallery.jpg",
-        "width": 768,
-        "height": 1024,
-        "alt": "An interior museum gallery used to illustrate exhibition work",
-        "credit": "Museum room photo by Candicecousi via Wikimedia Commons.",
-        "source": "https://commons.wikimedia.org/wiki/File:Museum_room.jpg",
-        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "licenseLabel": "CC0 1.0"
+        "file": "world-gallery-cover.jpg",
+        "width": 1200,
+        "height": 800,
+        "alt": "Two art handlers positioning a painting in a softly lit gallery beside its open transit crate",
+        "credit": "AI-generated illustration for Odyssey"
       },
       "context": "This is an illustrative museum loan. The lender’s conditions, artwork and venue determine how teams plan the work.",
       "metrics": [

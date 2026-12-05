@@ -165,10 +165,12 @@ function feedbackPrompt(id) {
 
 function featurePage(id, world, roleChip) {
   const {eyebrow,headline,image,metrics,context,chapters,money,tone} = world.feature;
+  const credit = image.source
+    ? '<a href="' + image.source + '">' + image.credit + '</a> <a href="' + image.license + '">' + image.licenseLabel + '</a> · Cropped for layout'
+    : image.credit;
   const photo = '<figure class="feature-photo"><img src="../../assets/' + image.file + '" width="' + (image.width ?? 960)
     + '" height="' + (image.height ?? 720) + '" alt="' + image.alt
-    + '" fetchpriority="high"><figcaption><a href="' + image.source + '">' + image.credit + '</a> <a href="' + image.license + '">'
-    + image.licenseLabel + '</a> · Cropped for layout</figcaption></figure>';
+    + '" fetchpriority="high"><figcaption>' + credit + '</figcaption></figure>';
   const hero = '<section class="feature-hero"><div class="feature-intro"><a class="feature-back" href="#/worlds">← Worlds of work</a>'
     + '<p class="feature-kicker">' + eyebrow + '</p><h1>' + headline + '</h1><p>' + world.summary + '</p>'
     + '<a class="feature-start" href="#' + chapters[0].id + '">' + (money ? "Start with the first deal" : "Start at the beginning") + ' ↓</a></div>' + photo + '</section>';
