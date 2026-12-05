@@ -62,6 +62,14 @@ export function validateCatalog() {
       check(own(roles,role),id+': unknown role '+role);
       check(title && detail,id+': incomplete step for '+role);
     }
+    if (world.decision) {
+      const {title,prompt,options} = world.decision;
+      check(title && prompt && options?.length>=2,id+': incomplete decision');
+      for (const option of options ?? []) {
+        check(option.title && option.consequence,id+': incomplete decision option');
+        check(world.steps?.some(step=>step.role===option.role),id+': decision role must appear in the story');
+      }
+    }
   }
   for(const [id,branch] of Object.entries(orgBranches)){
     check(branch.length>=2,id+': incomplete branch');

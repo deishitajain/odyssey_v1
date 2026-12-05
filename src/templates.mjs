@@ -66,8 +66,9 @@ function chip(type, id, context) {
 }
 
 function home() {
-  return titlePage("Explore sectors", "See what people do, how teams work together, and where a job can take you.")
-    + '<div class="sector-home-grid">' + cards(sortedIds("sectors").map(id => card("sectors", id))) + '</div>';
+  return '<section class="hero home-hero"><div class="hero-copy"><span class="kicker">The career encyclopedia</span><h1>Explore the world of work.</h1><p>See what people do, how teams work together, and where a job can take you.</p><a class="hero-scroll" href="#home-sectors">Explore sectors <span aria-hidden="true">↓</span></a></div><div class="art" aria-hidden="true"><div class="orbit"></div><div class="orbit"></div><div class="orbit"></div><div class="orb"></div><span class="star">✦</span><span class="star">✧</span></div></section>'
+    + '<section class="sector-home-grid" id="home-sectors" tabindex="-1" aria-labelledby="home-sectors-heading"><h2 id="home-sectors-heading">Explore sectors</h2>'
+    + cards(sortedIds("sectors").map(id => card("sectors", id))) + '</section>';
 }
 
 function searchControls(label) {
@@ -124,14 +125,20 @@ function searchPage() {
 
 function worldPage(id) {
   const world = worlds[id];
+  const roleChip = role => chip("roles",role,world.sectors.find(sector => Object.hasOwn(roles[role].examples,sector)));
   const links = world.steps.map(({role,title,detail}) => {
-    const context = world.sectors.find(sector => Object.hasOwn(roles[role].examples,sector));
-    return '<li><h3>' + title + '</h3><p>' + detail + '</p><div class="chips">' + chip("roles",role,context) + '</div></li>';
+    return '<li><h3>' + title + '</h3><p>' + detail + '</p><div class="chips">' + roleChip(role) + '</div></li>';
   }).join("");
+  const decision = world.decision ? section(world.decision.title,
+    '<p class="world-decision-prompt">' + world.decision.prompt + '</p>'
+      + '<div class="detail-list world-decisions">' + world.decision.options.map(({title,consequence,role}) =>
+        reveal(title,'<p>' + consequence + '</p><div class="chips">' + roleChip(role) + '</div>')
+      ).join("") + '</div>') : "";
   return titlePage(world.name,world.summary,"worlds")
     + '<div class="chips">' + world.sectors.map(sector => chip("sectors",sector)).join("") + '</div>'
     + section("The situation",'<div class="box example"><p>' + world.situation + '</p></div>')
     + section("How the work moves",'<ol class="path world-path">' + links + '</ol>')
+    + decision
     + '<div class="source-note evidence">' + reveal("Sources and further reading",
       '<p class="fine">The scenario is illustrative. The references describe the work and roles behind it.</p>' + sourceLinks(world.sources)) + '</div>';
 }

@@ -1,28 +1,44 @@
 {
   "film-preservation": {
     "name": "Film Preservation",
-    "summary": "Follow a film reel through cataloguing, preservation and digital restoration.",
-    "situation": "An old film arrives at an archive in Pune. Before anyone can screen it, the team needs to identify the version, check the material and decide how to capture and preserve it.",
+    "summary": "Two copies of one film turn up before a screening. Follow the team’s decision about what the audience gets to see and hear.",
+    "situation": "A screening in Pune is tomorrow. The archive’s clearest copy of the film has a missing stretch of audio. The sound survives in a second copy, but the two versions might have been edited differently. The programme can still change.",
     "sectors": [
       "media"
     ],
     "steps": [
       {
         "role": "film-archivist",
-        "title": "Identify the reel",
-        "detail": "Record its history and condition, and flag what the preservation team needs to inspect."
+        "title": "The archivist checks which versions they have",
+        "detail": "The labels give the same title, but the recorded running times differ. The archivist passes the team both catalogue records and flags that the copies may contain different edits."
       },
       {
         "role": "film-restoration-technician",
-        "title": "Capture and check the material",
-        "detail": "Prepare a digital version and document damage or missing material so colleagues know what can be recovered."
+        "title": "The restoration technician checks what survives",
+        "detail": "The technician identifies exactly where the first copy goes silent and passes both digital versions and the condition notes to the editor. The second copy’s sound is usable, but its timing is still in question."
       },
       {
         "role": "film-editor",
-        "title": "Review picture and sound",
-        "detail": "Compare the result against the intended sequence and raise inconsistencies for the restoration team."
+        "title": "The editor spots a different cut",
+        "detail": "The picture and sound line up at first. Then a cut happens earlier in one copy, and the sound stops matching what’s on screen. The editor flags the mismatch and explains the choice to the archive team."
       }
     ],
+    "decision": {
+      "title": "What would you screen?",
+      "prompt": "The programme team needs a decision. Open either option to see what it changes for the people working on the film.",
+      "options": [
+        {
+          "title": "Keep the screening and explain the missing sound",
+          "consequence": "The team can show the best verified copy on time. The archivist drafts a programme note about what is missing. The editor checks the screening file as it stands and gives the audience a way to understand the gap.",
+          "role": "film-archivist"
+        },
+        {
+          "title": "Change the programme and investigate the second copy",
+          "consequence": "The programme team needs another film for tomorrow. The restoration technician and editor gain time to compare the two cuts and look for further evidence. The archive can revisit the screening when it knows which picture and sound belong together.",
+          "role": "film-restoration-technician"
+        }
+      ]
+    },
     "sources": [
       "film-archive"
     ]
