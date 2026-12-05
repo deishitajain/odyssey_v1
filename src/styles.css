@@ -38,3 +38,32 @@ main{min-height:70vh;padding:38px 0 70px} .hero{position:relative;isolation:isol
 .feature-receipts{margin-top:32px}.feature-receipts h2{margin-bottom:16px}.receipt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.receipt{display:flex;flex-direction:column;gap:7px;background:var(--tour-deep);color:var(--tour-text);border-radius:7px;padding:18px}.receipt strong{font:1.75rem var(--serif);color:var(--tour-highlight)}.receipt p,.receipt a{color:var(--tour-soft)}.receipt a{font-size:.8rem;margin-top:auto;text-underline-offset:3px}.feature-footer{display:grid;gap:16px;justify-items:start;margin-top:24px}.feature-footer summary{cursor:pointer}
 @media(max-width:690px){.feature-hero,.feature-chapter{grid-template-columns:1fr}.feature-photo img{height:auto;min-height:0;aspect-ratio:16/10}.feature-metrics>div{padding:9px}.feature-metrics dt{font-size:.75rem}.feature-chapter{gap:12px}}
 @media(max-width:420px){.receipt-grid{grid-template-columns:1fr}}
+
+.home-featured-worlds{margin-top:24px;scroll-margin-top:18px}
+.home-featured-worlds h2{margin-bottom:12px}
+.home-world-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.home-world-card{display:grid;grid-template-rows:auto 1fr;background:var(--white);border:1px solid var(--line);border-radius:8px;overflow:hidden;text-decoration:none}
+.home-world-card:hover h3{text-decoration:underline;text-underline-offset:3px}
+.home-world-card img{display:block;width:100%;height:auto;aspect-ratio:2.3;object-fit:cover}
+.home-world-card div{padding:12px 14px}
+.home-world-card h3{font:1.28rem/1.15 var(--serif)}
+.home-world-card p{margin-top:5px;color:var(--muted);font-size:.85rem;line-height:1.4}
+.world-feature--boardroom{--tour-deep:#182a40;--tour-text:#f4f7ff;--tour-soft:#d3deee;--tour-highlight:#aed9f1}
+.world-feature--gallery{--tour-deep:#3b2821;--tour-text:#fff7ea;--tour-soft:#eee0d1;--tour-highlight:#f6ce8b}
+.world-feature--boardroom .feature-photo figcaption{background:#253a51}
+.world-feature--gallery .feature-photo figcaption{background:#4b352b}
+.world-feature--gallery .feature-photo img{flex:1;height:0;object-position:center 55%}
+.world-feature--boardroom .feature-intro h1,.world-feature--gallery .feature-intro h1{font-size:clamp(2.55rem,5vw,4.75rem);max-width:13ch}
+.world-read-marker{display:block;height:2px}
+.role-worlds{margin:10px 0 0}
+.role-worlds strong{margin-right:6px}
+.role-worlds a,.world-feedback a{text-underline-offset:3px}
+.world-feedback{margin:12px 0}
+.world-feedback span{font-size:.85em}
+@media(max-width:690px){.world-feature--gallery .feature-photo img{flex:initial;height:auto}}
+@media(max-width:640px){
+  .home-world-grid{grid-template-columns:1fr;gap:8px}
+  .home-world-card{grid-template-columns:minmax(92px,29%) minmax(0,1fr);grid-template-rows:auto}
+  .home-world-card img{height:100%;min-height:84px;aspect-ratio:auto}
+  .home-world-card div{padding:10px 12px}
+}

@@ -1,10 +1,11 @@
-import { catalog, roles, sectors, departments, fields, worlds, paths, orgBranches, sources } from './catalog.mjs';
+import { catalog, roles, sectors, departments, fields, worlds, featuredWorldIds, paths, orgBranches, sources } from './catalog.mjs';
 
 const own = (object,key) => Object.hasOwn(object,key);
 
 export function validateCatalog() {
   const issues = [];
   const check = (condition,message) => { if (!condition) issues.push(message); };
+  for (const id of featuredWorldIds) check(worlds[id]?.feature,'Missing homepage feature '+id);
   for(const [category,records] of Object.entries(catalog)) {
     for(const [id,record] of Object.entries(records)){
       check(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id),category+'/'+id+': invalid URL id');
@@ -76,7 +77,8 @@ export function validateCatalog() {
     if (world.feature) {
       const {image,chapters,metrics,money} = world.feature;
       check(/^[-a-z0-9]+\.jpg$/.test(image?.file ?? '') && image.alt && image.credit && image.source && image.license,id+': incomplete image attribution');
-      check(metrics?.length && money?.length && chapters?.length,id+': incomplete world feature');
+      check(metrics?.length && chapters?.length,id+': incomplete world feature');
+      check(!world.feature.tone || ['boardroom','gallery'].includes(world.feature.tone),id+': unknown visual theme');
       const anchors = new Set();
       for (const chapter of chapters ?? []) {
         check(/^[a-z-]+$/.test(chapter.id) && !anchors.has(chapter.id),id+': invalid chapter ID '+chapter.id);

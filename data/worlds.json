@@ -673,5 +673,472 @@
         }
       ]
     }
+  },
+  "board-meeting": {
+    "name": "The Day Before a Board Meeting",
+    "summary": "A proposal is on tomorrow’s agenda. Then the numbers change. Follow the people who get a decision ready for the board.",
+    "situation": "A fictional company is preparing a decision about expanding into a new market.",
+    "sectors": [
+      "finance"
+    ],
+    "steps": [
+      {
+        "role": "company-secretary",
+        "title": "Explore this role",
+        "detail": "See what the work looks like day to day."
+      },
+      {
+        "role": "chief-executive",
+        "title": "Explore this role",
+        "detail": "See what the work looks like day to day."
+      },
+      {
+        "role": "executive-assistant",
+        "title": "Explore this role",
+        "detail": "See what the work looks like day to day."
+      },
+      {
+        "role": "chief-of-staff",
+        "title": "Explore this role",
+        "detail": "See what the work looks like day to day."
+      },
+      {
+        "role": "cfo",
+        "title": "Explore this role",
+        "detail": "See what the work looks like day to day."
+      }
+    ],
+    "sources": [
+      "board-governance",
+      "board-wates"
+    ],
+    "feature": {
+      "eyebrow": "An executive office under pressure",
+      "headline": "The day before a board meeting",
+      "tone": "boardroom",
+      "image": {
+        "file": "world-boardroom.jpg",
+        "alt": "An empty boardroom with a long meeting table and whiteboards",
+        "credit": "Board room photo by hunterdt via Wikimedia Commons.",
+        "source": "https://commons.wikimedia.org/wiki/File:Board_room.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "licenseLabel": "CC BY-SA 3.0"
+      },
+      "context": "This is an illustrative board cycle. The board’s authority, procedures and supporting roles depend on the organisation and jurisdiction.",
+      "metrics": [
+        {
+          "value": "24 hours",
+          "label": "until the meeting"
+        },
+        {
+          "value": "1 proposal",
+          "label": "needs a decision"
+        },
+        {
+          "value": "7 chapters",
+          "label": "from brief to follow-up"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "agenda",
+          "number": "01",
+          "title": "Get a decision onto the agenda",
+          "question": "What will the board actually be asked to decide?",
+          "paragraphs": [
+            "A leadership team wants to open in a new market. The CEO can explain why, but the agenda still needs a precise decision. Is the board being asked to approve the whole expansion, release money for a pilot, or discuss the idea?",
+            "The company secretary and executive team agree what paper the board needs and whose authority is involved. The executive assistant protects time for the people who must prepare it."
+          ],
+          "roles": [
+            "company-secretary",
+            "chief-executive",
+            "executive-assistant"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "A proposed expansion becomes a decision item with an owner and a deadline."
+          },
+          "sources": [
+            "board-governance",
+            "board-wates"
+          ]
+        },
+        {
+          "id": "papers",
+          "number": "02",
+          "title": "Build the board pack",
+          "question": "What would a director need to read before walking into the room?",
+          "paragraphs": [
+            "The chief of staff pulls together the rationale, alternatives and unresolved decisions. Finance checks which costs are committed and what changes if expected demand is lower than planned.",
+            "A director reading the pack needs to see the proposal, what it depends on and what management asks them to approve. The company secretary coordinates the version that goes to directors."
+          ],
+          "roles": [
+            "chief-of-staff",
+            "cfo",
+            "company-secretary"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "Finance gives the executive team the numbers and assumptions. The pack carries them to directors."
+          },
+          "sources": [
+            "board-governance",
+            "board-wates"
+          ]
+        },
+        {
+          "id": "change",
+          "number": "03",
+          "title": "Deal with a late change",
+          "question": "A cost estimate rises just before the briefing. What moves?",
+          "paragraphs": [
+            "Operations sends a higher cost estimate. The CFO checks whether it changes just one line or the economics of the proposal. The chief of staff asks which earlier conclusions still hold.",
+            "The executive assistant rearranges the CEO’s briefing slots so the right people can talk in time. The company secretary works out how the revised information can reach directors clearly."
+          ],
+          "roles": [
+            "cfo",
+            "chief-of-staff",
+            "executive-assistant",
+            "company-secretary"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "A late estimate becomes a documented change directors can understand."
+          },
+          "sources": [
+            "board-governance",
+            "board-wates"
+          ]
+        },
+        {
+          "id": "brief",
+          "number": "04",
+          "title": "Get the CEO ready",
+          "question": "What does someone need in the last half-hour?",
+          "paragraphs": [
+            "The CEO needs to know where the team agrees, what the new estimate changes and which decisions can still be made. The chief of staff uses the briefing to make uncertainty visible.",
+            "Finance prepares answers to likely questions. The executive assistant confirms whether the right people will be available. The handoff ends with a clear recommendation and an owner for each open point."
+          ],
+          "roles": [
+            "chief-executive",
+            "chief-of-staff",
+            "cfo",
+            "executive-assistant"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "The CEO leaves the briefing with a recommendation, alternatives and unresolved questions."
+          },
+          "sources": [
+            "board-governance",
+            "board-wates"
+          ]
+        },
+        {
+          "id": "meeting",
+          "number": "05",
+          "title": "Work through the decision",
+          "question": "What happens when directors disagree?",
+          "paragraphs": [
+            "The chair leads the discussion. Directors may ask how the company would learn whether demand is real or what happens if costs rise again. Management explains the evidence and alternatives.",
+            "In this example, the board chooses a smaller pilot and asks to revisit the expansion after it sees results. The decision changes what Finance can release and what the operating team can begin."
+          ],
+          "roles": [
+            "chief-executive",
+            "cfo",
+            "company-secretary"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "A proposed expansion becomes a smaller authorised pilot with conditions."
+          },
+          "sources": [
+            "board-governance",
+            "board-wates"
+          ]
+        },
+        {
+          "id": "record",
+          "number": "06",
+          "title": "Record what was decided",
+          "question": "How does the organisation remember the same decision?",
+          "paragraphs": [
+            "The company secretary records the decision and its conditions. The team distinguishes what it can start now from what needs further approval. Exact wording matters because teams will rely on it later.",
+            "The chief of staff turns the decision into named responsibilities and dates for follow-up. Finance checks that the pilot and any later commitments are treated separately."
+          ],
+          "roles": [
+            "company-secretary",
+            "chief-of-staff",
+            "cfo"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "The official record gives implementation teams a shared version of the decision."
+          },
+          "sources": [
+            "board-governance",
+            "board-wates"
+          ]
+        },
+        {
+          "id": "after",
+          "number": "07",
+          "title": "Keep the decision moving",
+          "question": "What does the executive office do after everyone leaves?",
+          "paragraphs": [
+            "The operating team gets a pilot brief. Finance tracks the cost and the questions directors want answered next time. The executive assistant schedules the review that brings the relevant people back together.",
+            "At the next check-in, the chief of staff can trace progress to the decision rather than asking everyone to reconstruct what they heard in the room."
+          ],
+          "roles": [
+            "chief-of-staff",
+            "executive-assistant",
+            "cfo"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "The board decision becomes a pilot, a review date and evidence for the next decision."
+          },
+          "sources": [
+            "board-governance",
+            "board-wates"
+          ]
+        }
+      ]
+    }
+  },
+  "artwork-exhibition": {
+    "name": "An Artwork Arrives Before an Exhibition",
+    "summary": "Follow a borrowed artwork from a lender’s collection to the gallery wall, through the opening and safely home again.",
+    "situation": "An exhibition opens in ten days. One of its key artworks is arriving on loan.",
+    "sectors": [
+      "media"
+    ],
+    "steps": [
+      {
+        "role": "exhibition-curator",
+        "title": "Explore this role",
+        "detail": "See what the work looks like day to day."
+      },
+      {
+        "role": "exhibition-registrar",
+        "title": "Explore this role",
+        "detail": "See what the work looks like day to day."
+      },
+      {
+        "role": "art-conservator",
+        "title": "Explore this role",
+        "detail": "See what the work looks like day to day."
+      },
+      {
+        "role": "art-handler",
+        "title": "Explore this role",
+        "detail": "See what the work looks like day to day."
+      }
+    ],
+    "sources": [
+      "smithsonian-registration",
+      "smithsonian-loan",
+      "getty-paper"
+    ],
+    "feature": {
+      "eyebrow": "From loan request to return",
+      "headline": "Before the gallery opens",
+      "tone": "gallery",
+      "image": {
+        "file": "world-gallery.jpg",
+        "width": 768,
+        "height": 1024,
+        "alt": "An interior museum gallery used to illustrate exhibition work",
+        "credit": "Museum room photo by Candicecousi via Wikimedia Commons.",
+        "source": "https://commons.wikimedia.org/wiki/File:Museum_room.jpg",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "licenseLabel": "CC0 1.0"
+      },
+      "context": "This is an illustrative museum loan. The lender’s conditions, artwork and venue determine how teams plan the work.",
+      "metrics": [
+        {
+          "value": "1 artwork",
+          "label": "on loan"
+        },
+        {
+          "value": "4 roles",
+          "label": "to follow"
+        },
+        {
+          "value": "7 chapters",
+          "label": "from request to return"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "concept",
+          "number": "01",
+          "title": "Decide what belongs in the exhibition",
+          "question": "Why does the curator want this particular work?",
+          "paragraphs": [
+            "The curator wants visitors to see how two artists approached the same subject. One artwork would make the comparison legible, and it belongs to another collection.",
+            "The curator explains the plan. The registrar turns that request into a list of things both organisations need to agree on, including timing, responsibility and how the work will be displayed."
+          ],
+          "roles": [
+            "exhibition-curator",
+            "exhibition-registrar"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "A curatorial idea becomes a loan request the lender can evaluate."
+          },
+          "sources": [
+            "smithsonian-registration",
+            "smithsonian-loan",
+            "getty-paper"
+          ]
+        },
+        {
+          "id": "loan",
+          "number": "02",
+          "title": "Agree the loan",
+          "question": "What has to be settled before the artwork can move?",
+          "paragraphs": [
+            "The registrar coordinates the agreement and schedules. The lender may set conditions for transport, security and display. The exhibition team checks whether the venue can meet them.",
+            "The conservator reviews the conditions that matter for the object. If the gallery cannot meet a condition, the team may change the display plan or follow up with the lender before making a promise."
+          ],
+          "roles": [
+            "exhibition-registrar",
+            "art-conservator",
+            "exhibition-curator"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "Loan terms become a transport and display plan the whole team can work from."
+          },
+          "sources": [
+            "smithsonian-registration",
+            "smithsonian-loan",
+            "getty-paper"
+          ]
+        },
+        {
+          "id": "prepare",
+          "number": "03",
+          "title": "Prepare the gallery before delivery",
+          "question": "How does the room get ready for something that isn’t there yet?",
+          "paragraphs": [
+            "The installation team works from the exhibition layout and the approved requirements. The handler checks where the team will receive the work, where it will wait and what has to be ready for installation.",
+            "The registrar tracks when the gallery, the transport team and the right people will be available. The curator checks that the layout still tells the story the exhibition was designed to tell."
+          ],
+          "roles": [
+            "art-handler",
+            "exhibition-registrar",
+            "exhibition-curator"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "A display plan becomes a prepared room and a coordinated receiving window."
+          },
+          "sources": [
+            "smithsonian-registration",
+            "smithsonian-loan",
+            "getty-paper"
+          ]
+        },
+        {
+          "id": "arrival",
+          "number": "04",
+          "title": "Receive it and check its condition",
+          "question": "What happens when the crate gets to the museum?",
+          "paragraphs": [
+            "The handler receives the work as part of the installation team. The registrar checks the delivery against the loan records. The conservator compares the work’s condition with the record supplied earlier.",
+            "In this example, an observation needs clarification before installation. The conservator documents what they see, and the registrar follows up with the lender. Other parts of the exhibition can continue while the question is addressed."
+          ],
+          "roles": [
+            "art-handler",
+            "exhibition-registrar",
+            "art-conservator"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "The condition check tells the installation team what can proceed and what needs review."
+          },
+          "sources": [
+            "smithsonian-registration",
+            "smithsonian-loan",
+            "getty-paper"
+          ]
+        },
+        {
+          "id": "hang",
+          "number": "05",
+          "title": "Install and interpret the work",
+          "question": "Who decides what visitors will actually see?",
+          "paragraphs": [
+            "Once the outstanding question is cleared, the handler installs the work with the team. The conservator can review concerns about the proposed conditions, and the registrar checks the relevant terms are being met.",
+            "The curator finalises the label and checks how the work reads alongside its neighbours. The artwork is now part of an exhibition people can move through and understand."
+          ],
+          "roles": [
+            "art-handler",
+            "art-conservator",
+            "exhibition-curator",
+            "exhibition-registrar"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "Installation and approved interpretation come together in the public gallery."
+          },
+          "sources": [
+            "smithsonian-registration",
+            "smithsonian-loan",
+            "getty-paper"
+          ]
+        },
+        {
+          "id": "open",
+          "number": "06",
+          "title": "Keep the exhibition running",
+          "question": "What work continues after the doors open?",
+          "paragraphs": [
+            "During the run, staff keep an eye on the gallery and raise concerns through the museum’s processes. The conservator may review changes or emerging risks, while the registrar stays aware of the loan obligations.",
+            "The curator can observe how visitors encounter the work. That experience can inform later labels or exhibitions, even if the artwork itself and its loan conditions stay in place."
+          ],
+          "roles": [
+            "art-conservator",
+            "exhibition-registrar",
+            "exhibition-curator"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "Public display creates observations the teams can use while caring for the object."
+          },
+          "sources": [
+            "smithsonian-registration",
+            "smithsonian-loan",
+            "getty-paper"
+          ]
+        },
+        {
+          "id": "return",
+          "number": "07",
+          "title": "Take it down and return it",
+          "question": "How does a museum close out the loan?",
+          "paragraphs": [
+            "The handler takes the work down with the installation team. The conservator and registrar use the condition records at return to document the object and any observations.",
+            "The registrar coordinates the outgoing movement and checks for confirmation from the lender. The exhibition closes to visitors before the loan work is finished."
+          ],
+          "roles": [
+            "art-handler",
+            "art-conservator",
+            "exhibition-registrar"
+          ],
+          "fact": {
+            "label": "The handoff",
+            "text": "The lender gets the artwork and records back, and the registrar can close the loan."
+          },
+          "sources": [
+            "smithsonian-registration",
+            "smithsonian-loan",
+            "getty-paper"
+          ]
+        }
+      ]
+    }
   }
 }

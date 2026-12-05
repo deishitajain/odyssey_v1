@@ -1,5 +1,5 @@
 
-import { catalog, labels, categoryOrder, sortedIds, roles, sectors, departments, fields, worlds,
+import { catalog, labels, categoryOrder, sortedIds, roles, sectors, departments, fields, worlds, featuredWorldIds,
   workdays, reviewerProfiles, progressionBranches, sectorBranches, sectorDepartments,
   departmentPreparation, departmentSectorFocus, paths, orgBranches, branchTitle, sources } from './catalog.mjs';
 
@@ -61,12 +61,19 @@ function list(items) {
   return '<ul>' + items.map(item => '<li>' + item + '</li>').join("") + '</ul>';
 }
 
-function chip(type, id, context) {
-  return '<a class="chip" href="#/' + type + '/' + id + (context ? '/' + context : '') + '">' + catalog[type][id].name + '</a>';
+function chip(type, id, context, trackRole = false) {
+  return '<a class="chip" href="#/' + type + '/' + id + (context ? '/' + context : '') + '"'
+    + (trackRole ? ' data-world-role="' + id + '"' : '') + '>' + catalog[type][id].name + '</a>';
 }
 
 function home() {
-  return '<section class="hero home-hero"><div class="hero-copy"><span class="kicker">The career encyclopedia</span><h1>Explore the world of work.</h1><p>See what people do, how teams work together, and where a job can take you.</p><a class="hero-scroll" href="#home-sectors">Explore sectors <span aria-hidden="true">↓</span></a></div><div class="art" aria-hidden="true"><div class="orbit"></div><div class="orbit"></div><div class="orbit"></div><div class="orb"></div><span class="star">✦</span><span class="star">✧</span></div></section>'
+  return '<section class="hero home-hero"><div class="hero-copy"><span class="kicker">The career encyclopedia</span><h1>Explore the world of work.</h1><p>See what people do, how teams work together, and where a job can take you.</p><a class="hero-scroll" href="#home-worlds-heading">Step inside a world <span aria-hidden="true">↓</span></a></div><div class="art" aria-hidden="true"><div class="orbit"></div><div class="orbit"></div><div class="orbit"></div><div class="orb"></div><span class="star">✦</span><span class="star">✧</span></div></section>'
+    + '<section class="home-featured-worlds" aria-labelledby="home-worlds-heading"><h2 id="home-worlds-heading">Step inside a world</h2>'
+    + '<div class="home-world-grid">' + featuredWorldIds.map(id => {
+      const {summary,feature} = worlds[id];
+      return '<a class="home-world-card" href="#/worlds/' + id + '"><img src="./assets/' + feature.image.file + '" alt="" width="960" height="540">'
+        + '<div><h3>' + feature.headline + '</h3><p>' + summary + '</p></div></a>';
+    }).join("") + '</div></section>'
     + '<section class="sector-home-grid" id="home-sectors" tabindex="-1" aria-labelledby="home-sectors-heading"><h2 id="home-sectors-heading">Explore sectors</h2>'
     + cards(sortedIds("sectors").map(id => card("sectors", id))) + '</section>';
 }
@@ -125,8 +132,8 @@ function searchPage() {
 
 function worldPage(id) {
   const world = worlds[id];
-  const roleChip = role => chip("roles",role,world.sectors.find(sector => Object.hasOwn(roles[role].examples,sector)));
-  if (world.feature) return featurePage(world, roleChip);
+  const roleChip = role => chip("roles",role,world.sectors.find(sector => Object.hasOwn(roles[role].examples,sector)), Boolean(world.feature));
+  if (world.feature) return featurePage(id, world, roleChip);
   const links = world.steps.map(({role,title,detail}) => {
     return '<li><h3>' + title + '</h3><p>' + detail + '</p><div class="chips">' + roleChip(role) + '</div></li>';
   }).join("");
@@ -148,19 +155,25 @@ function worldPage(id) {
     + section("The situation",situation)
     + work
     + '<div class="source-note evidence">' + reveal("Sources and further reading",
-      '<p class="fine">The scenario is illustrative. The references describe the work and roles behind it.</p>' + sourceLinks(world.sources)) + '</div>';
+      '<p class="fine">The scenario is illustrative. The references describe the work and roles behind it.</p>' + sourceLinks(world.sources)) + '</div>' + feedbackPrompt(id);
 }
 
-function featurePage(world, roleChip) {
-  const {eyebrow,headline,image,metrics,context,chapters,money} = world.feature;
-  const photo = '<figure class="feature-photo"><img src="../../assets/' + image.file + '" width="960" height="720" alt="' + image.alt
+function feedbackPrompt(id) {
+  return '<p class="world-feedback fine">Which world should we map next? <a href="https://github.com/deishitajain/odyssey_v1/issues/new?template=world-request.yml&amp;title='
+    + encodeURIComponent('World suggestion after '+worlds[id].name) + '">Tell us →</a> <span>(public GitHub form)</span></p>';
+}
+
+function featurePage(id, world, roleChip) {
+  const {eyebrow,headline,image,metrics,context,chapters,money,tone} = world.feature;
+  const photo = '<figure class="feature-photo"><img src="../../assets/' + image.file + '" width="' + (image.width ?? 960)
+    + '" height="' + (image.height ?? 720) + '" alt="' + image.alt
     + '" fetchpriority="high"><figcaption><a href="' + image.source + '">' + image.credit + '</a> <a href="' + image.license + '">'
     + image.licenseLabel + '</a> · Cropped for layout</figcaption></figure>';
   const hero = '<section class="feature-hero"><div class="feature-intro"><a class="feature-back" href="#/worlds">← Worlds of work</a>'
     + '<p class="feature-kicker">' + eyebrow + '</p><h1>' + headline + '</h1><p>' + world.summary + '</p>'
-    + '<a class="feature-start" href="#' + chapters[0].id + '">Start with the first deal ↓</a></div>' + photo + '</section>';
+    + '<a class="feature-start" href="#' + chapters[0].id + '">' + (money ? "Start with the first deal" : "Start at the beginning") + ' ↓</a></div>' + photo + '</section>';
   const numbers = '<dl class="feature-metrics">' + metrics.map(({value,label}) => '<div><dt>' + label + '</dt><dd>' + value + '</dd></div>').join("") + '</dl>';
-  const chaptersNav = '<nav class="feature-nav" aria-label="Tour chapters">' + chapters.map(chapter => '<a href="#' + chapter.id + '"><span>'
+  const chaptersNav = '<nav class="feature-nav" aria-label="Chapters">' + chapters.map(chapter => '<a href="#' + chapter.id + '"><span>'
     + chapter.number + '</span> ' + chapter.title + '</a>').join("") + '</nav>';
   const story = chapters.map(({id,number,title,question,paragraphs,roles,fact,sources}) =>
     '<section class="feature-chapter" id="' + id + '"><div class="chapter-intro"><span aria-hidden="true" class="chapter-number">' + number
@@ -168,17 +181,19 @@ function featurePage(world, roleChip) {
     + paragraphs.map(text=>'<p>' + text + '</p>').join("")
     + '<aside class="chapter-fact"><strong>' + fact.label + '</strong><p>' + fact.text + '</p></aside>'
     + '<div class="chapter-roles"><h3>Meet the people behind it</h3><div class="chips">' + roles.map(roleChip).join("") + '</div></div>'
-    + '<div class="feature-chapter-sources evidence">' + reveal("Chapter sources",sourceLinks(sources)) + '</div></div></section>'
+    + '<div class="feature-chapter-sources evidence">' + reveal("Chapter sources",sourceLinks(sources))
+    + '</div><span class="world-read-marker" aria-hidden="true" data-world-chapter="' + number + '"></span></div></section>'
   ).join("");
-  const receipts = '<section class="feature-receipts"><h2>Four ways the tour reached paying audiences</h2><div class="receipt-grid">'
+  const receipts = money?.length ? '<section class="feature-receipts"><h2>Four ways the tour reached paying audiences</h2><div class="receipt-grid">'
     + money.map(({title,number,detail,source}) => {
       const [label,url] = sources[source];
       return '<div class="receipt"><h3>' + title + '</h3><strong>' + number + '</strong><p>' + detail + '</p><a href="' + url
         + '" target="_blank" rel="noopener noreferrer">' + label + '</a></div>';
-    }).join("") + '</div></section>';
-  return '<article class="world-feature">' + hero + numbers + '<p class="feature-context">' + context + '</p>' + chaptersNav + story + receipts
+    }).join("") + '</div></section>' : "";
+  return '<article class="world-feature' + (tone ? ' world-feature--' + tone : '') + '" data-world="' + id + '">'
+    + hero + numbers + '<p class="feature-context">' + context + '</p>' + chaptersNav + story + receipts
     + '<div class="feature-footer evidence">' + reveal("All sources",sourceLinks(world.sources))
-    + '<a class="chip" href="#/worlds">Explore more worlds</a></div></article>';
+    + feedbackPrompt(id) + '<a class="chip" href="#/worlds">Explore more worlds</a></div></article>';
 }
 
 function orgRoleList(roleIds, context) {
@@ -333,14 +348,20 @@ function rolePage(id, requestedContext) {
   });
   const references = sourceLinks(role.sources);
   const relatedFields = Object.keys(fields).filter(field => fields[field].roles.includes(id));
-  const relatedWorlds = sortedIds("worlds").filter(world => worlds[world].steps.some(step => step.role === id));
+  const relatedWorlds = sortedIds("worlds").filter(world => {
+    const {steps,feature,decision} = worlds[world];
+    return steps.some(step => step.role === id)
+      || feature?.chapters.some(chapter => chapter.roles.includes(id))
+      || decision?.options.some(option => option.roles.includes(id));
+  });
   return titlePage(role.name, role.summary, "roles", context)
-    + '<div class="chips">' + chip("departments", role.department, context) + relatedFields.map(field => chip("fields",field)).join("") + '</div>' + contextual
+    + '<div class="chips">' + chip("departments", role.department, context) + relatedFields.map(field => chip("fields",field)).join("") + '</div>'
+    + (relatedWorlds.length ? '<p class="role-worlds fine"><strong>Appears in</strong> ' + relatedWorlds.map(world =>
+      '<a href="#/worlds/' + world + '">' + (worlds[world].feature?.headline || worlds[world].name) + '</a>').join(' · ') + '</p>' : "") + contextual
     + section("Working in this role", working)
     + section("Career progression", '<div class="stack">' + progressionFor(id, context).map(path => pathBox(path, id, context)).join("") + '</div>')
     + section("Before you apply", '<div class="prep-grid">' + box("Skills used on the job", list(role.skills)) + box("Subjects to study", list(role.subjects)) + box("What you can do as a student", '<p>' + role.preparation + '</p><p class="fine">Check the qualifications and experience in the specific job posting.</p>') + '</div>')
     + section("Where this role exists", '<p class="fine">Explore the same role in different sectors and see how the work changes.</p>' + cards(sectorExamples))
-    + (relatedWorlds.length ? section("See this role in action",cards(relatedWorlds.map(world => card("worlds",world)))) : "")
     + '<div class="source-note evidence">' + reveal("Sources and further reading", '<p class="fine">References for the role overview. The workdays and reporting lines are examples.</p>' + references) + '</div>';
 }
 

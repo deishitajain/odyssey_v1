@@ -1071,5 +1071,276 @@
       "tour-accountant",
       "tour finance lead"
     ]
+  },
+  "executive-assistant": {
+    "name": "Executive Assistant",
+    "department": "operations",
+    "summary": "Manages an executive’s time, communications and practical commitments so the right people can get decisions.",
+    "day": [
+      "Protect briefing time and rearrange meetings when an urgent call interrupts the plan.",
+      "Share an updated brief and a calendar that reflects the day’s real priorities."
+    ],
+    "skills": [
+      "Prioritisation",
+      "Clear correspondence",
+      "Handling confidential material"
+    ],
+    "subjects": [
+      "Business communication",
+      "Operations",
+      "Office administration"
+    ],
+    "preparation": "Build a mock executive schedule with overlapping requests and explain what you would move, protect or escalate.",
+    "examples": {
+      "finance": "Protect briefing time and rearrange meetings when an urgent call interrupts the plan."
+    },
+    "sources": [
+      "board-wates"
+    ],
+    "paths": [],
+    "workday": [
+      "Coordinate with the executive, their leadership team and other assistants.",
+      "Decision deadlines, calendar conflicts and which commitments need follow-up.",
+      "Significant decisions are reviewed with the relevant lead or responsible team.",
+      "Share an updated brief and a calendar that reflects the day’s real priorities."
+    ],
+    "progression": [
+      "administrative assistant",
+      "executive-assistant",
+      "senior executive assistant"
+    ]
+  },
+  "chief-of-staff": {
+    "name": "Chief of Staff",
+    "department": "operations",
+    "summary": "Helps an executive turn priorities into coordinated work across teams and keeps decisions moving.",
+    "day": [
+      "Find where two teams disagree about a proposal and make their different assumptions visible before the CEO’s briefing.",
+      "Hand over a short decision brief with the question, trade-offs and who needs to act."
+    ],
+    "skills": [
+      "Framing decisions",
+      "Executive communication",
+      "Cross-team coordination"
+    ],
+    "subjects": [
+      "Business strategy",
+      "Operations",
+      "Organisational behaviour"
+    ],
+    "preparation": "Take a fictional proposal and write a one-page brief separating the decision, open questions and next actions.",
+    "examples": {
+      "finance": "Find where two teams disagree about a proposal and make their different assumptions visible before the CEO’s briefing."
+    },
+    "sources": [
+      "board-wates"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with the CEO, leadership teams, finance and the executive assistant.",
+      "Unresolved decisions, named owners and commitments that need follow-up.",
+      "Significant decisions are reviewed with the relevant lead or responsible team.",
+      "Hand over a short decision brief with the question, trade-offs and who needs to act."
+    ],
+    "progression": [
+      "strategy analyst",
+      "chief-of-staff",
+      "executive operations lead"
+    ]
+  },
+  "company-secretary": {
+    "name": "Company Secretary",
+    "department": "legal",
+    "summary": "Supports the board’s governance work and helps manage its agenda, papers and decision records.",
+    "day": [
+      "Confirm what needs a decision, circulate the relevant materials and record the outcome and authorised follow-up.",
+      "Maintain a dependable governance record and share the approved follow-up with the right people."
+    ],
+    "skills": [
+      "Governance documentation",
+      "Version control",
+      "Summarising decisions"
+    ],
+    "subjects": [
+      "Corporate governance",
+      "Business law",
+      "Professional communication"
+    ],
+    "preparation": "Draft minutes for a fictional meeting and distinguish a discussion item from a decision and its follow-up.",
+    "examples": {
+      "finance": "Confirm what needs a decision, circulate the relevant materials and record the outcome and authorised follow-up."
+    },
+    "sources": [
+      "board-governance",
+      "board-wates"
+    ],
+    "paths": [],
+    "workday": [
+      "Coordinate with the chair, directors, executive team and legal colleagues.",
+      "Agenda changes, document versions, declarations and the wording of decisions.",
+      "Significant decisions are reviewed with the relevant lead or responsible team.",
+      "Maintain a dependable governance record and share the approved follow-up with the right people."
+    ],
+    "progression": [
+      "governance assistant",
+      "company-secretary",
+      "head of governance"
+    ]
+  },
+  "exhibition-curator": {
+    "name": "Exhibition Curator",
+    "department": "editorial",
+    "summary": "Develops an exhibition’s story, selects works and works with specialists to make the interpretation clear to visitors.",
+    "day": [
+      "Check how a borrowed work fits the overall exhibition and explain why it belongs in a particular part of the gallery.",
+      "Deliver an exhibition plan and approved interpretation for the relevant work."
+    ],
+    "skills": [
+      "Research",
+      "Interpreting artworks",
+      "Writing for audiences"
+    ],
+    "subjects": [
+      "Art history",
+      "Museum studies",
+      "Exhibition interpretation"
+    ],
+    "preparation": "Use three openly licensed artworks to make a short exhibition plan and write a clear public label for one work.",
+    "examples": {
+      "media": "Check how a borrowed work fits the overall exhibition and explain why it belongs in a particular part of the gallery."
+    },
+    "sources": [
+      "smithsonian-registration",
+      "smithsonian-loan"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with artists or lenders, registrars, conservators and exhibition staff.",
+      "Interpretation, lender commitments and how audiences will understand the display.",
+      "Significant decisions are reviewed with the relevant lead or responsible team.",
+      "Deliver an exhibition plan and approved interpretation for the relevant work."
+    ],
+    "progression": [
+      "curatorial assistant",
+      "exhibition-curator",
+      "lead exhibition curator"
+    ]
+  },
+  "exhibition-registrar": {
+    "name": "Exhibition Registrar",
+    "department": "editorial",
+    "summary": "Coordinates exhibition records, loans and object movements and checks that responsibilities are documented.",
+    "day": [
+      "Reconcile loan terms and condition records before confirming that an artwork is ready for installation.",
+      "Give the installation team a reliable record of the work and what the lender has agreed."
+    ],
+    "skills": [
+      "Loan documentation",
+      "Scheduling",
+      "Maintaining accurate records"
+    ],
+    "subjects": [
+      "Collections management",
+      "Museum studies",
+      "Project coordination"
+    ],
+    "preparation": "Create a fictional loan tracker with lender, arrival date, approvals, condition records and return requirements.",
+    "examples": {
+      "media": "Reconcile loan terms and condition records before confirming that an artwork is ready for installation."
+    },
+    "sources": [
+      "smithsonian-registration",
+      "smithsonian-loan"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with lenders, conservators, art handlers and exhibition teams.",
+      "Arrival dates, approved terms, condition reports and return obligations.",
+      "Significant decisions are reviewed with the relevant lead or responsible team.",
+      "Give the installation team a reliable record of the work and what the lender has agreed."
+    ],
+    "progression": [
+      "collections assistant",
+      "exhibition-registrar",
+      "senior exhibition registrar"
+    ]
+  },
+  "art-conservator": {
+    "name": "Art Conservator",
+    "department": "editorial",
+    "summary": "Examines artworks and advises on preservation, treatment or conditions for display.",
+    "day": [
+      "Compare the artwork with its earlier condition record and document anything that needs a closer look.",
+      "Share a condition assessment and explain which concerns need a decision or lender consultation."
+    ],
+    "skills": [
+      "Observational assessment",
+      "Condition documentation",
+      "Researching materials"
+    ],
+    "subjects": [
+      "Conservation",
+      "Materials science",
+      "Art history"
+    ],
+    "preparation": "Compare openly licensed images of two objects and practise describing condition observations separately from possible explanations.",
+    "examples": {
+      "media": "Compare the artwork with its earlier condition record and document anything that needs a closer look."
+    },
+    "sources": [
+      "getty-paper",
+      "smithsonian-loan"
+    ],
+    "paths": [],
+    "workday": [
+      "Work with registrars, curators, handlers and collections colleagues.",
+      "Condition, uncertainty, display requirements and changes over time.",
+      "Significant decisions are reviewed with the relevant lead or responsible team.",
+      "Share a condition assessment and explain which concerns need a decision or lender consultation."
+    ],
+    "progression": [
+      "conservation assistant",
+      "art-conservator",
+      "senior conservator"
+    ]
+  },
+  "art-handler": {
+    "name": "Art Handler",
+    "department": "operations",
+    "summary": "Moves, unpacks and installs artworks as part of a trained exhibition team.",
+    "day": [
+      "Check the planned installation with the registrar and flag any mismatch between the object and the agreed setup.",
+      "Hand over an installation status and clear notes about anything that needs review."
+    ],
+    "skills": [
+      "Team coordination",
+      "Following installation plans",
+      "Documenting object movement"
+    ],
+    "subjects": [
+      "Exhibition production",
+      "Collections care",
+      "Workshop and installation basics"
+    ],
+    "preparation": "Plan how a fictional display will be set up, including who checks the room, moves the object and signs off the result.",
+    "examples": {
+      "media": "Check the planned installation with the registrar and flag any mismatch between the object and the agreed setup."
+    },
+    "sources": [
+      "smithsonian-registration",
+      "smithsonian-loan"
+    ],
+    "paths": [],
+    "workday": [
+      "Coordinate with installation crews, registrars, designers and conservators.",
+      "Object movements, approved handling plans and obstacles affecting installation.",
+      "Significant decisions are reviewed with the relevant lead or responsible team.",
+      "Hand over an installation status and clear notes about anything that needs review."
+    ],
+    "progression": [
+      "installation assistant",
+      "art-handler",
+      "lead art handler"
+    ]
   }
 }

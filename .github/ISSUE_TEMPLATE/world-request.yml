@@ -1,0 +1,19 @@
+name: Suggest a World of Work
+description: Tell Odyssey which workplace or event to explore next.
+title: "World suggestion"
+body:
+  - type: markdown
+    attributes:
+      value: This suggestion will be public. Please leave out names, contact details, and confidential workplace information.
+  - type: input
+    id: world
+    attributes:
+      label: Which world should Odyssey map next?
+      placeholder: "How an F1 team handles a race weekend"
+    validations:
+      required: true
+  - type: textarea
+    id: curiosity
+    attributes:
+      label: What would you like to find out about it?
+      placeholder: "Who makes the call to pit, and what information are they looking at?"

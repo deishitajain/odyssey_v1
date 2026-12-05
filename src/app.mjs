@@ -1,4 +1,5 @@
 import { normalizeSearch, searchEntries } from './search.mjs';
+import './analytics.mjs';
 
 const root = document.querySelector('main');
 const base = new URL(document.querySelector('.brand').href);
